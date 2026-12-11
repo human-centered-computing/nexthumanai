@@ -14,6 +14,10 @@ NextHumanAI bietet anbieterunabhängige Arbeitsanweisungen für die Zusammenarbe
 
 Nutze diesen einen Befehl einmal in einer neuen KI-Unterhaltung. Beschreibe danach die Aufgabe in deinen eigenen Worten. Das Modell findet seinen Anbieter und das passende Modul; eine separate Karte oder ein Unterbefehl ist nicht nötig. [START](Providers/START.md#copyable-first-instruction)
 
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
+
 Beispiel: Setze die letzte offene Runde von NH-001 in NextAgora als Entwurf fort. Übermittle nur freigegebene Inhalte. Ein GitHub-Link allein führt nichts aus und erteilt keine Berechtigung.
 
 ## So arbeitet NextHumanAI

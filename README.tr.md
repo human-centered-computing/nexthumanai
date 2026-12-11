@@ -14,6 +14,10 @@ NextHumanAI, NextLife’ta insan ve yapay zekânın birlikte çalışması için
 
 Bu tek ana komutu yeni sohbette bir kez kullan. Sonra görevini kendi sözlerinle anlat. Model kendi sağlayıcısını ve uygun modülü bulur; ayrı kart veya alt komut kopyalaman gerekmez. [START](Providers/START.md#copyable-first-instruction)
 
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
+
 Örnek: NextAgora’da NH-001’in son açık turunu yalnızca taslak olarak sürdür. Yalnızca paylaşmaya yetkili olduğun girdileri ekle. Bir GitHub bağlantısı tek başına işlemi çalıştırmaz veya yetki vermez.
 
 ## NextHumanAI nasıl çalışır?

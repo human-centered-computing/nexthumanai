@@ -14,6 +14,10 @@ NextHumanAI は、NextLife で人と AI が協働するための、提供元に�
 
 新しい会話でこの開始コマンドを一度だけ使い、その後は自分の言葉で依頼してください。モデルが提供元とモジュールを見つけるので、別のカードやサブコマンドは不要です。 [START](Providers/START.md#copyable-first-instruction)
 
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
+
 例：NextAgora の NH-001 の直近の公開ラウンドを、下書きとしてのみ続けます。共有が許可された資料だけを渡してください。GitHub のリンクだけでは実行も権限付与もされません。
 
 ## NextHumanAI の作業の流れ
