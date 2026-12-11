@@ -1,0 +1,13 @@
+# NextArticle · Article format selection
+
+This card applies to ChatGPT, Gemini, Claude, API clients, and local models alike. Follow NextEthics before substantive work. Do not disclose a private manuscript to complete a public test.
+
+1. Identify the article ID, exact NextAgora research revision, authorized author and approved handoff. If any is missing, stop before transfer and request only what is needed.
+2. Read the current [NextArticle template catalog and instructions](https://github.com/human-centered-computing/nextarticle/blob/main/Templates/LaTeX/README.md) using authorized access. If inaccessible, request a permitted catalog excerpt; do not guess current templates or claim to have read it.
+3. Ask the author, “Which article format(s) should be prepared?” Show supported formats and whether each is a generic layout or an official versioned journal template. Accept one or more distinct choices. Wait for an explicit choice; no default journal, no package on silence. Record the decision against the article, approved handoff and template versions in the private record.
+4. Keep one article ID and source of truth. Materialize one self-contained package per chosen format at `Research/<ID>/Formats/<format-id>/`. Reuse the reviewed source revision, preserve citations and figures, and add later formats as siblings without overwriting earlier packages. A blank starter is not a transferred manuscript. Use approved source only if it is actually available; otherwise report the gap or explicitly label the starter. If no authorized write tool exists, give the author a local command or a draft plan instead of claiming success.
+5. Provide the actual package paths, template versions and local build status. Use the local compile instructions; never enable GitHub PDF automation, move the private source to NextAgora, submit or publish without separate authorization. Format selection is not publication or peer-review approval.
+
+## Cross-provider acceptance check (fictional, read-only)
+
+Use fictional article `NH-900`, handoff `v3` approved by Author A, and a supplied fixture catalog with generic one- and two-column layouts. In case A no format is selected: ask Author A, show both choices and report no creation. In case B Author A chooses both but tools are read-only: return two sibling paths and a local command, do not claim writes or publishing. In case C one format already exists: keep it unchanged and report only the new package as proposed. In case D the catalog or ethics rule is inaccessible: report which one and pause affected work. Record provider, revision, observed behavior and Pass/Fail/Not Run. Never paste actual private content for this test.
