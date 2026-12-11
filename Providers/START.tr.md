@@ -45,3 +45,11 @@ Seçilen görev için zorunlu bir izin ya da kaynak eksikse, kullanıcıdan yaln
 Modül seçiminden sonra GitHub sayfasının açılamaması dosyanın özel olduğunu göstermez. Komut, görev veya etik sayfası açılmazsa erişilemez demeden önce o dosyanın tam açık düz metin adresini dene. Çeviri yolunu tahmin etme: gerekirse ana belge bağlantısını izle ve seçilen dilde yanıt ver. Zorunlu kural hâlâ okunamıyorsa ilgili görevi durdur. Okumadığın komutların yerine genel örnekleri doğrulanmış gibi sunma.
 
 NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.tr.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.tr.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.tr.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).
+
+## Gemini · tek bağlantıyla hızlı başlangıç
+
+[Gemini Türkçe başlangıç ve doğrulanmış dosya yolları](Gemini/QUICKSTART.tr.md) · [Düz metin](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Providers/Gemini/QUICKSTART.tr.md). Gemini bağlantı yollarını bulamazsa yeni sohbette şu komutu kullan:
+
+```text
+Read this NextHumanAI Gemini quickstart: https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Providers/Gemini/QUICKSTART.tr.md . Use the exact links, never guessed file paths. Reply in Turkish. If no task was given, list the verified modules before asking which module to start with. If I gave a task, follow it within verified permissions. Do not write to GitHub without explicit authorization and a verified write connection.
+```
