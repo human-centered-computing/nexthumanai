@@ -20,6 +20,8 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ### Elegir un módulo después de iniciar
 
+Si no se indica un módulo ni una tarea, enumera primero en la respuesta los nombres de módulos verificados en el catálogo de comandos del idioma elegido. Después pregunta: **¿Con qué módulo quieres empezar?** Un enlace no sustituye a la lista. Si está incompleta, indícalo; si no puedes verificar ningún nombre, informa del problema de acceso sin adivinar.
+
 El modelo informa qué pasos y archivos pudo verificar y si se conoce el permiso de escritura. Si no se indicó una tarea, pregunta primero qué módulo de NextLife se quiere usar. Cuando se elige, abre sus reglas éticas, fichas y comandos, y muestra opciones verificadas. No hace falta copiar un subcomando.
 
 Ejemplo: continúa la última ronda abierta de NH-001 en NextAgora, solo como borrador. Adjunta únicamente material que puedas compartir. Un enlace de GitHub no ejecuta nada ni concede permisos.

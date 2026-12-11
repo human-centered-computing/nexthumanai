@@ -34,6 +34,8 @@ Antes de ejecutar una tarea, abre el diagrama y el catálogo en el idioma elegid
 
 Indica qué archivos de GitHub abriste y cuáles no. Comprueba si hay un conector autorizado. Consulta solo metadatos de permisos de lectura para el repositorio y la rama indicados. Sin pruebas, deja la escritura como no verificada. Sin conector de escritura, limita el trabajo a lectura y borradores. No crees un commit, rama, incidencia ni pull request de prueba. El acceso técnico no es autorización del usuario.
 
+Si no se indica un módulo ni una tarea, enumera primero en la respuesta los nombres de módulos verificados en el catálogo de comandos del idioma elegido. Después pregunta: **¿Con qué módulo quieres empezar?** Un enlace no sustituye a la lista. Si está incompleta, indícalo; si no puedes verificar ningún nombre, informa del problema de acceso sin adivinar.
+
 Informa de las comprobaciones del flujo, el catálogo y los permisos. Si no se ha indicado un módulo o una tarea, muestra módulos disponibles y pregunta primero cuál usar. Después abre sus páginas de ética, tareas y comandos, muestra dos o tres opciones verificadas y separa borradores de acciones que necesitan permiso. Pregunta qué tarea hacer solo si no está clara. Si ya se indicó y se cumplen los requisitos, continúa dentro del alcance.
 
 Si falta un permiso o una fuente necesarios para la tarea elegida, pide solo ese acceso o el fragmento autorizado mínimo. No solicites escritura para un borrador. El acceso no autoriza actuar.

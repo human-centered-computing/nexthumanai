@@ -20,6 +20,8 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ### Başlangıçtan sonra modül seçimi
 
+Modül veya görev belirtilmemişse önce seçilen dildeki Commands dizininden doğruladığın modül adlarını yanıtın içinde listele. Listeyi gösterdikten sonra sor: **Hangi modülden başlamak istiyorsun?** Yalnızca bağlantı vermek liste yerine geçmez. Dizin kısmen okunabildiyse listenin eksik olduğunu belirt ve yalnızca doğrulanan adları göster; hiçbiri doğrulanamadıysa tahmin etmek yerine erişim sorununu bildir.
+
 Model, akışın hangi adımlarını ve komut dizinini doğrulayabildiğini, neleri okuyabildiğini ve yazma yetkisinin durumunu bildirir. Görev veya modül belirtilmemişse **“NextLife’ın hangi modülünde çalışmak istiyorsun?”** diye sorar. Seçimden sonra o modülün etik, görev ve komut sayfalarını açar ve doğruladığı seçenekleri gösterir. Birini seçebilir ya da isteğini normal dille söyleyebilirsin; alt komutu kopyalaman gerekmez.
 
 Örnek: NextAgora’da NH-001’in son açık turunu yalnızca taslak olarak sürdür. Yalnızca paylaşmaya yetkili olduğun girdileri ekle. Bir GitHub bağlantısı tek başına işlemi çalıştırmaz veya yetki vermez.

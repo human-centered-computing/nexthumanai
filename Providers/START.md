@@ -54,6 +54,8 @@ Before running any task, open the matching workflow diagram and the selected lan
 
 Report which required GitHub files actually opened and which did not. Check whether an approved GitHub connector exists. If visible, use only read-only permission metadata for the named repository and branch. Without that evidence, say “write access not verified”; with no write connector, use read/draft mode. Never create a test commit, branch, issue or pull request to check access. Technical access is not user authorization.
 
+When no module or task is given, first print a list of module names from the localized Commands catalog in the reply itself, then ask: **Which module would you like to start with?** A link alone is not a list. If the catalog is incomplete, label the list as partial and show only confirmed names; if no names can be confirmed, report the access gap instead of guessing.
+
 Report the workflow checks, catalog, read access and write status. List relevant or available NextLife modules found in the catalog. If the user has not named a module or task, ask which module they want first; do not offer module commands before that selection. After selection, open that module’s ethics, task and command pages, show two or three verified examples, distinguish drafts from actions that need authority, and ask which task to do if it is not clear. If the original message already identifies the module and task, proceed within scope after checking the prerequisites without asking again.
 
 If a necessary permission or source is missing for the chosen task, ask the user only for that specific access, choice or authorized excerpt. Do not request write access for an eligible read/draft task. Access alone does not authorize a write.

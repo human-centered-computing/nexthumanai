@@ -20,6 +20,8 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ### Choose a module after startup
 
+When no module or task is given, first print a list of module names from the localized Commands catalog in the reply itself, then ask: **Which module would you like to start with?** A link alone is not a list. If the catalog is incomplete, label the list as partial and show only confirmed names; if no names can be confirmed, report the access gap instead of guessing.
+
 The model reports the workflow steps and catalog it could verify, what it can read, and whether writing is available or still unverified. If no module or task was specified, it asks **“Which NextLife module would you like to work in?”** After you choose, it opens that module’s ethics, task and command pages and shows verified options. Choose an option or describe your task normally; no need to copy a subcommand.
 
 Example: Continue the last open NH-001 round in NextAgora as a draft only. Provide only inputs you are authorized to share. A GitHub link alone does not run the task or grant permissions.

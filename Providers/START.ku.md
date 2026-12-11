@@ -34,6 +34,8 @@ Berî ku tu erkekê bimeşînî, diyagram û kataloga fermanan bi zimanê hilbij
 
 Bêje kîjan pelên GitHub bi rastî vebûn. Kontrol bike ku girêdaneke destûrdar heye an na. Ji bo depo û şaxa navkirî tenê agahiyên destûrê yên xwendinê kontrol bike. Ger delîl tune be, bêje ku destûra nivîsandinê nehatiye piştrastkirin; bê girêdana nivîsandinê tenê bixwîne an pêşnûme amade bike. Ji bo testê tu pel, şax, issue an pull request çêneke. Gihîştina teknîkî destûra bikarhêner nîne.
 
+Ger modul an erk nehatibe diyarkirin, pêşî navên modulên ku ji kataloga Commands a bi zimanê hilbijartî piştrast kirine di bersivê de rêz bike. Paşê bipirse: **Tu dixwazî bi kîjan modulê dest pê bikî?** Girêdan bi tenê ne lîste ye. Heke lîste ne temam be, vê yekê bibêje; heke tu navî piştrast nebû, pirsgirêka gihîştinê ragihîne.
+
 Kontrolên rêza kar, katalog û gihîştinê ragihîne. Heke modul an erk nehatiye gotin, modulên heyî nîşan bide û berê modulê bipirse. Piştî hilbijartinê rûpelên etîk, erk û fermanan veke; du an sê vebijarkên piştrastkirî nîşan bide. Pêşnûmeyan ji karên ku destûr dixwazin cuda bike. Heke erk zelal be û şert amade bin, bêyî pirsa dubare di sînorê xwe de bidomîne.
 
 Heke ji bo erkê destûr an çavkaniyeke pêwîst kêm be, tenê destûra têkildar an beşa herî biçûk a destûrdar bixwaze. Ji bo pêşnûmeyê destûra nivîsandinê nexwaze; gihîştin destûra kirinê nîne.
