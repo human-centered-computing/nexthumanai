@@ -1,2 +1,12 @@
-# nexthumanai
-Provider-neutral instructions for human–AI collaboration across NextLife modules.
+# NextHumanAI
+
+A provider-neutral instruction repository for human--AI collaboration in NextLife. **This repository contains English Markdown instructions, not an AI runtime or connector.** NextRoadmap remains the analysis and planning workspace. NextHuman defines collaboration criteria; NextHumanAI applies them as an assistance role. NextAI is optional technical infrastructure. People retain responsibility for decisions, approvals and releases.
+
+## Start here
+1. Read [common instructions](AGENTS.md).
+2. Pick a module from the [module catalog](MODULES.md). Open its README, then `ChatGPT/`, `Gemini/` or `OpenSource/`, then the relevant `Tasks/` card.
+3. Give a normal request, for example: “Help me with NH-001 in NextAgora as Dark Center, draft only.” If the model has not loaded this repository in that session, supply the link or approved excerpts first.
+4. See [the cross-provider test](TESTING.md). No external provider has been authorized or tested by the existence of this repository.
+
+## Scope
+55 active NextLife repositories visible on 11 December 2026 and a role card for each. Paths, commands and canonical content are English. A module profile is a working instruction, not evidence of a live service or a permission. Private source references remain subject to each repository’s permissions.
