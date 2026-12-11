@@ -4,6 +4,8 @@
 
 A provider-neutral instruction repository for human--AI collaboration in NextLife. **This repository contains English Markdown instructions, not an AI runtime or connector.** NextRoadmap remains the analysis and planning workspace. NextHuman defines collaboration criteria; NextHumanAI applies them as an assistance role. NextAI is optional technical infrastructure. People retain responsibility for decisions, approvals and releases.
 
+**The weave.** Think of hosted assistants, APIs, downloadable models and local tools as constellations. Each can bring a different thread to the same work. NextHumanAI gives those contributions a common set of rules for ethics, evidence and accountability, but people choose what to weave into the result. A thread represents a possible contribution, not a live connection or permission.
+
 ## Start here
 
 [Workflow](#how-nexthumanai-works) · [Providers](#providers) · [Modules](MODULES.md) · [Ethics first](#ethics-first)
