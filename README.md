@@ -8,9 +8,9 @@ A provider-neutral instruction repository for human--AI collaboration in NextLif
 
 ## Start here
 
-[User commands](Use/README.md) · [Workflow](#how-nexthumanai-works) · [Providers](#providers) · [Modules](MODULES.md) · [Ethics first](#ethics-first)
+[Commands](Commands/README.md) · [Workflow](#how-nexthumanai-works) · [Providers](#providers) · [Modules](MODULES.md) · [Ethics first](#ethics-first)
 
-**For people:** Open the [user command catalog](Use/README.md) or its [Turkish guide](Use/README.tr.md) to pick a module and start with a ready-to-copy request.
+**For people:** Open the [user command catalog](Commands/README.md) or its [Turkish guide](Commands/README.tr.md) to pick a module and start with a ready-to-copy request.
 
 1. Read [common instructions](AGENTS.md).
 2. Pick a module from the [module catalog](MODULES.md). Open its README, then `ChatGPT/`, `Gemini/` or `OpenSource/`, then the relevant `Tasks/` card.

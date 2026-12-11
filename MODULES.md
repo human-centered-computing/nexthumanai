@@ -1,61 +1,61 @@
 # Module catalog
 
-Looking for commands to give your AI? Start with the [user guide](Use/README.md) or [Türkçe](Use/README.tr.md).
+Looking for commands to give your AI? Start with the [user guide](Commands/README.md) or [Türkçe](Commands/README.tr.md).
 
-| Module | Scope | Repository |
-| --- | --- | --- |
-| [NextLifeFramework](Modules/NextLifeFramework/README.md) | build | [nextlife-framework](https://github.com/human-centered-computing/nextlife-framework) |
-| [NextDeveloper](Modules/NextDeveloper/README.md) | build | [nextdeveloper](https://github.com/human-centered-computing/nextdeveloper) |
-| [NextRoadmap](Modules/NextRoadmap/README.md) | research | [nextroadmap](https://github.com/human-centered-computing/nextroadmap) |
-| [NextCouncil](Modules/NextCouncil/README.md) | govern | [nextcouncil](https://github.com/human-centered-computing/nextcouncil) |
-| [NextSecurity](Modules/NextSecurity/README.md) | build | [nextsecurity](https://github.com/human-centered-computing/nextsecurity) |
-| [NextArchitecture](Modules/NextArchitecture/README.md) | build | [nextarchitecture](https://github.com/human-centered-computing/nextarchitecture) |
-| [NextDesign](Modules/NextDesign/README.md) | build | [nextdesign](https://github.com/human-centered-computing/nextdesign) |
-| [NextOpenSource](Modules/NextOpenSource/README.md) | build | [nextopensource](https://github.com/human-centered-computing/nextopensource) |
-| [NextDevOps](Modules/NextDevOps/README.md) | build | [nextdevops](https://github.com/human-centered-computing/nextdevops) |
-| [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | research | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) |
-| [NextID](Modules/NextID/README.md) | identity | [nextid](https://github.com/human-centered-computing/nextid) |
-| [NextConfig](Modules/NextConfig/README.md) | identity | [nextconfig](https://github.com/human-centered-computing/nextconfig) |
-| [NextPerson](Modules/NextPerson/README.md) | identity | [nextperson](https://github.com/human-centered-computing/nextperson) |
-| [NextRole](Modules/NextRole/README.md) | identity | [nextrole](https://github.com/human-centered-computing/nextrole) |
-| [NextOrg](Modules/NextOrg/README.md) | identity | [nextorg](https://github.com/human-centered-computing/nextorg) |
-| [NextKnowledge](Modules/NextKnowledge/README.md) | research | [nextknowledge](https://github.com/human-centered-computing/nextknowledge) |
-| [NextAI](Modules/NextAI/README.md) | build | [nextai](https://github.com/human-centered-computing/nextai) |
-| [NextSearch](Modules/NextSearch/README.md) | data | [nextsearch](https://github.com/human-centered-computing/nextsearch) |
-| [NextHuman](Modules/NextHuman/README.md) | govern | [nexthuman](https://github.com/human-centered-computing/nexthuman) |
-| [NextAgora](Modules/NextAgora/README.md) | research | [nextagora](https://github.com/human-centered-computing/nextagora) |
-| [NextDocs](Modules/NextDocs/README.md) | data | [nextdocs](https://github.com/human-centered-computing/nextdocs) |
-| [NextForm](Modules/NextForm/README.md) | identity | [nextform](https://github.com/human-centered-computing/nextform) |
-| [NextApproval](Modules/NextApproval/README.md) | govern | [nextapproval](https://github.com/human-centered-computing/nextapproval) |
-| [NextContribution](Modules/NextContribution/README.md) | govern | [nextcontribution](https://github.com/human-centered-computing/nextcontribution) |
-| [NextCode](Modules/NextCode/README.md) | build | [nextcode](https://github.com/human-centered-computing/nextcode) |
-| [NextArchive](Modules/NextArchive/README.md) | data | [nextarchive](https://github.com/human-centered-computing/nextarchive) |
-| [NextFlow](Modules/NextFlow/README.md) | build | [nextflow](https://github.com/human-centered-computing/nextflow) |
-| [NextAudit](Modules/NextAudit/README.md) | govern | [nextaudit](https://github.com/human-centered-computing/nextaudit) |
-| [NextData](Modules/NextData/README.md) | data | [nextdata](https://github.com/human-centered-computing/nextdata) |
-| [NextMonitor](Modules/NextMonitor/README.md) | build | [nextmonitor](https://github.com/human-centered-computing/nextmonitor) |
-| [NextMessage](Modules/NextMessage/README.md) | identity | [nextmessage](https://github.com/human-centered-computing/nextmessage) |
-| [NextIntegration](Modules/NextIntegration/README.md) | build | [nextintegration](https://github.com/human-centered-computing/nextintegration) |
-| [NextLog](Modules/NextLog/README.md) | data | [nextlog](https://github.com/human-centered-computing/nextlog) |
-| [NextReport](Modules/NextReport/README.md) | data | [nextreport](https://github.com/human-centered-computing/nextreport) |
-| [NextNotify](Modules/NextNotify/README.md) | identity | [nextnotify](https://github.com/human-centered-computing/nextnotify) |
-| [NextResult](Modules/NextResult/README.md) | research | [nextresult](https://github.com/human-centered-computing/nextresult) |
-| [NextProject](Modules/NextProject/README.md) | govern | [nextproject](https://github.com/human-centered-computing/nextproject) |
-| [NextView](Modules/NextView/README.md) | build | [nextview](https://github.com/human-centered-computing/nextview) |
-| [NextTask](Modules/NextTask/README.md) | govern | [nexttask](https://github.com/human-centered-computing/nexttask) |
-| [NextVoice](Modules/NextVoice/README.md) | identity | [nextvoice](https://github.com/human-centered-computing/nextvoice) |
-| [NextStorage](Modules/NextStorage/README.md) | data | [nextstorage](https://github.com/human-centered-computing/nextstorage) |
-| [NextVote](Modules/NextVote/README.md) | govern | [nextvote](https://github.com/human-centered-computing/nextvote) |
-| [NextLife](Modules/NextLife/README.md) | govern | [nextlife](https://github.com/human-centered-computing/nextlife) |
-| [NextSupport](Modules/NextSupport/README.md) | identity | [nextsupport](https://github.com/human-centered-computing/nextsupport) |
-| [NextCollect](Modules/NextCollect/README.md) | data | [nextcollect](https://github.com/human-centered-computing/nextcollect) |
-| [NextLedger](Modules/NextLedger/README.md) | data | [nextledger](https://github.com/human-centered-computing/nextledger) |
-| [NextEthics](Modules/NextEthics/README.md) | govern | [nextethics](https://github.com/human-centered-computing/nextethics) |
-| [NextArticle](Modules/NextArticle/README.md) | research | [nextarticle](https://github.com/human-centered-computing/nextarticle) |
-| [NextShield](Modules/NextShield/README.md) | identity | [nextshield](https://github.com/human-centered-computing/nextshield) |
-| [NextIoT](Modules/NextIoT/README.md) | domain | [nextiot](https://github.com/human-centered-computing/nextiot) |
-| [NextEnergy](Modules/NextEnergy/README.md) | domain | [nextenergy](https://github.com/human-centered-computing/nextenergy) |
-| [NextVision](Modules/NextVision/README.md) | domain | [nextvision](https://github.com/human-centered-computing/nextvision) |
-| [NextAgro](Modules/NextAgro/README.md) | domain | [nextagro](https://github.com/human-centered-computing/nextagro) |
-| [NextGeo](Modules/NextGeo/README.md) | domain | [nextgeo](https://github.com/human-centered-computing/nextgeo) |
-| [NextWater](Modules/NextWater/README.md) | domain | [nextwater](https://github.com/human-centered-computing/nextwater) |
+| Module | Scope | Repository | Commands |
+| --- | --- | --- | --- |
+| [NextLifeFramework](Modules/NextLifeFramework/README.md) | build | [nextlife-framework](https://github.com/human-centered-computing/nextlife-framework) | [Commands](Commands/NextLifeFramework/) |
+| [NextDeveloper](Modules/NextDeveloper/README.md) | build | [nextdeveloper](https://github.com/human-centered-computing/nextdeveloper) | [Commands](Commands/NextDeveloper/) |
+| [NextRoadmap](Modules/NextRoadmap/README.md) | research | [nextroadmap](https://github.com/human-centered-computing/nextroadmap) | [Commands](Commands/NextRoadmap/) |
+| [NextCouncil](Modules/NextCouncil/README.md) | govern | [nextcouncil](https://github.com/human-centered-computing/nextcouncil) | [Commands](Commands/NextCouncil/) |
+| [NextSecurity](Modules/NextSecurity/README.md) | build | [nextsecurity](https://github.com/human-centered-computing/nextsecurity) | [Commands](Commands/NextSecurity/) |
+| [NextArchitecture](Modules/NextArchitecture/README.md) | build | [nextarchitecture](https://github.com/human-centered-computing/nextarchitecture) | [Commands](Commands/NextArchitecture/) |
+| [NextDesign](Modules/NextDesign/README.md) | build | [nextdesign](https://github.com/human-centered-computing/nextdesign) | [Commands](Commands/NextDesign/) |
+| [NextOpenSource](Modules/NextOpenSource/README.md) | build | [nextopensource](https://github.com/human-centered-computing/nextopensource) | [Commands](Commands/NextOpenSource/) |
+| [NextDevOps](Modules/NextDevOps/README.md) | build | [nextdevops](https://github.com/human-centered-computing/nextdevops) | [Commands](Commands/NextDevOps/) |
+| [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | research | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [Commands](Commands/NextHumanCenteredTransformationArchitect/) |
+| [NextID](Modules/NextID/README.md) | identity | [nextid](https://github.com/human-centered-computing/nextid) | [Commands](Commands/NextID/) |
+| [NextConfig](Modules/NextConfig/README.md) | identity | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [Commands](Commands/NextConfig/) |
+| [NextPerson](Modules/NextPerson/README.md) | identity | [nextperson](https://github.com/human-centered-computing/nextperson) | [Commands](Commands/NextPerson/) |
+| [NextRole](Modules/NextRole/README.md) | identity | [nextrole](https://github.com/human-centered-computing/nextrole) | [Commands](Commands/NextRole/) |
+| [NextOrg](Modules/NextOrg/README.md) | identity | [nextorg](https://github.com/human-centered-computing/nextorg) | [Commands](Commands/NextOrg/) |
+| [NextKnowledge](Modules/NextKnowledge/README.md) | research | [nextknowledge](https://github.com/human-centered-computing/nextknowledge) | [Commands](Commands/NextKnowledge/) |
+| [NextAI](Modules/NextAI/README.md) | build | [nextai](https://github.com/human-centered-computing/nextai) | [Commands](Commands/NextAI/) |
+| [NextSearch](Modules/NextSearch/README.md) | data | [nextsearch](https://github.com/human-centered-computing/nextsearch) | [Commands](Commands/NextSearch/) |
+| [NextHuman](Modules/NextHuman/README.md) | govern | [nexthuman](https://github.com/human-centered-computing/nexthuman) | [Commands](Commands/NextHuman/) |
+| [NextAgora](Modules/NextAgora/README.md) | research | [nextagora](https://github.com/human-centered-computing/nextagora) | [Commands](Commands/NextAgora/) |
+| [NextDocs](Modules/NextDocs/README.md) | data | [nextdocs](https://github.com/human-centered-computing/nextdocs) | [Commands](Commands/NextDocs/) |
+| [NextForm](Modules/NextForm/README.md) | identity | [nextform](https://github.com/human-centered-computing/nextform) | [Commands](Commands/NextForm/) |
+| [NextApproval](Modules/NextApproval/README.md) | govern | [nextapproval](https://github.com/human-centered-computing/nextapproval) | [Commands](Commands/NextApproval/) |
+| [NextContribution](Modules/NextContribution/README.md) | govern | [nextcontribution](https://github.com/human-centered-computing/nextcontribution) | [Commands](Commands/NextContribution/) |
+| [NextCode](Modules/NextCode/README.md) | build | [nextcode](https://github.com/human-centered-computing/nextcode) | [Commands](Commands/NextCode/) |
+| [NextArchive](Modules/NextArchive/README.md) | data | [nextarchive](https://github.com/human-centered-computing/nextarchive) | [Commands](Commands/NextArchive/) |
+| [NextFlow](Modules/NextFlow/README.md) | build | [nextflow](https://github.com/human-centered-computing/nextflow) | [Commands](Commands/NextFlow/) |
+| [NextAudit](Modules/NextAudit/README.md) | govern | [nextaudit](https://github.com/human-centered-computing/nextaudit) | [Commands](Commands/NextAudit/) |
+| [NextData](Modules/NextData/README.md) | data | [nextdata](https://github.com/human-centered-computing/nextdata) | [Commands](Commands/NextData/) |
+| [NextMonitor](Modules/NextMonitor/README.md) | build | [nextmonitor](https://github.com/human-centered-computing/nextmonitor) | [Commands](Commands/NextMonitor/) |
+| [NextMessage](Modules/NextMessage/README.md) | identity | [nextmessage](https://github.com/human-centered-computing/nextmessage) | [Commands](Commands/NextMessage/) |
+| [NextIntegration](Modules/NextIntegration/README.md) | build | [nextintegration](https://github.com/human-centered-computing/nextintegration) | [Commands](Commands/NextIntegration/) |
+| [NextLog](Modules/NextLog/README.md) | data | [nextlog](https://github.com/human-centered-computing/nextlog) | [Commands](Commands/NextLog/) |
+| [NextReport](Modules/NextReport/README.md) | data | [nextreport](https://github.com/human-centered-computing/nextreport) | [Commands](Commands/NextReport/) |
+| [NextNotify](Modules/NextNotify/README.md) | identity | [nextnotify](https://github.com/human-centered-computing/nextnotify) | [Commands](Commands/NextNotify/) |
+| [NextResult](Modules/NextResult/README.md) | research | [nextresult](https://github.com/human-centered-computing/nextresult) | [Commands](Commands/NextResult/) |
+| [NextProject](Modules/NextProject/README.md) | govern | [nextproject](https://github.com/human-centered-computing/nextproject) | [Commands](Commands/NextProject/) |
+| [NextView](Modules/NextView/README.md) | build | [nextview](https://github.com/human-centered-computing/nextview) | [Commands](Commands/NextView/) |
+| [NextTask](Modules/NextTask/README.md) | govern | [nexttask](https://github.com/human-centered-computing/nexttask) | [Commands](Commands/NextTask/) |
+| [NextVoice](Modules/NextVoice/README.md) | identity | [nextvoice](https://github.com/human-centered-computing/nextvoice) | [Commands](Commands/NextVoice/) |
+| [NextStorage](Modules/NextStorage/README.md) | data | [nextstorage](https://github.com/human-centered-computing/nextstorage) | [Commands](Commands/NextStorage/) |
+| [NextVote](Modules/NextVote/README.md) | govern | [nextvote](https://github.com/human-centered-computing/nextvote) | [Commands](Commands/NextVote/) |
+| [NextLife](Modules/NextLife/README.md) | govern | [nextlife](https://github.com/human-centered-computing/nextlife) | [Commands](Commands/NextLife/) |
+| [NextSupport](Modules/NextSupport/README.md) | identity | [nextsupport](https://github.com/human-centered-computing/nextsupport) | [Commands](Commands/NextSupport/) |
+| [NextCollect](Modules/NextCollect/README.md) | data | [nextcollect](https://github.com/human-centered-computing/nextcollect) | [Commands](Commands/NextCollect/) |
+| [NextLedger](Modules/NextLedger/README.md) | data | [nextledger](https://github.com/human-centered-computing/nextledger) | [Commands](Commands/NextLedger/) |
+| [NextEthics](Modules/NextEthics/README.md) | govern | [nextethics](https://github.com/human-centered-computing/nextethics) | [Commands](Commands/NextEthics/) |
+| [NextArticle](Modules/NextArticle/README.md) | research | [nextarticle](https://github.com/human-centered-computing/nextarticle) | [Commands](Commands/NextArticle/) |
+| [NextShield](Modules/NextShield/README.md) | identity | [nextshield](https://github.com/human-centered-computing/nextshield) | [Commands](Commands/NextShield/) |
+| [NextIoT](Modules/NextIoT/README.md) | domain | [nextiot](https://github.com/human-centered-computing/nextiot) | [Commands](Commands/NextIoT/) |
+| [NextEnergy](Modules/NextEnergy/README.md) | domain | [nextenergy](https://github.com/human-centered-computing/nextenergy) | [Commands](Commands/NextEnergy/) |
+| [NextVision](Modules/NextVision/README.md) | domain | [nextvision](https://github.com/human-centered-computing/nextvision) | [Commands](Commands/NextVision/) |
+| [NextAgro](Modules/NextAgro/README.md) | domain | [nextagro](https://github.com/human-centered-computing/nextagro) | [Commands](Commands/NextAgro/) |
+| [NextGeo](Modules/NextGeo/README.md) | domain | [nextgeo](https://github.com/human-centered-computing/nextgeo) | [Commands](Commands/NextGeo/) |
+| [NextWater](Modules/NextWater/README.md) | domain | [nextwater](https://github.com/human-centered-computing/nextwater) | [Commands](Commands/NextWater/) |
