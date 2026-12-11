@@ -2,10 +2,14 @@
 
 [Provider inventory](../README.md)
 
-**Category:** Hosted assistants. **Inventory entry only — not connected or activated.**
+**Category:** Hosted assistants. **Entry documented — not connected or activated in any account.**
 
 Free with usage limits; paid plans. App access does not include API usage.
 
 [Official source](https://chatgpt.com/pricing/)
 
-**Planned first configuration:** a provider-level entry to load the applicable NextLife module and task without repeated prompt instructions. This is intentionally not implemented in this inventory pass.
+## Start as NextHumanAI
+
+[Read the shared start instruction](../START.md).
+
+Open the shared start instruction in an authorized ChatGPT session and give the task. The matching module's `ChatGPT` profile supplements the common rules. A new or unconfigured chat does not silently inherit the profile.

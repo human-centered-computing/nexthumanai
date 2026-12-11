@@ -13,4 +13,4 @@ A provider-neutral instruction repository for human--AI collaboration in NextLif
 
 ## AI provider inventory
 
-[Providers](Providers/README.md) records the initial set of hosted assistants, inference endpoints, downloadable models and runtimes, with separate license and free/paid access notes. ChatGPT configuration is the next phase; no model is connected by this inventory.
+[Providers](Providers/README.md) records the initial set of hosted assistants, inference endpoints, downloadable models and runtimes, with separate license and free/paid access notes. [Shared start instruction](Providers/START.md) applies to all inventoried entries. No provider is connected or configured in an account by these files.
