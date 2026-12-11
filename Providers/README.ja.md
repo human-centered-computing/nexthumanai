@@ -21,15 +21,13 @@
 
 ## NextHumanAI の作業を始める
 
-共通の開始手順を読み、下の項目から選び、依頼を書きます。新しいセッションでは次の英語コマンドをコピーできます：
+新しい会話でこの開始コマンドを一度だけ使い、その後は自分の言葉で依頼してください。モデルが提供元とモジュールを見つけるので、別のカードやサブコマンドは不要です。 [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-リンクだけではモデルは作動せず、リポジトリへのアクセス権も付与されません。NextAgora の非公開ガイドを読めない場合は公開の役割カードを利用してください。
-
-- [共通の開始ガイド](START.md) · [公開の NextAgora 役割カード](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## ホスト型アシスタント
 

@@ -21,15 +21,13 @@ Pflichtprüfung vor jeder Aufgabe: NextEthics, die Regeln für KI-Unterstützung
 
 ## Eine NextHumanAI-Aufgabe starten
 
-Die gemeinsame Startanweisung lesen, einen Eintrag auswählen und eine Aufgabe angeben. Für neue Sitzungen steht dieser englische Kopierbefehl bereit:
+Nutze diesen einen Befehl einmal in einer neuen KI-Unterhaltung. Beschreibe danach die Aufgabe in deinen eigenen Worten. Das Modell findet seinen Anbieter und das passende Modul; eine separate Karte oder ein Unterbefehl ist nicht nötig. [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-Der Link allein aktiviert kein Modell und erteilt keinen Repository-Zugriff. Wenn das Modell private NextAgora-Hinweise nicht lesen kann, die öffentliche Rollenkarte nutzen.
-
-- [Gemeinsamer Startleitfaden](START.md) · [Öffentliche NextAgora-Rollenkarte](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## Gehostete Assistenten
 

@@ -21,15 +21,13 @@ Her görevde zorunlu etik kontrolü: NextEthics’i, yapay zekâ desteği kurall
 
 ## NextHumanAI görevi başlatın
 
-Ortak başlangıç talimatını okuyun, aşağıdan bir girdi seçin ve görevinizi yazın. Yeni bir oturum için İngilizce kopyalanabilir komut:
+Bu tek ana komutu yeni sohbette bir kez kullan. Sonra görevini kendi sözlerinle anlat. Model kendi sağlayıcısını ve uygun modülü bulur; ayrı kart veya alt komut kopyalaman gerekmez. [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-Bağlantı, modeli kendiliğinden etkinleştirmez ve depo erişimi vermez. Model özel NextAgora talimatlarını okuyamıyorsa herkese açık rol kartını kullanın.
-
-- [Ortak başlangıç kılavuzu](START.md) · [Herkese açık NextAgora rol kartı](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## Barındırılan asistanlar
 

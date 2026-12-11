@@ -2,9 +2,13 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[首页](../README.md) · [供应商卡片](../Providers/README.md)
+[首页](../README.zh-CN.md) · [供应商卡片](../Providers/README.zh-CN.md)
 
-选择一个模块。每个页面都有一条主命令和子命令链接。
+每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。
+
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
 
 所有语言页面中可复制的命令均为英文。只提供你有权分享的信息。新会话必须能读取卡片；如果缺少伦理规则、访问权限或批准，相关工作应暂停。链接不会执行任务或授予权限。
 
