@@ -2,14 +2,14 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Komutlar](../README.tr.md) · [Sağlayıcı kartları](../../Providers/README.md) · [Modül kartı](../../Modules/NextGeo/README.md)
+[Komutlar](../README.tr.md) · [Sağlayıcı kartları](../../Providers/README.tr.md) · [Modül kartı](../../Modules/NextGeo/README.md)
 
 ## Ana komut
 
-Kullandığın yapay zekânın sağlayıcı kartı bağlantısını tek ana komuta yapıştır. Alt satıra modül için seçtiğin bir alt komutu ekle.
+Bu tek ana komutu yeni sohbette bir kez kullan. Sonra görevini kendi sözlerinle anlat. Model kendi sağlayıcısını ve uygun modülü bulur; ayrı kart veya alt komut kopyalaman gerekmez.
 
 ```text
-Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
 [Alt komutlar →](Subcommands/README.tr.md)

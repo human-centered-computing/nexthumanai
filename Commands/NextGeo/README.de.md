@@ -2,14 +2,14 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Befehle](../README.de.md) · [Anbieterkarten](../../Providers/README.md) · [Modulkarte](../../Modules/NextGeo/README.md)
+[Befehle](../README.de.md) · [Anbieterkarten](../../Providers/README.de.md) · [Modulkarte](../../Modules/NextGeo/README.md)
 
 ## Hauptbefehl
 
-Wähle die Karte deines KI-Anbieters und setze ihren Link in den einzigen Hauptbefehl ein. Füge in der nächsten Zeile einen Unterbefehl des Moduls hinzu.
+Nutze diesen einen Befehl einmal in einer neuen KI-Unterhaltung. Beschreibe danach die Aufgabe in deinen eigenen Worten. Das Modell findet seinen Anbieter und das passende Modul; eine separate Karte oder ein Unterbefehl ist nicht nötig.
 
 ```text
-Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
 [Unterbefehle →](Subcommands/README.de.md)
