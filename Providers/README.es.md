@@ -21,15 +21,13 @@ Control ético obligatorio antes de cada tarea: lee NextEthics, las reglas de as
 
 ## Iniciar una tarea de NextHumanAI
 
-Lee la instrucción de inicio común, elige una entrada y plantea una tarea. En una sesión nueva, puedes copiar este comando en inglés:
+Usa este único comando una vez en una conversación nueva. Después pide la tarea con tus propias palabras. El modelo identifica a su proveedor y el módulo adecuado; no necesitas pegar otra tarjeta ni un subcomando. [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-El enlace no activa por sí solo un modelo ni concede acceso al repositorio. Si el modelo no puede leer las instrucciones privadas de NextAgora, utiliza su ficha pública.
-
-- [Guía de inicio común](START.md) · [Ficha pública del rol de NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## Asistentes alojados
 

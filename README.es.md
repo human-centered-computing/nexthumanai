@@ -12,9 +12,9 @@ NextHumanAI ofrece instrucciones independientes del proveedor para la colaboraci
 
 [Comandos](Commands/README.es.md) · [Catálogo de módulos](MODULES.es.md) · [Instrucciones comunes](AGENTS.md) · [Prueba entre proveedores](TESTING.md)
 
-1. Abre la tarjeta de tu proveedor de IA y añade su enlace al comando principal.
-2. Elige un módulo y un subcomando, y envía ambos en el mismo mensaje. Los comandos copiables se mantienen en inglés en todos los idiomas.
-3. Ejemplo: continúa la última ronda abierta de NH-001 en NextAgora, solo como borrador. Adjunta únicamente material que puedas compartir. Un enlace de GitHub no ejecuta nada ni concede permisos.
+Usa este único comando una vez en una conversación nueva. Después pide la tarea con tus propias palabras. El modelo identifica a su proveedor y el módulo adecuado; no necesitas pegar otra tarjeta ni un subcomando. [START](Providers/START.md#copyable-first-instruction)
+
+Ejemplo: continúa la última ronda abierta de NH-001 en NextAgora, solo como borrador. Adjunta únicamente material que puedas compartir. Un enlace de GitHub no ejecuta nada ni concede permisos.
 
 ## Cómo funciona NextHumanAI
 

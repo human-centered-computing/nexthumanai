@@ -2,9 +2,9 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Ana komut](../README.tr.md) · [Sağlayıcı kartları](../../../Providers/README.md) · [Görev kartları](../../../Modules/NextContribution/Tasks/README.md)
+[Ana komut](../README.tr.md) · [Sağlayıcı kartları](../../../Providers/README.tr.md) · [Görev kartları](../../../Modules/NextContribution/Tasks/README.md)
 
-Bir alt komut seç. Gerekirse görevini veya paylaşılmasına izin verilen kaynağı ekle. Alt komutu ana komutun hemen altına yapıştır.
+Bunlar modülün isteğe bağlı örnekleridir. Başlangıçtan sonra aynı işi kendi sözlerinle isteyebilirsin.
 
 ## Standart görev
 

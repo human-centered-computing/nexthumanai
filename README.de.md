@@ -12,9 +12,9 @@ NextHumanAI bietet anbieterunabhängige Arbeitsanweisungen für die Zusammenarbe
 
 [Befehle](Commands/README.de.md) · [Modulkatalog](MODULES.de.md) · [Allgemeine Anweisungen](AGENTS.md) · [Anbietertest](TESTING.md)
 
-1. Öffne die Karte deines KI-Anbieters und füge den Link in den Hauptbefehl ein.
-2. Wähle das Modul und einen Unterbefehl. Sende beides in derselben Nachricht. Die kopierbaren Befehle bleiben in allen Sprachen englisch.
-3. Beispiel: Setze die letzte offene Runde von NH-001 in NextAgora als Entwurf fort. Übermittle nur freigegebene Inhalte. Ein GitHub-Link allein führt nichts aus und erteilt keine Berechtigung.
+Nutze diesen einen Befehl einmal in einer neuen KI-Unterhaltung. Beschreibe danach die Aufgabe in deinen eigenen Worten. Das Modell findet seinen Anbieter und das passende Modul; eine separate Karte oder ein Unterbefehl ist nicht nötig. [START](Providers/START.md#copyable-first-instruction)
+
+Beispiel: Setze die letzte offene Runde von NH-001 in NextAgora als Entwurf fort. Übermittle nur freigegebene Inhalte. Ein GitHub-Link allein führt nichts aus und erteilt keine Berechtigung.
 
 ## So arbeitet NextHumanAI
 

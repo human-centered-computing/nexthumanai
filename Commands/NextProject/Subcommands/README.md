@@ -4,7 +4,7 @@
 
 [Main command](../README.md) · [Provider cards](../../../Providers/README.md) · [Task cards](../../../Modules/NextProject/Tasks/README.md)
 
-Read a subcommand, add your task or permitted source if needed, and paste it immediately below the main command.
+These are optional module examples. After startup you can simply ask for the same work in your own words.
 
 ## Standard task
 

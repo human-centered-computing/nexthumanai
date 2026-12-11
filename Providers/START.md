@@ -6,11 +6,11 @@ This is a provider-neutral starting instruction for human–AI collaboration in 
 
 ## Copyable first instruction
 
-> Use the linked NextHumanAI Providers page as the entry point. Read its start guide, common rules and the required NextEthics policies. Identify your actual provider, select the matching NextLife module and task card, and work as NextHumanAI within my stated scope. If you cannot open the files, say what is inaccessible and ask for the smallest missing excerpt. Do not claim or use any write, approval, or publishing authority not actually granted. My task is: [one natural-language task].
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
 
-**Entry URL:** https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/README.md
-
-If a connected client is already configured to load this guide, a normal task request is enough. A bare URL may instead be treated as a link or summary request. For a fresh session, the copyable instruction plus the task is the dependable trigger. Where the platform supports saved instructions, a user or authorized administrator can install this start instruction explicitly; this repository change installs nothing in anyone's account and does not grant private access.
+Use this once per conversation, then ask for each task in ordinary language. The model identifies its actual provider and resolves its card; the user does not have to supply a provider-specific URL. If the provider cannot be verified, do not guess; ask only when the missing detail is needed to do the requested work. [Module commands](../Commands/README.md) are optional examples, not another activation step. A link alone does not send a message, grant access, or carry activation over to another conversation.
 
 ## Required ethics reading
 

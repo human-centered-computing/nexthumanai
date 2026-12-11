@@ -12,9 +12,9 @@ NextHumanAI rêwerzên karê hevkariya mirov û AI di NextLife de dide; ew bi da
 
 [Ferman](Commands/README.ku.md) · [Kataloga modulan](MODULES.ku.md) · [Rêwerzên hevpar](AGENTS.md) · [Testa dabînkeran](TESTING.md)
 
-1. Karta dabînkerê AI vekin û girêdana wê di fermana sereke de binivîsin.
-2. Modul û fermaneke binî hilbijêrin û wan di heman peyamê de bişînin. Fermanên ku tên kopîkirin di hemû zimanan de îngilîzî ne.
-3. Mînak: Di NextAgora de gera vekirî ya dawî ya NH-001 tenê wek pêşnûme bidomîne. Tenê agahiyên destûrdar bide. Girêdana GitHub bi tena xwe kar nade meşandin û destûrê nade.
+Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye. [START](Providers/START.md#copyable-first-instruction)
+
+Mînak: Di NextAgora de gera vekirî ya dawî ya NH-001 tenê wek pêşnûme bidomîne. Tenê agahiyên destûrdar bide. Girêdana GitHub bi tena xwe kar nade meşandin û destûrê nade.
 
 ## NextHumanAI çawa dixebite?
 

@@ -2,9 +2,9 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Fermana sereke](../README.ku.md) · [Kartên dabînkeran](../../../Providers/README.md) · [Kartên erkan](../../../Modules/NextHuman/Tasks/README.md)
+[Fermana sereke](../README.ku.md) · [Kartên dabînkeran](../../../Providers/README.ku.md) · [Kartên erkan](../../../Modules/NextHuman/Tasks/README.md)
 
-Fermaneke binî hilbijêre. Ger pêwîst be, erka xwe an çavkaniyeke destûrdar lê zêde bike û wê rasterast li bin fermana sereke binivîse.
+Ev mînakên vebijarkî yên modulê ne. Piştî destpêkê dikarî heman erkê bi gotinên xwe bixwazî.
 
 ## Erka standard
 
