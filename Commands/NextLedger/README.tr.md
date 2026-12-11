@@ -12,6 +12,24 @@ Bu tek ana komutu yeni sohbette bir kez kullan. Sonra görevini kendi sözlerinl
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-[Alt komutlar →](Subcommands/README.tr.md)
+## Alt komutlar
+
+### Standart görev
+
+```text
+Work as NextHumanAI using the NextLedger module. Explain what this receipt proves about version integrity and what it does not prove about the underlying facts.
+```
+
+### Başlamadan kontrol et
+
+```text
+Work as NextHumanAI using the NextLedger module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+```
+
+### Çıktıyı denetle
+
+```text
+Work as NextHumanAI using the NextLedger module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
+```
 
 Kopyalanabilir komutlar bütün dillerde İngilizcedir. Yalnızca paylaşmaya yetkili olduğun girdileri ver. Yeni oturum kartı okuyabilmeli; gerekli etik kural, erişim veya onay eksikse etkilenen iş durur. Bağlantı tek başına çalıştırma veya yetki vermez.
