@@ -1,15 +1,30 @@
 # NextHumanAI
 
+![Two people guide woven copper threads and a single luminous teal strand](assets/module-cover.webp)
+
 A provider-neutral instruction repository for human--AI collaboration in NextLife. **This repository contains English Markdown instructions, not an AI runtime or connector.** NextRoadmap remains the analysis and planning workspace. NextHuman defines collaboration criteria; NextHumanAI applies them as an assistance role. NextAI is optional technical infrastructure. People retain responsibility for decisions, approvals and releases.
 
 ## Start here
 
-[Providers](#providers) · [Modules](MODULES.md) · [Ethics first](#ethics-first)
+[Workflow](#how-nexthumanai-works) · [Providers](#providers) · [Modules](MODULES.md) · [Ethics first](#ethics-first)
 
 1. Read [common instructions](AGENTS.md).
 2. Pick a module from the [module catalog](MODULES.md). Open its README, then `ChatGPT/`, `Gemini/` or `OpenSource/`, then the relevant `Tasks/` card.
 3. Give a normal request, for example: “Help me with NH-001 in NextAgora as Dark Center, draft only.” If the model has not loaded this repository in that session, supply the link or approved excerpts first.
 4. See [the cross-provider test](TESTING.md). No external provider has been authorized or tested by the existence of this repository.
+
+## How NextHumanAI works
+
+![Workflow: human task, provider and module card, ethics and access checks, evidence-backed result, and human decision when required](assets/workflow.svg)
+
+[English diagram](assets/workflow.svg) · [Türkçe diyagram](assets/workflow.tr.svg) · [Deutsches Ablaufdiagramm](assets/workflow.de.svg)
+
+1. **Identify the request.** Match the actual provider, NextLife module, task card and relevant source revision.
+2. **Check rules and access.** Read NextEthics and the applicable module and role rules before substantive work. Stop the affected action if a required rule, authority or access is missing. Reading and drafting do not imply permission to write.
+3. **Prepare the result.** Keep evidence, inferences and proposals separate. If the task requires an authorized human decision, present the options, wait, and record the decision through NextApproval where required. A model does not grant approval.
+4. **Make the result traceable.** Report the scope, sources and revisions checked, what remains uncertain, status and next decision owner.
+
+**Example:** For a NextAgora discussion, NextHumanAI can prepare a sourced contribution. It does not post without permission or substitute for the author's decision to hand research to NextArticle. This diagram documents working rules; it is not a live orchestration engine.
 
 ## Scope
 55 active NextLife repositories visible on 11 December 2026 and a role card for each. Paths, commands and canonical content are English. A module profile is a working instruction, not evidence of a live service or a permission. Private source references remain subject to each repository’s permissions.
