@@ -41,3 +41,11 @@ Work as NextHumanAI using the NextAgora module. Read the NH-001 task card and th
 ```
 
 Fermanên ku têne kopîkirin di hemû zimanan de bi îngilîzî ne. Tenê agahiyên ku destûra parvekirina wan heye bide. Danişîna nû divê karibe kartê bixwîne. Heke rêgezên etîk, gihîştin an erêkirin tune bin, karê têkildar raweste. Girêdan bi tena xwe erkê nade meşandin û destûrê nade.
+
+### Beşdariya pejirandî li GitHub tomar bike
+
+Ji pêşnûmeyê cuda ye; berê destûr û weşana giştî kontrol bike.
+
+```text
+Work as NextHumanAI using NextAgora. Save the exact contribution I approved to the named NextAgora topic as its next discussion-round record. Verify the approved version, public-safe contents, latest round, 100-round cap, applicable ethics and repository and branch access first. Use a pull request, not a direct default-branch write. If the target, approved version or write access is missing, report what is missing and return a ready-to-save draft without writing. Do not merge or hand off unless separately authorized. Report the pull request link or the exact blocker.
+```

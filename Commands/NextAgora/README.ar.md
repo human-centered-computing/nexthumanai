@@ -41,3 +41,11 @@ Work as NextHumanAI using the NextAgora module. Read the NH-001 task card and th
 ```
 
 تبقى الأوامر القابلة للنسخ بالإنجليزية في جميع اللغات. لا تضف إلا مدخلات مصرحًا بمشاركتها. يجب أن تتمكن الجلسة من قراءة البطاقة؛ غياب القواعد الأخلاقية أو الوصول أو الموافقة يوقف العمل المعني. الرابط لا ينفّذ المهمة ولا يمنح الإذن.
+
+### حفظ مساهمة معتمدة على GitHub
+
+إجراء منفصل عن إعداد المسودة؛ تحقّق أولًا من الصلاحية وإمكانية النشر العلني.
+
+```text
+Work as NextHumanAI using NextAgora. Save the exact contribution I approved to the named NextAgora topic as its next discussion-round record. Verify the approved version, public-safe contents, latest round, 100-round cap, applicable ethics and repository and branch access first. Use a pull request, not a direct default-branch write. If the target, approved version or write access is missing, report what is missing and return a ready-to-save draft without writing. Do not merge or hand off unless separately authorized. Report the pull request link or the exact blocker.
+```

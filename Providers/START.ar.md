@@ -39,3 +39,9 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 اذكر نتيجة فحص المخطط والدليل والقراءة والكتابة. إذا لم يحدّد المستخدم وحدة أو مهمة، اعرض الوحدات المتاحة واسأل أولًا عن الوحدة. بعد الاختيار افتح صفحات الأخلاقيات والمهام والأوامر الخاصة بها، واعرض خيارين أو ثلاثة تم التحقق منها، وميّز المسودات عمّا يتطلّب صلاحية. اسأل عن المهمة إذا لم تكن واضحة فقط. إذا كانت المهمة واضحة وشروطها مستوفاة، تابع ضمن النطاق.
 
 إذا غاب وصول أو إذن ضروريان للمهمة، فاطلب فقط الإذن المحدّد أو أصغر مقتطف مصرح به. لا تطلب إذن الكتابة لمسودة؛ الوصول لا يعني الإذن بالفعل.
+
+## النص العام بعد اختيار الوحدة
+
+بعد اختيار الوحدة، لا يعني تعذّر فتح صفحة GitHub أنها خاصة. جرّب رابط النص الخام العام الدقيق لصفحة الأوامر أو المهام أو الأخلاقيات قبل الحكم بتعذّر الوصول. لا تخمّن مسار الترجمة؛ اتبع الرابط الأصلي عند الحاجة مع الحفاظ على لغة الرد. أوقف المهمة المتأثرة إذا تعذّر قراءة قاعدة إلزامية.
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.ar.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

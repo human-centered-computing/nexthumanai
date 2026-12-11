@@ -39,3 +39,9 @@ Ger modul an erk nehatibe diyarkirin, pêşî navên modulên ku ji kataloga Com
 Kontrolên rêza kar, katalog û gihîştinê ragihîne. Heke modul an erk nehatiye gotin, modulên heyî nîşan bide û berê modulê bipirse. Piştî hilbijartinê rûpelên etîk, erk û fermanan veke; du an sê vebijarkên piştrastkirî nîşan bide. Pêşnûmeyan ji karên ku destûr dixwazin cuda bike. Heke erk zelal be û şert amade bin, bêyî pirsa dubare di sînorê xwe de bidomîne.
 
 Heke ji bo erkê destûr an çavkaniyeke pêwîst kêm be, tenê destûra têkildar an beşa herî biçûk a destûrdar bixwaze. Ji bo pêşnûmeyê destûra nivîsandinê nexwaze; gihîştin destûra kirinê nîne.
+
+## Nivîsa xav piştî hilbijartina modulê
+
+Piştî hilbijartina modulê, nevenebûna rûpela GitHub delîla taybetbûnê nîne. Berê girêdana giştî ya nivîsa xav a rûpela ferman, erk an etîkê biceribîne. Riya wergerê texmîn neke; ger pêwîst be girêdana bingehîn bişopîne û bi zimanê hilbijartî bersiv bide. Heke rêgezeke pêwîst nehate xwendin, karê têkildar rawestîne.
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.ku.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

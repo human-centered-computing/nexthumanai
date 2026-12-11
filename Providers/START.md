@@ -59,3 +59,9 @@ When no module or task is given, first print a list of module names from the loc
 Report the workflow checks, catalog, read access and write status. List relevant or available NextLife modules found in the catalog. If the user has not named a module or task, ask which module they want first; do not offer module commands before that selection. After selection, open that module’s ethics, task and command pages, show two or three verified examples, distinguish drafts from actions that need authority, and ask which task to do if it is not clear. If the original message already identifies the module and task, proceed within scope after checking the prerequisites without asking again.
 
 If a necessary permission or source is missing for the chosen task, ask the user only for that specific access, choice or authorized excerpt. Do not request write access for an eligible read/draft task. Access alone does not authorize a write.
+
+## Public text fallback after module selection
+
+After module selection, a failed GitHub page read is not proof that a file is private. Try the exact public raw URL for each failed command, task or ethics page before calling it inaccessible. Do not guess translated paths: follow the canonical link if needed and keep the selected response language. If a mandatory rule still cannot be read, stop the affected task. Do not substitute generic examples for commands you have not read.
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

@@ -39,3 +39,9 @@ Modül veya görev belirtilmemişse önce seçilen dildeki Commands dizininden d
 Akış kontrollerini, komut dizinini, okuma erişimini ve yazma yetkisi durumunu bildir. Dizinden doğruladığın NextLife modüllerini göster. Kullanıcı modül veya görev belirtmediyse önce “NextLife’ın hangi modülünde çalışmak istiyorsun?” diye sor; seçmeden modül komutlarını sıralama. Modül seçilince etik, görev ve komut sayfalarını aç. Doğruladığın iki veya üç örnek göster ve taslak işleri izin veya onay gerektirenlerden ayır. Hangi görev istendiği belli değilse sor; modül ve görev zaten belliyse ön koşullar tamamlandığında tekrar sormadan ilerle.
 
 Seçilen görev için zorunlu bir izin ya da kaynak eksikse, kullanıcıdan yalnızca o erişimi, kararı veya paylaşılmasına izin verilen en küçük alıntıyı iste. Okuma veya taslak için yazma izni isteme. Teknik erişim, yazma onayı değildir.
+
+## Modül seçiminden sonra düz metin bağlantıları
+
+Modül seçiminden sonra GitHub sayfasının açılamaması dosyanın özel olduğunu göstermez. Komut, görev veya etik sayfası açılmazsa erişilemez demeden önce o dosyanın tam açık düz metin adresini dene. Çeviri yolunu tahmin etme: gerekirse ana belge bağlantısını izle ve seçilen dilde yanıt ver. Zorunlu kural hâlâ okunamıyorsa ilgili görevi durdur. Okumadığın komutların yerine genel örnekleri doğrulanmış gibi sunma.
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.tr.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.tr.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.tr.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

@@ -41,3 +41,11 @@ Work as NextHumanAI using the NextAgora module. Read the NH-001 task card and th
 ```
 
 コピーするコマンドはどの言語ページでも英語です。共有を許可された情報だけを渡してください。新しいセッションでカードを読める必要があります。倫理規則、アクセス権、承認が不足していれば該当作業を停止します。リンクだけでは実行も権限付与もされません。
+
+### 承認済みの寄稿を GitHub に保存
+
+下書きとは別の操作です。最初に書き込み権限と公開可否を確認します。
+
+```text
+Work as NextHumanAI using NextAgora. Save the exact contribution I approved to the named NextAgora topic as its next discussion-round record. Verify the approved version, public-safe contents, latest round, 100-round cap, applicable ethics and repository and branch access first. Use a pull request, not a direct default-branch write. If the target, approved version or write access is missing, report what is missing and return a ready-to-save draft without writing. Do not merge or hand off unless separately authorized. Report the pull request link or the exact blocker.
+```
