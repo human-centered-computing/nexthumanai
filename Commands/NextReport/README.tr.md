@@ -1,28 +1,17 @@
-# NextReport · Kullanıcı komutları
+# NextReport · Komutlar
 
-[English](README.md) · [Türkçe](README.tr.md) · [Tüm komutlar](../README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Modül kartı](../../Modules/NextReport/README.md) · [Görev kartları](../../Modules/NextReport/Tasks/README.md)
+[Komutlar](../README.tr.md) · [Sağlayıcı kartları](../../Providers/README.md) · [Modül kartı](../../Modules/NextReport/README.md)
 
-Yalnızca paylaşmaya yetkili olduğun görevi, bağlantıyı veya veriyi ekle. Bir komut erişim, yazma, gönderme, onay veya yayınlama yetkisi vermez.
+## Ana komut
 
-## Başlat
-
-```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextReport rolünde çalış. Belirtilen kitleye açık kanıtlardan rapor taslağı yaz; belirsizliği belirt ve kısıtlı kayıtları dışarıda tut.
-```
-
-## Başlamadan sınırları kontrol et
+Kullandığın yapay zekânın sağlayıcı kartı bağlantısını tek ana komuta yapıştır. Alt satıra modül için seçtiğin bir alt komutu ekle.
 
 ```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextReport rolünde çalış. Verdiğim iş için hangi dosya veya veri sürümüne, etik kurala ve yetkiye ihtiyaç olduğunu söyle. Eksik ya da erişilemeyen girdiyi işaretle. Henüz işlem yapma.
+Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
 ```
 
-## Çıktıyı kontrol et
+[Alt komutlar →](Subcommands/README.tr.md)
 
-```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextReport rolünde çalış. Sana verdiğim çıktının dayanaklarını, belirsiz kalan noktaları ve gerekiyorsa karar verecek insanı belirt. Doğrulayamadığın hiçbir işi yapılmış sayma.
-```
+Kopyalanabilir komutlar bütün dillerde İngilizcedir. Yalnızca paylaşmaya yetkili olduğun girdileri ver. Yeni oturum kartı okuyabilmeli; gerekli etik kural, erişim veya onay eksikse etkilenen iş durur. Bağlantı tek başına çalıştırma veya yetki vermez.

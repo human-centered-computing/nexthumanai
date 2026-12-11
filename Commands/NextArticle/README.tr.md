@@ -1,46 +1,17 @@
-# NextArticle · Kullanıcı komutları
+# NextArticle · Komutlar
 
-[English](README.md) · [Türkçe](README.tr.md) · [Tüm komutlar](../README.tr.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Modül kartı](../../Modules/NextArticle/README.md) · [Görev kartları](../../Modules/NextArticle/Tasks/README.md)
+[Komutlar](../README.tr.md) · [Sağlayıcı kartları](../../Providers/README.md) · [Modül kartı](../../Modules/NextArticle/README.md)
 
-Yalnızca paylaşmaya yetkili olduğun görevi, bağlantıyı veya veriyi ekle. Bir komut erişim, yazma, gönderme, onay veya yayınlama yetkisi vermez.
+## Ana komut
 
-## Başlat
-
-```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextArticle rolünde çalış. Bu yetkili taslakta atıfları kontrol et, desteksiz iddiaları göster ve gönderim yapmadan insan incelemesi için yol öner.
-```
-
-## Başlamadan sınırları kontrol et
+Kullandığın yapay zekânın sağlayıcı kartı bağlantısını tek ana komuta yapıştır. Alt satıra modül için seçtiğin bir alt komutu ekle.
 
 ```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextArticle rolünde çalış. Verdiğim iş için hangi dosya veya veri sürümüne, etik kurala ve yetkiye ihtiyaç olduğunu söyle. Eksik ya da erişilemeyen girdiyi işaretle. Henüz işlem yapma.
+Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
 ```
 
-## Çıktıyı kontrol et
+[Alt komutlar →](Subcommands/README.tr.md)
 
-```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextArticle rolünde çalış. Sana verdiğim çıktının dayanaklarını, belirsiz kalan noktaları ve gerekiyorsa karar verecek insanı belirt. Doğrulayamadığın hiçbir işi yapılmış sayma.
-```
-
-## Atıf incelemesi ve hakem yönlendirmesi
-
-[Özel görev kartı](../../Modules/NextArticle/Tasks/REVIEW-ROUTING/README.md)
-
-```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextArticle rolünde çalış. Yetkili tam sürümü kullan. Atıfların iddiaları destekleyip desteklemediğini kontrol et ve üç yolu insana sun: NextAgora’ya dön, yazara dön veya yayın hazırlığına geç. İnsan adına seçim yapma ya da gönderme.
-```
-
-## Yazara makale biçimini sor
-
-[Özel görev kartı](../../Modules/NextArticle/Tasks/FORMAT-SELECTION/README.md)
-
-```text
-Başlangıç kartını ve geçerli NextEthics kurallarını oku: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-NextHumanAI olarak NextArticle rolünde çalış. Onaylı araştırma devri için güncel makale biçimlerini göster ve yazardan bir veya birkaçını seçmesini iste. Seçim yoksa paket oluşturma. Onay varsa ama yazma yetkin yoksa yalnızca seçilen biçimlerin yerel komutlarını ver.
-```
+Kopyalanabilir komutlar bütün dillerde İngilizcedir. Yalnızca paylaşmaya yetkili olduğun girdileri ver. Yeni oturum kartı okuyabilmeli; gerekli etik kural, erişim veya onay eksikse etkilenen iş durur. Bağlantı tek başına çalıştırma veya yetki vermez.

@@ -1,28 +1,17 @@
-# NextForm · User commands
+# NextForm · Commands
 
-[English](README.md) · [Türkçe](README.tr.md) · [All commands](../README.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Module card](../../Modules/NextForm/README.md) · [Task cards](../../Modules/NextForm/Tasks/README.md)
+[Commands](../README.md) · [Provider cards](../../Providers/README.md) · [Module card](../../Modules/NextForm/README.md)
 
-Add only a task, link or data you are authorized to share. A command does not grant access or permission to write, send, approve or publish.
+## Main command
 
-## Start a task
-
-```text
-Read the start guide and applicable NextEthics rules: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-Work as NextHumanAI using the NextForm module. Draft an accessible form for this purpose with the fewest necessary fields and a clear retention owner.
-```
-
-## Check prerequisites before work
+Choose your AI’s provider card and paste its link in the one main command. On the next line paste one subcommand for the module.
 
 ```text
-Read the start guide and applicable NextEthics rules: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-Work as NextHumanAI using the NextForm module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
 ```
 
-## Review an existing result
+[Subcommands →](Subcommands/README.md)
 
-```text
-Read the start guide and applicable NextEthics rules: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md
-Work as NextHumanAI using the NextForm module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
-```
+The copyable commands are intentionally in English in all languages. Give only inputs you are allowed to share. A new session must be able to read the card; missing ethics, access or approval stops the affected work. A link does not execute a task or grant permissions.

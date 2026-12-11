@@ -1,63 +1,65 @@
-# NextHumanAI commands
+# NextHumanAI · Commands
 
-[English](README.md) · [Türkçe](README.tr.md) · [Home](../README.md) · [Providers](../Providers/README.md)
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-Open a module, copy the command you need, and give it to your AI. A link opens the command; it does not execute a task or grant access.
+[Home](../README.md) · [Provider cards](../Providers/README.md)
 
-| Module | Ready commands |
-| --- | --- |
-| [NextAgora](NextAgora/) | [English commands](NextAgora/README.md) |
-| [NextAgro](NextAgro/) | [English commands](NextAgro/README.md) |
-| [NextAI](NextAI/) | [English commands](NextAI/README.md) |
-| [NextApproval](NextApproval/) | [English commands](NextApproval/README.md) |
-| [NextArchitecture](NextArchitecture/) | [English commands](NextArchitecture/README.md) |
-| [NextArchive](NextArchive/) | [English commands](NextArchive/README.md) |
-| [NextArticle](NextArticle/) | [English commands](NextArticle/README.md) |
-| [NextAudit](NextAudit/) | [English commands](NextAudit/README.md) |
-| [NextCode](NextCode/) | [English commands](NextCode/README.md) |
-| [NextCollect](NextCollect/) | [English commands](NextCollect/README.md) |
-| [NextConfig](NextConfig/) | [English commands](NextConfig/README.md) |
-| [NextContribution](NextContribution/) | [English commands](NextContribution/README.md) |
-| [NextCouncil](NextCouncil/) | [English commands](NextCouncil/README.md) |
-| [NextData](NextData/) | [English commands](NextData/README.md) |
-| [NextDesign](NextDesign/) | [English commands](NextDesign/README.md) |
-| [NextDeveloper](NextDeveloper/) | [English commands](NextDeveloper/README.md) |
-| [NextDevOps](NextDevOps/) | [English commands](NextDevOps/README.md) |
-| [NextDocs](NextDocs/) | [English commands](NextDocs/README.md) |
-| [NextEnergy](NextEnergy/) | [English commands](NextEnergy/README.md) |
-| [NextEthics](NextEthics/) | [English commands](NextEthics/README.md) |
-| [NextFlow](NextFlow/) | [English commands](NextFlow/README.md) |
-| [NextForm](NextForm/) | [English commands](NextForm/README.md) |
-| [NextGeo](NextGeo/) | [English commands](NextGeo/README.md) |
-| [NextHuman](NextHuman/) | [English commands](NextHuman/README.md) |
-| [NextHumanCenteredTransformationArchitect](NextHumanCenteredTransformationArchitect/) | [English commands](NextHumanCenteredTransformationArchitect/README.md) |
-| [NextID](NextID/) | [English commands](NextID/README.md) |
-| [NextIntegration](NextIntegration/) | [English commands](NextIntegration/README.md) |
-| [NextIoT](NextIoT/) | [English commands](NextIoT/README.md) |
-| [NextKnowledge](NextKnowledge/) | [English commands](NextKnowledge/README.md) |
-| [NextLedger](NextLedger/) | [English commands](NextLedger/README.md) |
-| [NextLife](NextLife/) | [English commands](NextLife/README.md) |
-| [NextLifeFramework](NextLifeFramework/) | [English commands](NextLifeFramework/README.md) |
-| [NextLog](NextLog/) | [English commands](NextLog/README.md) |
-| [NextMessage](NextMessage/) | [English commands](NextMessage/README.md) |
-| [NextMonitor](NextMonitor/) | [English commands](NextMonitor/README.md) |
-| [NextNotify](NextNotify/) | [English commands](NextNotify/README.md) |
-| [NextOpenSource](NextOpenSource/) | [English commands](NextOpenSource/README.md) |
-| [NextOrg](NextOrg/) | [English commands](NextOrg/README.md) |
-| [NextPerson](NextPerson/) | [English commands](NextPerson/README.md) |
-| [NextProject](NextProject/) | [English commands](NextProject/README.md) |
-| [NextReport](NextReport/) | [English commands](NextReport/README.md) |
-| [NextResult](NextResult/) | [English commands](NextResult/README.md) |
-| [NextRoadmap](NextRoadmap/) | [English commands](NextRoadmap/README.md) |
-| [NextRole](NextRole/) | [English commands](NextRole/README.md) |
-| [NextSearch](NextSearch/) | [English commands](NextSearch/README.md) |
-| [NextSecurity](NextSecurity/) | [English commands](NextSecurity/README.md) |
-| [NextShield](NextShield/) | [English commands](NextShield/README.md) |
-| [NextStorage](NextStorage/) | [English commands](NextStorage/README.md) |
-| [NextSupport](NextSupport/) | [English commands](NextSupport/README.md) |
-| [NextTask](NextTask/) | [English commands](NextTask/README.md) |
-| [NextView](NextView/) | [English commands](NextView/README.md) |
-| [NextVision](NextVision/) | [English commands](NextVision/README.md) |
-| [NextVoice](NextVoice/) | [English commands](NextVoice/README.md) |
-| [NextVote](NextVote/) | [English commands](NextVote/README.md) |
-| [NextWater](NextWater/) | [English commands](NextWater/README.md) |
+Choose a module. Each page shows one main command and links to its subcommands.
+
+The copyable commands are intentionally in English in all languages. Give only inputs you are allowed to share. A new session must be able to read the card; missing ethics, access or approval stops the affected work. A link does not execute a task or grant permissions.
+
+- [NextAgora](NextAgora/README.md) · [Subcommands](NextAgora/Subcommands/README.md)
+- [NextAgro](NextAgro/README.md) · [Subcommands](NextAgro/Subcommands/README.md)
+- [NextAI](NextAI/README.md) · [Subcommands](NextAI/Subcommands/README.md)
+- [NextApproval](NextApproval/README.md) · [Subcommands](NextApproval/Subcommands/README.md)
+- [NextArchitecture](NextArchitecture/README.md) · [Subcommands](NextArchitecture/Subcommands/README.md)
+- [NextArchive](NextArchive/README.md) · [Subcommands](NextArchive/Subcommands/README.md)
+- [NextArticle](NextArticle/README.md) · [Subcommands](NextArticle/Subcommands/README.md)
+- [NextAudit](NextAudit/README.md) · [Subcommands](NextAudit/Subcommands/README.md)
+- [NextCode](NextCode/README.md) · [Subcommands](NextCode/Subcommands/README.md)
+- [NextCollect](NextCollect/README.md) · [Subcommands](NextCollect/Subcommands/README.md)
+- [NextConfig](NextConfig/README.md) · [Subcommands](NextConfig/Subcommands/README.md)
+- [NextContribution](NextContribution/README.md) · [Subcommands](NextContribution/Subcommands/README.md)
+- [NextCouncil](NextCouncil/README.md) · [Subcommands](NextCouncil/Subcommands/README.md)
+- [NextData](NextData/README.md) · [Subcommands](NextData/Subcommands/README.md)
+- [NextDesign](NextDesign/README.md) · [Subcommands](NextDesign/Subcommands/README.md)
+- [NextDeveloper](NextDeveloper/README.md) · [Subcommands](NextDeveloper/Subcommands/README.md)
+- [NextDevOps](NextDevOps/README.md) · [Subcommands](NextDevOps/Subcommands/README.md)
+- [NextDocs](NextDocs/README.md) · [Subcommands](NextDocs/Subcommands/README.md)
+- [NextEnergy](NextEnergy/README.md) · [Subcommands](NextEnergy/Subcommands/README.md)
+- [NextEthics](NextEthics/README.md) · [Subcommands](NextEthics/Subcommands/README.md)
+- [NextFlow](NextFlow/README.md) · [Subcommands](NextFlow/Subcommands/README.md)
+- [NextForm](NextForm/README.md) · [Subcommands](NextForm/Subcommands/README.md)
+- [NextGeo](NextGeo/README.md) · [Subcommands](NextGeo/Subcommands/README.md)
+- [NextHuman](NextHuman/README.md) · [Subcommands](NextHuman/Subcommands/README.md)
+- [NextHumanCenteredTransformationArchitect](NextHumanCenteredTransformationArchitect/README.md) · [Subcommands](NextHumanCenteredTransformationArchitect/Subcommands/README.md)
+- [NextID](NextID/README.md) · [Subcommands](NextID/Subcommands/README.md)
+- [NextIntegration](NextIntegration/README.md) · [Subcommands](NextIntegration/Subcommands/README.md)
+- [NextIoT](NextIoT/README.md) · [Subcommands](NextIoT/Subcommands/README.md)
+- [NextKnowledge](NextKnowledge/README.md) · [Subcommands](NextKnowledge/Subcommands/README.md)
+- [NextLedger](NextLedger/README.md) · [Subcommands](NextLedger/Subcommands/README.md)
+- [NextLife](NextLife/README.md) · [Subcommands](NextLife/Subcommands/README.md)
+- [NextLifeFramework](NextLifeFramework/README.md) · [Subcommands](NextLifeFramework/Subcommands/README.md)
+- [NextLog](NextLog/README.md) · [Subcommands](NextLog/Subcommands/README.md)
+- [NextMessage](NextMessage/README.md) · [Subcommands](NextMessage/Subcommands/README.md)
+- [NextMonitor](NextMonitor/README.md) · [Subcommands](NextMonitor/Subcommands/README.md)
+- [NextNotify](NextNotify/README.md) · [Subcommands](NextNotify/Subcommands/README.md)
+- [NextOpenSource](NextOpenSource/README.md) · [Subcommands](NextOpenSource/Subcommands/README.md)
+- [NextOrg](NextOrg/README.md) · [Subcommands](NextOrg/Subcommands/README.md)
+- [NextPerson](NextPerson/README.md) · [Subcommands](NextPerson/Subcommands/README.md)
+- [NextProject](NextProject/README.md) · [Subcommands](NextProject/Subcommands/README.md)
+- [NextReport](NextReport/README.md) · [Subcommands](NextReport/Subcommands/README.md)
+- [NextResult](NextResult/README.md) · [Subcommands](NextResult/Subcommands/README.md)
+- [NextRoadmap](NextRoadmap/README.md) · [Subcommands](NextRoadmap/Subcommands/README.md)
+- [NextRole](NextRole/README.md) · [Subcommands](NextRole/Subcommands/README.md)
+- [NextSearch](NextSearch/README.md) · [Subcommands](NextSearch/Subcommands/README.md)
+- [NextSecurity](NextSecurity/README.md) · [Subcommands](NextSecurity/Subcommands/README.md)
+- [NextShield](NextShield/README.md) · [Subcommands](NextShield/Subcommands/README.md)
+- [NextStorage](NextStorage/README.md) · [Subcommands](NextStorage/Subcommands/README.md)
+- [NextSupport](NextSupport/README.md) · [Subcommands](NextSupport/Subcommands/README.md)
+- [NextTask](NextTask/README.md) · [Subcommands](NextTask/Subcommands/README.md)
+- [NextView](NextView/README.md) · [Subcommands](NextView/Subcommands/README.md)
+- [NextVision](NextVision/README.md) · [Subcommands](NextVision/Subcommands/README.md)
+- [NextVoice](NextVoice/README.md) · [Subcommands](NextVoice/Subcommands/README.md)
+- [NextVote](NextVote/README.md) · [Subcommands](NextVote/Subcommands/README.md)
+- [NextWater](NextWater/README.md) · [Subcommands](NextWater/Subcommands/README.md)
