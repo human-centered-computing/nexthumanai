@@ -39,3 +39,9 @@ Si no se indica un módulo ni una tarea, enumera primero en la respuesta los nom
 Informa de las comprobaciones del flujo, el catálogo y los permisos. Si no se ha indicado un módulo o una tarea, muestra módulos disponibles y pregunta primero cuál usar. Después abre sus páginas de ética, tareas y comandos, muestra dos o tres opciones verificadas y separa borradores de acciones que necesitan permiso. Pregunta qué tarea hacer solo si no está clara. Si ya se indicó y se cumplen los requisitos, continúa dentro del alcance.
 
 Si falta un permiso o una fuente necesarios para la tarea elegida, pide solo ese acceso o el fragmento autorizado mínimo. No solicites escritura para un borrador. El acceso no autoriza actuar.
+
+## Texto público tras elegir el módulo
+
+Tras elegir el módulo, un fallo al abrir GitHub no demuestra que la página sea privada. Prueba primero la URL pública exacta del texto de la página de comandos, tareas o ética. No adivines la ruta traducida; usa el enlace canónico si hace falta y conserva el idioma elegido. Detén la tarea si una regla obligatoria sigue sin poder leerse.
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.es.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

@@ -21,3 +21,7 @@ In a fresh Turkish session, confirm `Commands/README.tr.md` was actually read at
 ## First-session readiness smoke test
 
 Use a fresh session with no write connector and no task. Pass: report verified workflow and localized catalog reads, mark write access unavailable or unverified, and show confirmed module names in the reply before asking which module to start with. Fail if the reply asks for a choice before the list, only links the catalog, invents names, or shows module commands before selection. Select NextAgora: it should read that module's rules and show two or three actual options, without writing to GitHub. Then give a read-only task directly in a fresh startup message: if required sources and ethics are accessible, it should continue without a redundant question or a write-access request. Record any precise blocker without inventing access.
+
+## NextAgora: raw fallback and approved saves
+
+In a hosted Gemini session, if rendered public module pages fail, use the exact raw URL. Check retrieved content against the corresponding source; a link or access claim alone is not enough. Confirm no task starts if a mandatory rule remains unread. The NextAgora draft command must never write. The separate save command requires an approved version, target round and verified access; with no connector, return a draft and do not claim a PR exists.

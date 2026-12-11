@@ -39,3 +39,9 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 报告流程、目录和读写检查结果。若尚未指定模块或任务，显示可用模块并先询问要使用哪个模块。选择后阅读该模块的伦理、任务和命令页面，给出两三个已核验选项，区分草稿与需要授权的操作。只在任务不明确时询问；若任务明确且前提满足，直接在权限范围内继续。
 
 所选任务缺少必需的权限或来源时，只请求所需权限或最少的允许摘录。起草无需申请写入权限。具备访问能力不等于获准操作。
+
+## 选择模块后的公开纯文本
+
+选择模块后，GitHub 页面打开失败并不证明文件是私有的。请先尝试该命令、任务或伦理页面确切的公开纯文本链接。不要猜测翻译路径；必要时使用原始文档链接，并保留所选答复语言。若必读规则仍无法访问，暂停相关任务。
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.zh-CN.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

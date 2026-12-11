@@ -41,3 +41,11 @@ Work as NextHumanAI using the NextAgora module. Read the NH-001 task card and th
 ```
 
 Kopyalanabilir komutlar bütün dillerde İngilizcedir. Yalnızca paylaşmaya yetkili olduğun girdileri ver. Yeni oturum kartı okuyabilmeli; gerekli etik kural, erişim veya onay eksikse etkilenen iş durur. Bağlantı tek başına çalıştırma veya yetki vermez.
+
+### Onaylı katkıyı GitHub’a kaydet
+
+Taslak hazırlamadan ayrı bir işlemdir. Önce yazma yetkisini ve içeriğin herkese açık paylaşılabilirliğini doğrula.
+
+```text
+Work as NextHumanAI using NextAgora. Save the exact contribution I approved to the named NextAgora topic as its next discussion-round record. Verify the approved version, public-safe contents, latest round, 100-round cap, applicable ethics and repository and branch access first. Use a pull request, not a direct default-branch write. If the target, approved version or write access is missing, report what is missing and return a ready-to-save draft without writing. Do not merge or hand off unless separately authorized. Report the pull request link or the exact blocker.
+```

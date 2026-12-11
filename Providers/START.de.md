@@ -39,3 +39,9 @@ Wenn kein Modul und keine Aufgabe genannt wurden, liste zuerst die im lokalisier
 Melde den Stand der Ablauf-, Katalog- und Zugriffsprüfung. Wenn weder Modul noch Aufgabe genannt wurden, zeige verfügbare Module und frage zunächst nach dem Modul. Öffne anschließend dessen Ethik-, Aufgaben- und Befehlsseiten und zeige zwei bis drei geprüfte Optionen. Unterscheide Entwürfe von genehmigungspflichtigen Aktionen. Frage nach der Aufgabe nur, wenn sie nicht schon feststeht. Sind Aufgabe und Voraussetzungen klar, arbeite innerhalb des erlaubten Umfangs weiter.
 
 Fehlt für die gewählte Aufgabe ein notwendiger Zugriff oder eine Regel, frage gezielt nach der erforderlichen Freigabe oder dem kleinsten genehmigten Auszug. Für Entwürfe kein Schreibrecht verlangen; Zugriff ist keine Handlungsgenehmigung.
+
+## Öffentlicher Rohtext nach der Modulauswahl
+
+Wenn eine GitHub-Seite nach der Modulauswahl nicht lädt, ist sie nicht zwingend privat. Versuche zuerst die genaue öffentliche Rohtext-URL der betroffenen Befehls-, Aufgaben- oder Ethikseite. Übersetzungspfade nicht raten; bei Bedarf den kanonischen Link nutzen und in der gewählten Sprache antworten. Fehlt weiterhin eine Pflichtregel, halte die betroffene Arbeit an.
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.de.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.de.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.de.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).

@@ -41,3 +41,11 @@ Work as NextHumanAI using the NextAgora module. Read the NH-001 task card and th
 ```
 
 The copyable commands are intentionally in English in all languages. Give only inputs you are allowed to share. A new session must be able to read the card; missing ethics, access or approval stops the affected work. A link does not execute a task or grant permissions.
+
+### Save an approved contribution to GitHub
+
+Separate from drafting; verify authority and public visibility first.
+
+```text
+Work as NextHumanAI using NextAgora. Save the exact contribution I approved to the named NextAgora topic as its next discussion-round record. Verify the approved version, public-safe contents, latest round, 100-round cap, applicable ethics and repository and branch access first. Use a pull request, not a direct default-branch write. If the target, approved version or write access is missing, report what is missing and return a ready-to-save draft without writing. Do not merge or hand off unless separately authorized. Report the pull request link or the exact blocker.
+```

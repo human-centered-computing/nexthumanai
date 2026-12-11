@@ -39,3 +39,9 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 フロー、一覧、読取・書込権限の確認結果を報告します。モジュールや依頼が指定されていなければ、使えるモジュールを示して先にどれを使うか尋ねます。選択後は該当する倫理・タスク・コマンドを読み、検証した選択肢を二、三件示し、下書きと許可が必要な作業を分けます。依頼が明確で条件が揃っていれば、同じ質問を繰り返さず許可された範囲で続けます。
 
 必要な権限または資料がなければ、その依頼に必要な許可や最小限の共有可能な抜粋だけを求めます。下書きに書き込み権限を求めません。アクセスできても実行の承認ではありません。
+
+## モジュール選択後の公開テキスト
+
+モジュール選択後に GitHub のページを開けなくても、非公開とは限りません。コマンド、タスク、倫理の各ページについて、正確な公開プレーンテキスト URL を試します。翻訳のパスを推測せず、必要なら正規リンクを使い、回答言語は維持します。必須ルールが読めなければ、該当作業を停止します。
+
+NextAgora: [Commands](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/NextAgora/README.ja.md) · [AI assistance](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/AI-ASSISTANCE.md) · [NextAgora ethics](https://raw.githubusercontent.com/human-centered-computing/nextethics/main/NextAgora/README.md) · [Task card](https://raw.githubusercontent.com/human-centered-computing/nextagora/main/NextHumanAI/NextAgora/README.md).
