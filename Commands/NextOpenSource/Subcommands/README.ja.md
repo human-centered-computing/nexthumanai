@@ -2,9 +2,9 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[メインコマンド](../README.ja.md) · [プロバイダーカード](../../../Providers/README.md) · [タスクカード](../../../Modules/NextOpenSource/Tasks/README.md)
+[メインコマンド](../README.ja.md) · [プロバイダーカード](../../../Providers/README.ja.md) · [タスクカード](../../../Modules/NextOpenSource/Tasks/README.md)
 
-サブコマンドを選び、必要なら依頼内容や使用を許可された資料を補足し、メインコマンドのすぐ下に貼り付けます。
+以下はモジュールの任意の例です。開始後は同じ依頼を自分の言葉で伝えられます。
 
 ## 標準タスク
 
