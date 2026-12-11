@@ -1,10 +1,10 @@
 # NextHumanAI
 
-![Two people guide woven copper threads and a single luminous teal strand](assets/module-cover.webp)
+![Next Human AI written in stars above two people weaving threads from four provider constellations](assets/module-cover-constellations.webp)
 
 A provider-neutral instruction repository for human--AI collaboration in NextLife. **This repository contains English Markdown instructions, not an AI runtime or connector.** NextRoadmap remains the analysis and planning workspace. NextHuman defines collaboration criteria; NextHumanAI applies them as an assistance role. NextAI is optional technical infrastructure. People retain responsibility for decisions, approvals and releases.
 
-**The weave.** Think of hosted assistants, APIs, downloadable models and local tools as constellations. Each can bring a different thread to the same work. NextHumanAI gives those contributions a common set of rules for ethics, evidence and accountability, but people choose what to weave into the result. A thread represents a possible contribution, not a live connection or permission.
+**The weave.** The 32 stars represent hosted assistants, APIs, downloadable models and local tools. Their light becomes thread as it approaches the weavers. NextHumanAI gives these different contributions a shared way to work with evidence, ethics and accountability. People decide which threads to use and what to make. The stars represent possible contributions, not live integrations, endorsements or permissions.
 
 ## Start here
 
@@ -23,7 +23,7 @@ A provider-neutral instruction repository for human--AI collaboration in NextLif
 
 1. **Identify the request.** Match the actual provider, NextLife module, task card and relevant source revision.
 2. **Check rules and access.** Read NextEthics and the applicable module and role rules before substantive work. Stop the affected action if a required rule, authority or access is missing. Reading and drafting do not imply permission to write.
-3. **Prepare the result.** Keep evidence, inferences and proposals separate. If the task requires an authorized human decision, present the options, wait, and record the decision through NextApproval where required. A model does not grant approval.
+3. **Prepare the result.** Keep evidence, inferences and proposals separate. If the task requires an authorized human decision, present the options, wait, and record the decision through NextApproval where required. A model does not grant approval, and NextApproval records the authorized human decision rather than making it.
 4. **Make the result traceable.** Report the scope, sources and revisions checked, what remains uncertain, status and next decision owner.
 
 **Example:** For a NextAgora discussion, NextHumanAI can prepare a sourced contribution. It does not post without permission or substitute for the author's decision to hand research to NextArticle. This diagram documents working rules; it is not a live orchestration engine.
