@@ -12,6 +12,24 @@ Usa este único comando una vez en una conversación nueva. Después pide la tar
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-[Subcomandos →](Subcommands/README.es.md)
+## Subcomandos
+
+### Tarea habitual
+
+```text
+Work as NextHumanAI using the NextAgro module. Compare my permitted field observations with agronomy sources and list options for the grower to verify.
+```
+
+### Comprobar antes de empezar
+
+```text
+Work as NextHumanAI using the NextAgro module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+```
+
+### Revisar un resultado existente
+
+```text
+Work as NextHumanAI using the NextAgro module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
+```
 
 Los comandos que se copian están en inglés en todos los idiomas. Añade solo información que puedas compartir. La sesión debe poder leer la tarjeta; si faltan reglas éticas, acceso o aprobación, se detiene el trabajo afectado. Un enlace no ejecuta nada ni concede permisos.
