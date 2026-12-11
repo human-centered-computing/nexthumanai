@@ -18,6 +18,10 @@
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ar.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Arabic (العربية) unless I explicitly ask to switch languages.
 ```
 
+### اختيار الوحدة بعد البدء
+
+يذكر النموذج ما تحقّق منه في المخطط والدليل، وما يمكن قراءته وحالة الكتابة. إذا لم تُذكر مهمة، يسأل أولًا عن وحدة NextLife المطلوبة. عند اختيارها يفتح صفحات الأخلاقيات والمهام والأوامر الخاصة بها ويعرض الخيارات التي تحقّق منها. لا حاجة إلى نسخ أمر فرعي.
+
 مثال: تابع آخر جولة مفتوحة من NH-001 في NextAgora على شكل مسودّة فقط. أرفق ما تستطيع مشاركته فقط. الرابط وحده لا ينفّذ المهمة ولا يمنح إذنًا.
 
 ## كيف يعمل NextHumanAI
