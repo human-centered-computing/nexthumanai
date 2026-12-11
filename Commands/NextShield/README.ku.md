@@ -12,6 +12,24 @@ Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi 
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-[Fermanên binî →](Subcommands/README.ku.md)
+## Fermanên binî
+
+### Erka standard
+
+```text
+Work as NextHumanAI using the NextShield module. Flag personal identifiers in the supplied authorized text and propose a minimally redacted draft.
+```
+
+### Berî kar kontrol bike
+
+```text
+Work as NextHumanAI using the NextShield module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+```
+
+### Encama heyî binirxîne
+
+```text
+Work as NextHumanAI using the NextShield module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
+```
 
 Fermanên ku têne kopîkirin di hemû zimanan de bi îngilîzî ne. Tenê agahiyên ku destûra parvekirina wan heye bide. Danişîna nû divê karibe kartê bixwîne. Heke rêgezên etîk, gihîştin an erêkirin tune bin, karê têkildar raweste. Girêdan bi tena xwe erkê nade meşandin û destûrê nade.
