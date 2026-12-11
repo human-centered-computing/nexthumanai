@@ -2,14 +2,14 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Ferman](../README.ku.md) · [Kartên dabînkeran](../../Providers/README.md) · [Karta modulê](../../Modules/NextDocs/README.md)
+[Ferman](../README.ku.md) · [Kartên dabînkeran](../../Providers/README.ku.md) · [Karta modulê](../../Modules/NextDocs/README.md)
 
 ## Fermana sereke
 
-Karta dabînkerê AI hilbijêre û girêdana wê di fermana sereke de binivîse. Di rêza din de fermaneke binî ya modulê pêve bike.
+Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye.
 
 ```text
-Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
 [Fermanên binî →](Subcommands/README.ku.md)
