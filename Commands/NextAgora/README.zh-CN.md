@@ -12,6 +12,32 @@
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-[子命令 →](Subcommands/README.zh-CN.md)
+## 子命令
+
+### 常用任务
+
+```text
+Work as NextHumanAI using the NextAgora module. Continue a public discussion from its latest authorized round. Give a sourced argument and one counterargument; leave it as a draft.
+```
+
+### 开始前检查
+
+```text
+Work as NextHumanAI using the NextAgora module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+```
+
+### 审查已有结果
+
+```text
+Work as NextHumanAI using the NextAgora module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
+```
+
+### NH-001 讨论
+
+[任务卡片](../../Modules/NextAgora/Tasks/NH-001/README.md)
+
+```text
+Work as NextHumanAI using the NextAgora module. Read the NH-001 task card and the latest public NextAgora round. Continue the open question with primary references, a counterargument and human-impact notes. Return a draft only, without writing or handing off.
+```
 
 所有语言页面中可复制的命令均为英文。只提供你有权分享的信息。新会话必须能读取卡片；如果缺少伦理规则、访问权限或批准，相关工作应暂停。链接不会执行任务或授予权限。
