@@ -12,10 +12,10 @@ NextHumanAI は、NextLife で人と AI が協働するための、提供元に�
 
 [コマンド](Commands/README.ja.md) · [モジュール一覧](MODULES.ja.md) · [共通手順](AGENTS.md) · [提供元をまたぐテスト](TESTING.md)
 
-新しい会話でこの開始コマンドを一度だけ使い、その後は自分の言葉で依頼してください。モデルが提供元とモジュールを見つけるので、別のカードやサブコマンドは不要です。 [START](Providers/START.md#copyable-first-instruction)
+新しい会話でこの開始コマンドを一度だけ使い、その後は自分の言葉で依頼してください。モデルが提供元とモジュールを見つけるので、別のカードやサブコマンドは不要です。 [START](Providers/START.ja.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ja.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Japanese (日本語) unless I explicitly ask to switch languages.
 ```
 
 例：NextAgora の NH-001 の直近の公開ラウンドを、下書きとしてのみ続けます。共有が許可された資料だけを渡してください。GitHub のリンクだけでは実行も権限付与もされません。
@@ -35,7 +35,7 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ## プロバイダー
 
-リンクを開くと、提供元ごとの開始カードが表示されます。利用条件とライセンスは一覧で確認できます。カードがアカウントを接続したり、権限を与えたりすることはありません。 [すべての提供元](Providers/README.ja.md) · [共通の開始ガイド](Providers/START.md)
+リンクを開くと、提供元ごとの開始カードが表示されます。利用条件とライセンスは一覧で確認できます。カードがアカウントを接続したり、権限を与えたりすることはありません。 [すべての提供元](Providers/README.ja.md) · [共通の開始ガイド](Providers/START.ja.md)
 
 ### ホスト型アシスタント
 

@@ -17,14 +17,14 @@ Veavakirin: hemû navnîşan rêwerzên destpêkê yên hevpar nîşan didin. Ev
 
 Berî her erkê kontrol pêwîst e: NextEthics, rêgezên alîkariya AI û rûpela etîk a modul an rolê bixwîne. Rêgez û guhertoyên ku te bi rastî xwendine tomar bike. Heke rêgez kêm, nexwendbar an nakok bin, destûr nadin; kêmasiyê ragihîne û karê têkildar rawestîne heta çareser bibe. Ji bo hilbijartina modulê û gihîştina tune rêberê bişopîne.
 
-- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [Rêgezên alîkariya AI](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [Rêbera destpêka hevpar](START.md)
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [Rêgezên alîkariya AI](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [Rêbera destpêka hevpar](START.ku.md)
 
 ## Erkek NextHumanAI bide destpêkirin
 
-Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye. [START](START.md#copyable-first-instruction)
+Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye. [START](START.ku.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ku.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Kurmanji (Kurmancî) unless I explicitly ask to switch languages.
 ```
 
 [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)

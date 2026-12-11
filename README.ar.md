@@ -12,10 +12,10 @@
 
 [الأوامر](Commands/README.ar.md) · [دليل الوحدات](MODULES.ar.md) · [التعليمات المشتركة](AGENTS.md) · [اختبار المزوّدين](TESTING.md)
 
-استخدم هذا الأمر مرة واحدة في محادثة جديدة، ثم اطلب المهمة بكلماتك. يحدّد النموذج مزوّده والوحدة المناسبة؛ لا حاجة إلى نسخ بطاقة أو أمر فرعي منفصل. [START](Providers/START.md#copyable-first-instruction)
+استخدم هذا الأمر مرة واحدة في محادثة جديدة، ثم اطلب المهمة بكلماتك. يحدّد النموذج مزوّده والوحدة المناسبة؛ لا حاجة إلى نسخ بطاقة أو أمر فرعي منفصل. [START](Providers/START.ar.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ar.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Arabic (العربية) unless I explicitly ask to switch languages.
 ```
 
 مثال: تابع آخر جولة مفتوحة من NH-001 في NextAgora على شكل مسودّة فقط. أرفق ما تستطيع مشاركته فقط. الرابط وحده لا ينفّذ المهمة ولا يمنح إذنًا.
@@ -35,7 +35,7 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ## المزوّدون
 
-يفتح كل رابط بطاقة بدء المزوّد. راجع الدليل لمعلومات الوصول والتراخيص. لا تربط البطاقات الحسابات ولا تمنح صلاحيات. [الدليل الكامل](Providers/README.ar.md) · [دليل البدء المشترك](Providers/START.md)
+يفتح كل رابط بطاقة بدء المزوّد. راجع الدليل لمعلومات الوصول والتراخيص. لا تربط البطاقات الحسابات ولا تمنح صلاحيات. [الدليل الكامل](Providers/README.ar.md) · [دليل البدء المشترك](Providers/START.ar.md)
 
 ### المساعدون المستضافون
 

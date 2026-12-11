@@ -17,14 +17,14 @@ Yapılandırma: tüm girdiler ortak başlangıç talimatına atıfta bulunur. Ba
 
 Her görevde zorunlu etik kontrolü: NextEthics’i, yapay zekâ desteği kurallarını ve ilgili modül/rol etik sayfasını okuyun. Gerçekten okuduğunuz sürümleri ve kuralları kaydedin. Eksik, okunamayan veya çelişkili kurallar izin vermez; eksikliği bildirin ve çözülene kadar etkilenen çalışmayı durdurun. Modül seçimi ve erişim engelleri için ortak kılavuzu kullanın.
 
-- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [Yapay zekâ destek kuralları](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [Ortak başlangıç kılavuzu](START.md)
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [Yapay zekâ destek kuralları](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [Ortak başlangıç kılavuzu](START.tr.md)
 
 ## NextHumanAI görevi başlatın
 
-Bu tek ana komutu yeni sohbette bir kez kullan. Sonra görevini kendi sözlerinle anlat. Model kendi sağlayıcısını ve uygun modülü bulur; ayrı kart veya alt komut kopyalaman gerekmez. [START](START.md#copyable-first-instruction)
+Bu tek ana komutu yeni sohbette bir kez kullan. Sonra görevini kendi sözlerinle anlat. Model kendi sağlayıcısını ve uygun modülü bulur; ayrı kart veya alt komut kopyalaman gerekmez. [START](START.tr.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.tr.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Turkish (Türkçe) unless I explicitly ask to switch languages.
 ```
 
 [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)

@@ -17,14 +17,14 @@ Configuración: todas las entradas remiten a la instrucción de inicio común. N
 
 Control ético obligatorio antes de cada tarea: lee NextEthics, las reglas de asistencia de IA y la página ética del módulo o rol correspondiente. Registra las reglas y versiones que realmente leíste. Si faltan normas, son ilegibles o se contradicen, informa y detén el trabajo afectado hasta resolverlo. Consulta la guía inicial para elegir módulo y gestionar la falta de acceso.
 
-- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [Reglas para la asistencia de IA](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [Guía de inicio común](START.md)
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [Reglas para la asistencia de IA](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [Guía de inicio común](START.es.md)
 
 ## Iniciar una tarea de NextHumanAI
 
-Usa este único comando una vez en una conversación nueva. Después pide la tarea con tus propias palabras. El modelo identifica a su proveedor y el módulo adecuado; no necesitas pegar otra tarjeta ni un subcomando. [START](START.md#copyable-first-instruction)
+Usa este único comando una vez en una conversación nueva. Después pide la tarea con tus propias palabras. El modelo identifica a su proveedor y el módulo adecuado; no necesitas pegar otra tarjeta ni un subcomando. [START](START.es.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.es.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Spanish (Español) unless I explicitly ask to switch languages.
 ```
 
 [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)

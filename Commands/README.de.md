@@ -7,7 +7,7 @@
 Nutze diesen einen Befehl einmal in einer neuen KI-Unterhaltung. Beschreibe danach die Aufgabe in deinen eigenen Worten. Das Modell findet seinen Anbieter und das passende Modul; eine separate Karte oder ein Unterbefehl ist nicht nötig.
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.de.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in German (Deutsch) unless I explicitly ask to switch languages.
 ```
 
 Die kopierbaren Befehle bleiben in allen Sprachen auf Englisch. Gib nur freigegebene Eingaben weiter. Eine neue Sitzung muss die Karte lesen können. Fehlende Ethikregeln, Zugriffsrechte oder Freigaben stoppen die betroffene Arbeit. Ein Link führt nichts aus und erteilt keine Berechtigung.

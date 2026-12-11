@@ -12,10 +12,10 @@ NextHumanAI ofrece instrucciones independientes del proveedor para la colaboraci
 
 [Comandos](Commands/README.es.md) · [Catálogo de módulos](MODULES.es.md) · [Instrucciones comunes](AGENTS.md) · [Prueba entre proveedores](TESTING.md)
 
-Usa este único comando una vez en una conversación nueva. Después pide la tarea con tus propias palabras. El modelo identifica a su proveedor y el módulo adecuado; no necesitas pegar otra tarjeta ni un subcomando. [START](Providers/START.md#copyable-first-instruction)
+Usa este único comando una vez en una conversación nueva. Después pide la tarea con tus propias palabras. El modelo identifica a su proveedor y el módulo adecuado; no necesitas pegar otra tarjeta ni un subcomando. [START](Providers/START.es.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.es.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Spanish (Español) unless I explicitly ask to switch languages.
 ```
 
 Ejemplo: continúa la última ronda abierta de NH-001 en NextAgora, solo como borrador. Adjunta únicamente material que puedas compartir. Un enlace de GitHub no ejecuta nada ni concede permisos.
@@ -35,7 +35,7 @@ Hay tarjetas para 55 módulos de NextLife. Las rutas y los comandos copiables es
 
 ## Proveedores
 
-Cada enlace abre la tarjeta de inicio del proveedor. Consulta el inventario para ver el acceso y las licencias. La tarjeta no conecta cuentas ni concede permisos. [Inventario completo](Providers/README.es.md) · [Guía de inicio común](Providers/START.md)
+Cada enlace abre la tarjeta de inicio del proveedor. Consulta el inventario para ver el acceso y las licencias. La tarjeta no conecta cuentas ni concede permisos. [Inventario completo](Providers/README.es.md) · [Guía de inicio común](Providers/START.es.md)
 
 ### Asistentes alojados
 
