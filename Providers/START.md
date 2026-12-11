@@ -12,6 +12,12 @@ This is a provider-neutral starting instruction for human–AI collaboration in 
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in English unless I explicitly ask to switch languages.
 ```
 
+## Load the command catalog
+
+At startup, read the command catalog for the selected response language. This is an index, not permission to run its examples. When the user gives a task, open only that module's command page and applicable task and ethics cards. Map their words to a matching command without forcing them to choose or paste one. Only report the files you actually read. If the standard GitHub view does not open, use the plain-text link. If access still fails, name the exact file and ask for the smallest authorized excerpt when the task needs it.
+
+[Command catalog](../Commands/README.md) · [Plain text](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/README.md)
+
 Use this once per conversation, then ask for each task in ordinary language. The model identifies its actual provider and resolves its card; the user does not have to supply a provider-specific URL. If the provider cannot be verified, do not guess; ask only when the missing detail is needed to do the requested work. [Module commands](../Commands/README.md) are optional examples, not another activation step. A link alone does not send a message, grant access, or carry activation over to another conversation.
 
 ## Response language
