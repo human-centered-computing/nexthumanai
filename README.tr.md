@@ -10,7 +10,7 @@ NextHumanAI, NextLife’ta insan ve yapay zekânın birlikte çalışması için
 
 ## Başlangıç
 
-[Komutlar](Commands/README.tr.md) · [Modül listesi](MODULES.md) · [Ortak talimatlar](AGENTS.md) · [Sağlayıcı testi](TESTING.md)
+[Komutlar](Commands/README.tr.md) · [Modül listesi](MODULES.tr.md) · [Ortak talimatlar](AGENTS.md) · [Sağlayıcı testi](TESTING.md)
 
 1. Kullandığın yapay zekânın sağlayıcı kartını aç ve bağlantısını ana komuta ekle.
 2. Komutlar sayfasından modülü ve bir alt komutu seç. İkisini aynı mesajda gönder. Kopyalanan komutlar tüm dillerde İngilizcedir.
@@ -31,7 +31,7 @@ NextHumanAI, NextLife’ta insan ve yapay zekânın birlikte çalışması için
 
 ## Sağlayıcılar
 
-Her bağlantı, ilgili sağlayıcının başlangıç kartını açar. Erişim ve lisans notları envanterde yer alır. Kartlar hesap bağlamaz veya yetki vermez. [Tam envanter](Providers/README.md) · [Ortak başlangıç kılavuzu](Providers/START.md)
+Her bağlantı, ilgili sağlayıcının başlangıç kartını açar. Erişim ve lisans notları envanterde yer alır. Kartlar hesap bağlamaz veya yetki vermez. [Tam envanter](Providers/README.tr.md) · [Ortak başlangıç kılavuzu](Providers/START.md)
 
 ### Barındırılan asistanlar
 
@@ -79,6 +79,6 @@ Her bağlantı, ilgili sağlayıcının başlangıç kartını açar. Erişim ve
 
 ## Önce etik
 
-[NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md) · [Yapay zekâ destek kuralları](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md)
+[NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md) · [Yapay zekâ destek kuralları](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.tr.md)
 
 Her görevden önce NextEthics’i, AI destek kurallarını ve ilgili modül veya rol kurallarını oku. Yalnızca gerçekten okuduğun sürümleri kaydet. Bir kural eksik, erişilemez veya çelişkiliyse bunu bildir ve etkilenen işi durdur.

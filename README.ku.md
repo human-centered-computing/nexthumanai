@@ -10,13 +10,15 @@ NextHumanAI rêwerzên karê hevkariya mirov û AI di NextLife de dide; ew bi da
 
 ## Ji vir dest pê bike
 
-[Ferman](Commands/README.ku.md) · [Kataloga modulan](MODULES.md) · [Rêwerzên hevpar](AGENTS.md) · [Testa dabînkeran](TESTING.md)
+[Ferman](Commands/README.ku.md) · [Kataloga modulan](MODULES.ku.md) · [Rêwerzên hevpar](AGENTS.md) · [Testa dabînkeran](TESTING.md)
 
 1. Karta dabînkerê AI vekin û girêdana wê di fermana sereke de binivîsin.
 2. Modul û fermaneke binî hilbijêrin û wan di heman peyamê de bişînin. Fermanên ku tên kopîkirin di hemû zimanan de îngilîzî ne.
 3. Mînak: Di NextAgora de gera vekirî ya dawî ya NH-001 tenê wek pêşnûme bidomîne. Tenê agahiyên destûrdar bide. Girêdana GitHub bi tena xwe kar nade meşandin û destûrê nade.
 
 ## NextHumanAI çawa dixebite?
+
+![Diyagrama rêza karê NextHumanAI](assets/workflow.ku.svg)
 
 1. Mirov erkê diyar dike; model dabînker, modul, erk û guhertoya çavkaniyê dibîne.
 2. Berî karê NextEthics û rêgezên têkildar bixwîne; gihîştin û destûran kontrol bike. Heke rêgezek kêm an nakok be, karê têkildar rawestîne.
@@ -29,7 +31,7 @@ Ji bo 55 modulên NextLife kartên karê hene. Rê û fermanên kopîkirinê în
 
 ## Dabînker
 
-Her girêdan karta destpêkê ya dabînker vekirî dike. Agahiyên gihîştinê û lîsansê di lîsteyê de ne. Kart ne hesabê girê dide ne jî destûrê dide. [Lîsteya tevahî](Providers/README.md) · [Rêbera destpêka hevpar](Providers/START.md)
+Her girêdan karta destpêkê ya dabînker vekirî dike. Agahiyên gihîştinê û lîsansê di lîsteyê de ne. Kart ne hesabê girê dide ne jî destûrê dide. [Lîsteya tevahî](Providers/README.ku.md) · [Rêbera destpêka hevpar](Providers/START.md)
 
 ### Alîkarên serhêl
 

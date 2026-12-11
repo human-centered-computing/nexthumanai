@@ -10,7 +10,7 @@ NextHumanAI bietet anbieterunabhängige Arbeitsanweisungen für die Zusammenarbe
 
 ## Erste Schritte
 
-[Befehle](Commands/README.de.md) · [Modulkatalog](MODULES.md) · [Allgemeine Anweisungen](AGENTS.md) · [Anbietertest](TESTING.md)
+[Befehle](Commands/README.de.md) · [Modulkatalog](MODULES.de.md) · [Allgemeine Anweisungen](AGENTS.md) · [Anbietertest](TESTING.md)
 
 1. Öffne die Karte deines KI-Anbieters und füge den Link in den Hauptbefehl ein.
 2. Wähle das Modul und einen Unterbefehl. Sende beides in derselben Nachricht. Die kopierbaren Befehle bleiben in allen Sprachen englisch.
@@ -31,7 +31,7 @@ Es gibt Arbeitskarten für 55 NextLife-Module. Pfade und kopierbare Befehle sind
 
 ## Anbieter
 
-Die Links öffnen die jeweilige Startkarte. Zugriff und Lizenzen stehen im Verzeichnis. Eine Karte verbindet kein Konto und erteilt keine Berechtigung. [Vollständiges Verzeichnis](Providers/README.md) · [Gemeinsamer Einstieg](Providers/START.md)
+Die Links öffnen die jeweilige Startkarte. Zugriff und Lizenzen stehen im Verzeichnis. Eine Karte verbindet kein Konto und erteilt keine Berechtigung. [Vollständiges Verzeichnis](Providers/README.de.md) · [Gemeinsamer Einstieg](Providers/START.md)
 
 ### Gehostete Assistenten
 
@@ -79,6 +79,6 @@ Die Links öffnen die jeweilige Startkarte. Zugriff und Lizenzen stehen im Verze
 
 ## Ethik zuerst
 
-[NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) · [Regeln für KI-Unterstützung](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md)
+[NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) · [Regeln für KI-Unterstützung](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.de.md)
 
 Vor jeder Aufgabe NextEthics, die Regeln für KI-Unterstützung und die zutreffenden Modul- und Rollenregeln lesen. Nur tatsächlich konsultierte Versionen dokumentieren. Fehlende, unlesbare oder widersprüchliche Regeln melden und die betroffene Arbeit anhalten.

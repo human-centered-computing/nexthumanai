@@ -10,13 +10,15 @@ NextHumanAI ofrece instrucciones independientes del proveedor para la colaboraci
 
 ## Primeros pasos
 
-[Comandos](Commands/README.es.md) · [Catálogo de módulos](MODULES.md) · [Instrucciones comunes](AGENTS.md) · [Prueba entre proveedores](TESTING.md)
+[Comandos](Commands/README.es.md) · [Catálogo de módulos](MODULES.es.md) · [Instrucciones comunes](AGENTS.md) · [Prueba entre proveedores](TESTING.md)
 
 1. Abre la tarjeta de tu proveedor de IA y añade su enlace al comando principal.
 2. Elige un módulo y un subcomando, y envía ambos en el mismo mensaje. Los comandos copiables se mantienen en inglés en todos los idiomas.
 3. Ejemplo: continúa la última ronda abierta de NH-001 en NextAgora, solo como borrador. Adjunta únicamente material que puedas compartir. Un enlace de GitHub no ejecuta nada ni concede permisos.
 
 ## Cómo funciona NextHumanAI
+
+![Diagrama del flujo de trabajo de NextHumanAI](assets/workflow.es.svg)
 
 1. La persona define la tarea; el modelo identifica proveedor, módulo, tarea y revisión relevante.
 2. Antes de actuar, consulta NextEthics, comprueba las reglas aplicables, el acceso y los permisos. Detén la parte afectada si falta una regla o hay conflicto.
@@ -29,7 +31,7 @@ Hay tarjetas para 55 módulos de NextLife. Las rutas y los comandos copiables es
 
 ## Proveedores
 
-Cada enlace abre la tarjeta de inicio del proveedor. Consulta el inventario para ver el acceso y las licencias. La tarjeta no conecta cuentas ni concede permisos. [Inventario completo](Providers/README.md) · [Guía de inicio común](Providers/START.md)
+Cada enlace abre la tarjeta de inicio del proveedor. Consulta el inventario para ver el acceso y las licencias. La tarjeta no conecta cuentas ni concede permisos. [Inventario completo](Providers/README.es.md) · [Guía de inicio común](Providers/START.md)
 
 ### Asistentes alojados
 

@@ -10,13 +10,15 @@ NextHumanAI 为 NextLife 中的人机协作提供不依赖特定供应商的工�
 
 ## 从这里开始
 
-[命令](Commands/README.zh-CN.md) · [模块目录](MODULES.md) · [通用指引](AGENTS.md) · [跨供应商测试](TESTING.md)
+[命令](Commands/README.zh-CN.md) · [模块目录](MODULES.zh-CN.md) · [通用指引](AGENTS.md) · [跨供应商测试](TESTING.md)
 
 1. 打开所用 AI 的供应商卡片，将其链接填入主命令。
 2. 从命令目录选择模块及一条子命令，把两条命令放在同一条消息里。所有页面中可复制的命令均为英文。
 3. 示例：继续 NextAgora 中 NH-001 最近一轮公开讨论，只输出草稿。仅提供你有权分享的材料。GitHub 链接本身不能执行任务或授予权限。
 
 ## NextHumanAI 的工作方式
+
+![NextHumanAI 工作流程图](assets/workflow.zh-CN.svg)
 
 1. 由人说明任务，模型确认对应的供应商、模块、任务和资料版本。
 2. 开始前读取 NextEthics 和适用规则，核验访问权限。规则缺失、不可读或冲突时，暂停相关工作。
@@ -29,7 +31,7 @@ NextHumanAI 为 NextLife 中的人机协作提供不依赖特定供应商的工�
 
 ## 供应商
 
-每个链接打开对应的入门卡片。访问和许可信息请查看完整目录。卡片不会连接账户或授予权限。 [完整目录](Providers/README.md) · [通用入门指南](Providers/START.md)
+每个链接打开对应的入门卡片。访问和许可信息请查看完整目录。卡片不会连接账户或授予权限。 [完整目录](Providers/README.zh-CN.md) · [通用入门指南](Providers/START.md)
 
 ### 托管助手
 
