@@ -25,3 +25,13 @@ Di destpêkê de kataloga fermanan bi zimanê bersivê yê hilbijartî bixwîne.
 Dabînker û modulê piştrast bike. Berî her erkê NextEthics û rêgezên modul û rolê bixwîne. Heke rêgez, destûr an gihîştin kêm be, karê têkildar rawestîne. Ger pêwîst be, li biryara mirov bisekine.
 
 [START · English](START.md) · [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.ku.md)
+
+## Kontrola amadebûnê di destpêkê de
+
+[Diyagrama kar](../assets/workflow.ku.svg) · [Diyagram wek nivîsa sade](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.ku.svg)
+
+Berî ku tu erkekê bimeşînî, diyagram û kataloga fermanan bi zimanê hilbijartî veke. Ger diyagram neyê nîşandan, nivîsa SVG an beşa README ya heman zimanê bixwîne û bêje ku te wêne nedîtiye.
+
+Bêje kîjan pelên GitHub bi rastî vebûn. Kontrol bike ku girêdaneke destûrdar heye an na. Ji bo depo û şaxa navkirî tenê agahiyên destûrê yên xwendinê kontrol bike. Ger delîl tune be, bêje ku destûra nivîsandinê nehatiye piştrastkirin; bê girêdana nivîsandinê tenê bixwîne an pêşnûme amade bike. Ji bo testê tu pel, şax, issue an pull request çêneke. Gihîştina teknîkî destûra bikarhêner nîne.
+
+Diyagram, katalog û rewşa gihîştina xwendin û nivîsandinê kurt ragihîne. Du an sê fermanên ji pelên ku hatine xwendin nîşan bide; pêşnûmeyan ji karên ku destûr dixwazin cuda bike. Heke erk tune be bipirse ka kes çi dixwaze. Heke erk diyarkirî ye û şert amade ne, bêyî pirsa dubare di sînorê erkê de bidomîne.

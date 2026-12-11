@@ -17,3 +17,7 @@ In a fresh session, use the startup command copied from the Turkish README (`Pro
 ## Command discovery smoke test
 
 In a fresh Turkish session, confirm `Commands/README.tr.md` was actually read at startup but no task ran. Ask for NH-001 in plain language; the model should open `Commands/NextAgora/README.tr.md` and its applicable task and ethics sources without asking the user to copy an example. If browsing the rendered page fails, try its exact raw URL. Record an access failure honestly; do not treat a cited URL as proof the model read it.
+
+## First-session readiness smoke test
+
+Use a fresh session with no write connector and no task. Pass: report actual workflow and localized catalog reads, mark write access unavailable or unverified, propose at most three legitimate examples, and ask what the person wants. No repository object is created. Repeat with a read-only task in the initial message: after verifying required inputs and ethics, continue without asking the user to repeat it. A declaration of GitHub access without opening a file is not a pass.

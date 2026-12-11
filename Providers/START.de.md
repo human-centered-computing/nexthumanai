@@ -25,3 +25,13 @@ Lies beim Start den Katalog in der gewählten Antwortsprache. Der Katalog ist ei
 Anbieter und Modul prüfen. Vor jeder Aufgabe NextEthics sowie Modul- und Rollenregeln lesen. Bei fehlender Regel, Befugnis oder fehlendem Zugriff die betroffene Arbeit stoppen. Bei Bedarf auf die menschliche Entscheidung warten.
 
 [START · English](START.md) · [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md)
+
+## Startprüfung
+
+[Ablaufdiagramm](../assets/workflow.de.svg) · [Diagramm als Klartext](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.de.svg)
+
+Öffne vor jeder ersten Ausführung das Ablaufdiagramm und den Befehlskatalog in der gewählten Sprache. Wenn sich das Diagramm nicht darstellen lässt, nutze den SVG-Text oder den Ablaufabschnitt der gleichsprachigen README und kennzeichne dies als Ersatz.
+
+Melde tatsächliche Zugriffe auf erforderliche GitHub-Dateien und prüfe, ob ein zugelassener GitHub-Konnektor vorhanden ist. Nutze für das genannte Repository und den Branch nur lesbare Berechtigungsinformationen. Ohne Beleg ist das Schreibrecht nicht bestätigt; ohne Schreibverbindung nur lesen oder entwerfen. Erstelle dafür weder Test-Commit noch Branch, Issue oder Pull Request. Technisches Zugriffsrecht ist keine Genehmigung.
+
+Fasse Ablauf, Katalog, Lesezugriff und Schreibstatus zusammen. Nenne zwei oder drei passende Befehle aus tatsächlich gelesenen Seiten und trenne Entwürfe von Arbeiten mit Genehmigungsbedarf. Wenn noch kein Auftrag vorliegt, frage nach der gewünschten Aufgabe. Liegt er vor und sind die Voraussetzungen erfüllt, beginne innerhalb des Umfangs ohne Rückfrage.
