@@ -10,3 +10,7 @@ A provider-neutral instruction repository for human--AI collaboration in NextLif
 
 ## Scope
 55 active NextLife repositories visible on 11 December 2026 and a role card for each. Paths, commands and canonical content are English. A module profile is a working instruction, not evidence of a live service or a permission. Private source references remain subject to each repository’s permissions.
+
+## AI provider inventory
+
+[Providers](Providers/README.md) records the initial set of hosted assistants, inference endpoints, downloadable models and runtimes, with separate license and free/paid access notes. ChatGPT configuration is the next phase; no model is connected by this inventory.
