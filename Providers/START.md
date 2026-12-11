@@ -18,7 +18,7 @@ Use this once per conversation, then ask for each task in ordinary language. The
 
 Use English for responses by default after entering from this guide. Keep this choice if the task command is in another language. Switch only when the user asks, and keep original source titles and exact identifiers intact.
 
-A locale-specific START link is an explicit response-language choice. Do not infer a locale from an unshared GitHub tab or the language of the example command.
+A locale-specific START link is an explicit response-language choice. Reading this English reference from another card does not reset a previously selected language. Do not infer a locale from an unshared GitHub tab or the language of the example command.
 
 ## Required ethics reading
 
