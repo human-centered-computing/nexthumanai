@@ -9,6 +9,10 @@
 
 **Configuration:** All inventoried entries refer to a shared start instruction. No provider connection, persisted profile or software installation is implied. The existing 55 NextLife module cards remain under [Modules](../MODULES.md).
 
+## Ethics before work
+
+**Required ethics check (before every task):** Read [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md), its [AI assistance rules](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md), and the relevant module/role ethics page. Record the rules and versions actually read. Missing, unreadable or conflicting rules do not grant permission; report the gap and stop any affected work until it is resolved. Use [the common start guide](START.md) to select the module and handle unavailable access.
+
 ## Start a NextHumanAI task
 
 [Read the shared start instruction](START.md), then select an entry below and give a task. For a fresh session: **“Read this Providers page and its start instruction. Work as NextHumanAI on [your task].”** The link does not activate a model by itself or grant repository access. Use the [public NextAgora role card](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md) if the model cannot read private NextAgora guidance.

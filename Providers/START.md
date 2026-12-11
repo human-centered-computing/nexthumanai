@@ -6,11 +6,15 @@ This is a provider-neutral starting instruction for human–AI collaboration in 
 
 ## Copyable first instruction
 
-> Use the linked NextHumanAI Providers page as the entry point. Read its start guide and common rules. Identify your actual provider, select the matching NextLife module and task card, and work as NextHumanAI within my stated scope. If you cannot open the files, say what is inaccessible and ask for the smallest missing excerpt. Do not claim or use any write, approval, or publishing authority not actually granted. My task is: [one natural-language task].
+> Use the linked NextHumanAI Providers page as the entry point. Read its start guide, common rules and the required NextEthics policies. Identify your actual provider, select the matching NextLife module and task card, and work as NextHumanAI within my stated scope. If you cannot open the files, say what is inaccessible and ask for the smallest missing excerpt. Do not claim or use any write, approval, or publishing authority not actually granted. My task is: [one natural-language task].
 
 **Entry URL:** https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/README.md
 
 If a connected client is already configured to load this guide, a normal task request is enough. A bare URL may instead be treated as a link or summary request. For a fresh session, the copyable instruction plus the task is the dependable trigger. Where the platform supports saved instructions, a user or authorized administrator can install this start instruction explicitly; this repository change installs nothing in anyone's account and does not grant private access.
+
+## Required ethics reading
+
+Read [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) and [AI assistance rules](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) for each new task; identify the module, then read its module and applicable role rules before substantive work. Record a version or a verifiable source reference for each rule. Refresh when the task, audience, data, revision or scope changes. If rules cannot be read or the applicable module policy cannot be verified, state what is missing; restrict work to navigation and safe clarification, not affected execution. Never assume the absence of a policy is permission, and do not copy private rules to another service without authorization.
 
 ## How to resolve the task
 

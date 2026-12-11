@@ -14,3 +14,7 @@ A provider-neutral instruction repository for human--AI collaboration in NextLif
 ## AI provider inventory
 
 [Providers](Providers/README.md) records the initial set of hosted assistants, inference endpoints, downloadable models and runtimes, with separate license and free/paid access notes. [Shared start instruction](Providers/START.md) applies to all inventoried entries. No provider is connected or configured in an account by these files.
+
+## Ethics first
+
+**Required ethics check (before every task):** Read [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md), its [AI assistance rules](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md), and the relevant module/role ethics page. Record the rules and versions actually read. Missing, unreadable or conflicting rules do not grant permission; report the gap and stop any affected work until it is resolved. Use [the common start guide](Providers/START.md) to select the module and handle unavailable access.
