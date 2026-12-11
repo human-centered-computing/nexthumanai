@@ -40,3 +40,7 @@ A language-specific Providers/START link or an explicit language in the startup 
 ## Command discovery
 
 At session startup, read the selected language’s Commands index linked by the START guide. Load the relevant module command page and applicable task and ethics cards only when a task is named. Commands are optional examples for matching a plain-language request, not authority to execute. Use the exact raw public URL as a fallback when the GitHub view fails; state which source version you actually read and stop affected work if mandatory input or authorization is unavailable.
+
+## Read-only startup readiness
+
+Verify the workflow and locale catalog from the START guide, and report precisely which required GitHub files you actually read. Inspect only read-only metadata to assess connector and repository/branch permissions. If no target is named, do not say that writing is verified. No test writes, credentials, or invented approval. Offer a few available task examples with their limits, and ask what the user wants only when no task was given. A startup report is not permission to execute actions.

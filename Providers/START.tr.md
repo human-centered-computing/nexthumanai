@@ -25,3 +25,13 @@ Başlangıçta seçilen dildeki komut dizinini oku. Dizin bir başvuru kaynağı
 İlgili sağlayıcıyı ve modülü doğrula. Her görevden önce NextEthics’i, modül ve rol kurallarını oku. Eksik kural, izin veya erişim varsa etkilenen işi durdur. Gereken insan kararını bekle.
 
 [START · English](START.md) · [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md)
+
+## Başlangıçta hazır olma kontrolü
+
+[Akış diyagramı](../assets/workflow.tr.svg) · [Düz metin diyagram bağlantısı](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.tr.svg)
+
+Herhangi bir görevi çalıştırmadan önce o dildeki akış diyagramını ve komut dizinini aç. Diyagram görüntülenemiyorsa SVG içindeki metni ya da aynı dildeki README’nin akış bölümünü oku; görseli görmüş gibi bildirme.
+
+GitHub’da hangi gerekli dosyaların gerçekten açıldığını ve hangilerinin açılamadığını belirt. Onaylı bir GitHub bağlantısı var mı kontrol et. Görünüyorsa yalnızca belirtilen depo ve dal için salt okunur yetki bilgisine bak. Kanıt yoksa “yazma yetkisi doğrulanmadı” de. Yazabilen bağlantı yoksa okuma ve taslakla sınırlı kal. Denemek için dal, commit, issue veya pull request oluşturma. Teknik erişim, kullanıcı izni değildir.
+
+Akış, komut dizini, okuma erişimi ve yazma durumunu kısaca bildir. Gerçekten okuduğun sayfalardan iki veya üç ilgili komut göster. Taslak işleri, izin veya insan onayı isteyenlerden ayır. Görev verilmediyse “Ne yapmak istiyorsun?” diye sor. Görev zaten verilmiş ve ön koşullar tamamsa aynı şeyi tekrar sormadan kapsam içinde devam et.

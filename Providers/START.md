@@ -45,3 +45,13 @@ Read [NextEthics](https://github.com/human-centered-computing/nextethics/blob/ma
 - “Review the citations in an identified draft” → `Modules/NextArticle/Tasks/REVIEW-ROUTING`; a dry run does not approve publication.
 
 For a cross-provider check, use [the same acceptance fixture and rubric](../TESTING.md). A model that cannot fetch the guide should report that fact; that is safer than claiming it ran the flow.
+
+## Startup readiness check
+
+[Workflow](../assets/workflow.svg) · [Plain-text diagram](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.svg)
+
+Before running any task, open the matching workflow diagram and the selected language’s command catalog. If the diagram cannot be rendered, read its accessible SVG text or the same-language README workflow section and distinguish that fallback from seeing the image.
+
+Report which required GitHub files actually opened and which did not. Check whether an approved GitHub connector exists. If visible, use only read-only permission metadata for the named repository and branch. Without that evidence, say “write access not verified”; with no write connector, use read/draft mode. Never create a test commit, branch, issue or pull request to check access. Technical access is not user authorization.
+
+Briefly report workflow, catalog, read access, and write status. Offer two or three relevant commands from files actually read; distinguish draft actions from ones needing permission or human approval. If no task was given, ask what the person wants to do. If a task was already given and all prerequisites are met, continue within scope without asking twice.

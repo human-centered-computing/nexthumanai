@@ -25,3 +25,13 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 确认供应商与模块。每项任务前读取 NextEthics 及模块和角色规则。缺少规则、许可或访问权限时暂停相关操作；需要人作决定时等待。
 
 [START · English](START.md) · [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.zh-CN.md)
+
+## 启动就绪检查
+
+[工作流程图](../assets/workflow.zh-CN.svg) · [纯文本流程图](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.zh-CN.svg)
+
+执行任务前，打开所选语言的工作流程图和命令目录。若无法显示图片，请阅读 SVG 文本或同语言 README 的流程说明，并明确说明是用文字替代。
+
+报告哪些必需的 GitHub 文件实际打开，哪些未能打开。检查是否有经批准的 GitHub 连接。仅通过只读权限信息核验指定仓库和分支；证据不足就报告写入权限未验证。无写入连接时仅阅读或起草。不得为测试权限创建提交、分支、议题或拉取请求。技术访问权限不等于用户授权。
+
+简要报告流程、目录、读取和写入状态。从实际读过的页面选出两三个相关命令，区分草稿与需要许可或人员批准的操作。没有任务时询问用户想做什么；已有任务且前提满足时，直接按授权范围推进，不重复询问。

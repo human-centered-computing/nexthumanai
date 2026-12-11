@@ -25,3 +25,13 @@ Al iniciar, lee el catálogo en el idioma de respuesta elegido. Es un índice: n
 Verifica el proveedor y el módulo. Antes de cada tarea, lee NextEthics y las reglas del módulo y del rol. Si faltan reglas, permisos o acceso, detén el trabajo afectado y espera la decisión humana requerida.
 
 [START · English](START.md) · [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.es.md)
+
+## Comprobar la disponibilidad al iniciar
+
+[Diagrama del flujo](../assets/workflow.es.svg) · [Diagrama en texto sin formato](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.es.svg)
+
+Antes de ejecutar una tarea, abre el diagrama y el catálogo en el idioma elegido. Si no se puede mostrar el diagrama, lee el texto SVG o la sección del flujo en la README del mismo idioma; no digas que viste la imagen.
+
+Indica qué archivos de GitHub abriste y cuáles no. Comprueba si hay un conector autorizado. Consulta solo metadatos de permisos de lectura para el repositorio y la rama indicados. Sin pruebas, deja la escritura como no verificada. Sin conector de escritura, limita el trabajo a lectura y borradores. No crees un commit, rama, incidencia ni pull request de prueba. El acceso técnico no es autorización del usuario.
+
+Resume el diagrama, el catálogo y los estados de lectura y escritura. Muestra dos o tres comandos pertinentes de páginas realmente leídas y separa los borradores de las acciones que requieren permiso o aprobación humana. Si no hay tarea, pregunta qué quiere hacer la persona. Si ya hay una tarea y se cumplen los requisitos, continúa dentro del alcance sin repetir la pregunta.

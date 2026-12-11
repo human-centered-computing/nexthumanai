@@ -25,3 +25,13 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 提供元とモジュールを確認します。作業ごとに NextEthics とモジュール・役割の規則を読みます。規則、アクセス権、承認が不足する場合は、該当する作業を中断して人の判断を待ちます。
 
 [START · English](START.md) · [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.ja.md)
+
+## 開始時の準備確認
+
+[作業フロー図](../assets/workflow.ja.svg) · [プレーンテキストの図](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/assets/workflow.ja.svg)
+
+タスクを実行する前に、選択言語のフロー図とコマンド一覧を開きます。図を表示できない場合は SVG のテキストまたは同じ言語の README の手順を読み、画像を確認したとは言いません。
+
+必要な GitHub ファイルのうち実際に開けたものと開けなかったものを示します。承認された GitHub 接続の有無を確認し、指定されたリポジトリとブランチについて読み取り専用の権限情報だけを調べます。証拠がなければ書き込み権限は未確認とし、書き込み接続がなければ閲覧・下書きに限ります。確認のためにコミット、ブランチ、Issue、プルリクエストを作成しません。技術的なアクセスは利用者の承認ではありません。
+
+フロー図、一覧、閲覧、書き込みの状態を簡潔に報告します。実際に読んだページから関連するコマンドを二、三件示し、下書きと許可や人の承認が必要な作業を区別します。依頼がなければ何をしたいか尋ね、すでに依頼があり条件が揃っていれば同じ質問を繰り返さず範囲内で進めます。
