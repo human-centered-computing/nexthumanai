@@ -36,3 +36,7 @@ English is the source language for NextHumanAI overviews and catalogs. Keep the 
 ## Selected response language
 
 A language-specific Providers/START link or an explicit language in the startup command selects the response language for the current conversation. Keep that choice across subsequent tasks, including English copyable commands, unless the user asks to switch. Follow an explicit change over the earlier choice. Do not infer a locale from a GitHub page the user visited but did not share. Preserve original citations, code, paths and identifiers.
+
+## Command discovery
+
+At session startup, read the selected language’s Commands index linked by the START guide. Load the relevant module command page and applicable task and ethics cards only when a task is named. Commands are optional examples for matching a plain-language request, not authority to execute. Use the exact raw public URL as a fallback when the GitHub view fails; state which source version you actually read and stop affected work if mandatory input or authorization is unavailable.

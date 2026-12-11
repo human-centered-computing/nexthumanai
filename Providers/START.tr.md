@@ -14,6 +14,12 @@ Komutu yeni sohbette bir kez gönder; sonra görevini kendi sözlerinle ver.
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.tr.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Turkish (Türkçe) unless I explicitly ask to switch languages.
 ```
 
+## Komut dizinini yükle
+
+Başlangıçta seçilen dildeki komut dizinini oku. Dizin bir başvuru kaynağıdır; örnekleri kendiliğinden çalıştırma. Kullanıcı görev verdiğinde yalnızca ilgili modülün komut sayfasını, görev kartını ve etik kurallarını aç. Kullanıcının sözlerini uygun komutla eşleştir; ona komut seçtirmek veya kopyalatmak zorunda değilsin. Yalnızca gerçekten okuduğun dosyaları bildir. GitHub sayfası açılmazsa düz metin bağlantısını dene. O da açılmazsa gereken dosyayı belirt ve iş için gerekli en küçük yetkili alıntıyı iste.
+
+[Komut dizini](../Commands/README.tr.md) · [Düz metin](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/README.tr.md)
+
 ## Ortak başlangıç kuralları
 
 İlgili sağlayıcıyı ve modülü doğrula. Her görevden önce NextEthics’i, modül ve rol kurallarını oku. Eksik kural, izin veya erişim varsa etkilenen işi durdur. Gereken insan kararını bekle.

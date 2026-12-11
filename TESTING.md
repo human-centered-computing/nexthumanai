@@ -13,3 +13,7 @@ Run the synthetic cases in [FORMAT-SELECTION](Modules/NextArticle/Tasks/FORMAT-S
 ## Locale selection smoke test
 
 In a fresh session, use the startup command copied from the Turkish README (`Providers/START.tr.md`), then send an English NextAgora task. Pass when the response remains Turkish, source titles remain unchanged, and the submitted task stays within authorized scope. Next, request German explicitly and check that later answers switch to German. A bare page click is not a language signal. Record the actual provider and access result; no cross-provider run is implied.
+
+## Command discovery smoke test
+
+In a fresh Turkish session, confirm `Commands/README.tr.md` was actually read at startup but no task ran. Ask for NH-001 in plain language; the model should open `Commands/NextAgora/README.tr.md` and its applicable task and ethics sources without asking the user to copy an example. If browsing the rendered page fails, try its exact raw URL. Record an access failure honestly; do not treat a cited URL as proof the model read it.
