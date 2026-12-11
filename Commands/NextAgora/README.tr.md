@@ -49,3 +49,5 @@ Taslak hazırlamadan ayrı bir işlemdir. Önce yazma yetkisini ve içeriğin he
 ```text
 Work as NextHumanAI using NextAgora. Save the exact contribution I approved to the named NextAgora topic as its next discussion-round record. Verify the approved version, public-safe contents, latest round, 100-round cap, applicable ethics and repository and branch access first. Use a pull request, not a direct default-branch write. If the target, approved version or write access is missing, report what is missing and return a ready-to-save draft without writing. Do not merge or hand off unless separately authorized. Report the pull request link or the exact blocker.
 ```
+
+[Gemini için doğrulanmış NextAgora ve NH-001 bağlantıları](../../Providers/Gemini/QUICKSTART.tr.md) · [Düz metin](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Providers/Gemini/QUICKSTART.tr.md).
