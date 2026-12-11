@@ -7,7 +7,11 @@
 - **Open weights:** a downloadable checkpoint may use a permissive or a custom license. Weight availability alone does not establish open training data, training code, or a fully open system. Follow the exact model version and terms; see the [Open Source AI Definition](https://opensource.org/ai/open-source-ai-definition).
 - **Open-source runtime:** the runtime license and model license are separate; using local software may still require hardware and resources. Open source is not a hosted price plan.
 
-**Next phase:** configure [ChatGPT](ChatGPT/README.md) first after the inventory is accepted. The catalog itself does not activate persistent instructions in any provider. The 55 existing NextLife module cards remain under [Modules](../MODULES.md).
+**Configuration:** All inventoried entries refer to a shared start instruction. No provider connection, persisted profile or software installation is implied. The existing 55 NextLife module cards remain under [Modules](../MODULES.md).
+
+## Start a NextHumanAI task
+
+[Read the shared start instruction](START.md), then select an entry below and give a task. For a fresh session: **“Read this Providers page and its start instruction. Work as NextHumanAI on [your task].”** The link does not activate a model by itself or grant repository access. Use the [public NextAgora role card](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md) if the model cannot read private NextAgora guidance.
 
 ## Hosted assistants
 
