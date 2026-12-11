@@ -1,0 +1,84 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+# NextHumanAI
+
+![Yıldızlarla yazılan Next Human AI başlığının altında iki insan farklı sağlayıcılardan gelen iplikleri dokuyor](assets/module-cover-constellations.webp)
+
+NextHumanAI, NextLife’ta insan ve yapay zekânın birlikte çalışması için sağlayıcıdan bağımsız talimatlar sunar. Bu depo bir yapay zekâ motoru veya bağlantı hizmeti değildir. NextHuman ortaklığın ölçütlerini belirler, NextAI gerektiğinde teknik altyapı sağlar, NextRoadmap analiz ve planlamayı tutar. Kararlar, onay ve yayın sorumluluğu insanlardadır.
+
+**Dokuma.** 32 yıldız; sohbet asistanlarını, API’leri, indirilebilir modelleri ve yerel araçları temsil eder. Yıldızlardan gelen ışık ipliğe dönüşür; kullanılacak iplikleri ve deseni insanlar seçer. Bu bir iş birliği tasviridir, canlı bağlantı veya yetki göstergesi değil.
+
+## Başlangıç
+
+[Komutlar](Commands/README.tr.md) · [Modül listesi](MODULES.md) · [Ortak talimatlar](AGENTS.md) · [Sağlayıcı testi](TESTING.md)
+
+1. Kullandığın yapay zekânın sağlayıcı kartını aç ve bağlantısını ana komuta ekle.
+2. Komutlar sayfasından modülü ve bir alt komutu seç. İkisini aynı mesajda gönder. Kopyalanan komutlar tüm dillerde İngilizcedir.
+3. Örnek: NextAgora’da NH-001’in son açık turunu yalnızca taslak olarak sürdür. Yalnızca paylaşmaya yetkili olduğun girdileri ekle. Bir GitHub bağlantısı tek başına işlemi çalıştırmaz veya yetki vermez.
+
+## NextHumanAI nasıl çalışır?
+
+![Altı aşamalı iş akışı ve durma koşulları](assets/workflow.tr.svg)
+
+1. İnsan görevi tanımlar; model sağlayıcıyı, modül kartını, görevi ve ilgili sürümü belirler.
+2. Çalışmaya başlamadan NextEthics’i ve görevle ilgili etik kuralları okur, erişim ve yetkiyi doğrular. Eksik veya çelişkili bir kural varsa etkilenen işi durdurur.
+3. Kanıtı, çıkarımı ve öneriyi ayırır. İnsan kararı gerekiyorsa seçenekleri sunar ve bekler; NextApproval kararı vermez, kaydeder.
+4. Kaynağı, sürümü, belirsizlikleri ve sonraki adımı bildirir.
+
+## Kapsam
+
+55 NextLife modülü için çalışma kartı var. Yollar ve kopyalanan komutlar İngilizcedir. Modül kartı, çalışan entegrasyon veya yetki kanıtı değildir. Özel içeriğe erişim deponun izinleriyle sınırlıdır.
+
+## Sağlayıcılar
+
+Her bağlantı, ilgili sağlayıcının başlangıç kartını açar. Erişim ve lisans notları envanterde yer alır. Kartlar hesap bağlamaz veya yetki vermez. [Tam envanter](Providers/README.md) · [Ortak başlangıç kılavuzu](Providers/START.md)
+
+### Barındırılan asistanlar
+
+- [ChatGPT](Providers/ChatGPT/)
+- [Gemini](Providers/Gemini/)
+- [Claude](Providers/Claude/)
+- [Microsoft Copilot](Providers/MicrosoftCopilot/)
+- [GitHub Copilot](Providers/GitHubCopilot/)
+- [Perplexity](Providers/Perplexity/)
+- [Grok](Providers/Grok/)
+- [DeepSeek Chat](Providers/DeepSeekChat/)
+- [Mistral Vibe](Providers/MistralVibe/)
+
+### Barındırılan çıkarım API’leri
+
+- [OpenAI API](Providers/Inference/OpenAI/)
+- [Gemini API](Providers/Inference/Gemini/)
+- [Anthropic API](Providers/Inference/Anthropic/)
+- [DeepSeek API](Providers/Inference/DeepSeek/)
+- [Mistral API](Providers/Inference/Mistral/)
+- [OpenRouter](Providers/Inference/OpenRouter/)
+- [Hugging Face Inference Providers](Providers/Inference/HuggingFaceInference/)
+- [GroqCloud](Providers/Inference/GroqCloud/)
+- [Together AI](Providers/Inference/TogetherAI/)
+- [Fireworks AI](Providers/Inference/FireworksAI/)
+- [Cloudflare Workers AI](Providers/Inference/CloudflareWorkersAI/)
+
+### İndirilebilir modeller
+
+- [OLMo](Providers/OpenSource/Models/OLMo/)
+- [OpenAI gpt-oss](Providers/OpenWeights/Models/GptOss/)
+- [Qwen](Providers/OpenWeights/Models/Qwen/)
+- [DeepSeek-R1](Providers/OpenWeights/Models/DeepSeekR1/)
+- [Mistral Small](Providers/OpenWeights/Models/MistralSmall/)
+- [IBM Granite](Providers/OpenWeights/Models/IBMGranite/)
+- [Meta Llama](Providers/OpenWeights/Models/Llama/)
+- [Google Gemma](Providers/OpenWeights/Models/Gemma/)
+
+### Açık kaynak çalıştırma araçları ve kitaplıklar
+
+- [Ollama](Providers/OpenSource/Tools/Ollama/)
+- [llama.cpp](Providers/OpenSource/Tools/LlamaCpp/)
+- [vLLM](Providers/OpenSource/Tools/VLLM/)
+- [Hugging Face Transformers](Providers/OpenSource/Tools/Transformers/)
+
+## Önce etik
+
+[NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md) · [Yapay zekâ destek kuralları](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md)
+
+Her görevden önce NextEthics’i, AI destek kurallarını ve ilgili modül veya rol kurallarını oku. Yalnızca gerçekten okuduğun sürümleri kaydet. Bir kural eksik, erişilemez veya çelişkiliyse bunu bildir ve etkilenen işi durdur.
