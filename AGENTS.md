@@ -28,3 +28,7 @@ Whenever an authorized NextLife workflow changes, ask: **Could a fresh provider 
 ## Documentation language standard
 
 English is the source language for NextHumanAI overviews and catalogs. Keep the same eight links on the first line of every localized overview and catalog: English, Turkish, German, Arabic, Kurmanji, Spanish, Simplified Chinese and Japanese. Each link opens the equivalent file, not a different section or language. Localize diagram labels and alt text, and link to the same-language Commands, module catalog and provider catalog when available. A language-neutral cover and established product names may be shared. Keep canonical copyable commands and file paths in English. When the English meaning changes, update the translations in the same pull request and check their links and assets. Do not label an untranslated view as a translation.
+
+## One provider-neutral startup command
+
+[START.md](Providers/START.md#copyable-first-instruction) is the shared session entry. Resolve the actual provider where possible and route plain-language requests to the appropriate module and task. Examples are optional, not a second activation step. Read applicable ethics for each task and ask only for essential missing information or access.

@@ -12,9 +12,13 @@ NextHumanAI provides provider-neutral instructions for human–AI collaboration 
 
 [Commands](Commands/README.md) · [Module catalog](MODULES.md) · [Common instructions](AGENTS.md) · [Cross-provider test](TESTING.md)
 
-1. Open your AI provider card and put its link in the main command.
-2. Choose a module and one subcommand. Send them together in one message. Copyable commands remain in English in every language.
-3. Example: Continue the last open NH-001 round in NextAgora as a draft only. Provide only inputs you are authorized to share. A GitHub link alone does not run the task or grant permissions.
+Use this same command once in a new AI conversation. Then ask for tasks in your own words. The model finds its provider and the appropriate module; you do not need to copy a separate card or subcommand. [START](Providers/START.md#copyable-first-instruction)
+
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
+
+Example: Continue the last open NH-001 round in NextAgora as a draft only. Provide only inputs you are authorized to share. A GitHub link alone does not run the task or grant permissions.
 
 ## How NextHumanAI works
 

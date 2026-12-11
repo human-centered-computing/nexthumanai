@@ -21,15 +21,13 @@ Berî her erkê kontrol pêwîst e: NextEthics, rêgezên alîkariya AI û rûpe
 
 ## Erkek NextHumanAI bide destpêkirin
 
-Rêwerzên hevpar bixwîne, ji jêr navnîşanek hilbijêre û erkê bide. Ji bo danişîna nû fermana kopîkirî bi îngilîzî ye:
+Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye. [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-Girêdan bi tena xwe modelê nade xebitandin û destûra gihîştina depoyê nade. Heke model rêberiya taybet a NextAgora nexwîne, karta rola giştî bi kar bîne.
-
-- [Rêbera destpêka hevpar](START.md) · [Karta rola giştî ya NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## Alîkarên serhêl
 

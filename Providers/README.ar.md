@@ -21,15 +21,13 @@
 
 ## بدء مهمة NextHumanAI
 
-اقرأ تعليمات البدء المشتركة، ثم اختر مدخلًا واذكر المهمة. يمكنك نسخ الأمر الإنجليزي التالي في جلسة جديدة:
+استخدم هذا الأمر مرة واحدة في محادثة جديدة، ثم اطلب المهمة بكلماتك. يحدّد النموذج مزوّده والوحدة المناسبة؛ لا حاجة إلى نسخ بطاقة أو أمر فرعي منفصل. [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-الرابط وحده لا يشغّل النموذج ولا يمنح صلاحية الوصول إلى المستودع. إذا تعذّر على النموذج قراءة إرشادات NextAgora الخاصة فاستخدم بطاقة الدور العامة.
-
-- [دليل البدء المشترك](START.md) · [بطاقة الدور العامة لـ NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## المساعدون المستضافون
 

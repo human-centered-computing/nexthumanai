@@ -21,15 +21,13 @@
 
 ## 开始 NextHumanAI 任务
 
-通读通用入门说明，选择下列条目并给出一项任务。新会话可复制以下英文命令：
+每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。 [START](START.md#copyable-first-instruction)
 
 ```text
-Read this Providers page and its start instruction. Work as NextHumanAI on [your task].
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-链接本身不会启动模型，也不会授予仓库访问权。如模型无法读取 NextAgora 的私有指南，请使用其公开角色卡片。
-
-- [通用入门指南](START.md) · [NextAgora 公开角色卡片](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## 托管助手
 

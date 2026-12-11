@@ -19,7 +19,13 @@
 
 ## Start a NextHumanAI task
 
-[Read the shared start instruction](START.md), then select an entry below and give a task. For a fresh session: **“Read this Providers page and its start instruction. Work as NextHumanAI on [your task].”** The link does not activate a model by itself or grant repository access. Use the [public NextAgora role card](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md) if the model cannot read private NextAgora guidance.
+Use this same command once in a new AI conversation. Then ask for tasks in your own words. The model finds its provider and the appropriate module; you do not need to copy a separate card or subcommand. [START](START.md#copyable-first-instruction)
+
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
+
+[NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
 
 ## Hosted assistants
 

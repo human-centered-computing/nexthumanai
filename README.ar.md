@@ -12,9 +12,13 @@
 
 [الأوامر](Commands/README.ar.md) · [دليل الوحدات](MODULES.ar.md) · [التعليمات المشتركة](AGENTS.md) · [اختبار المزوّدين](TESTING.md)
 
-1. افتح بطاقة مزوّد الذكاء الاصطناعي وأدرج رابطها في الأمر الرئيسي.
-2. اختر الوحدة وأمرًا فرعيًا من دليل الأوامر وأرسلهما في رسالة واحدة. تبقى الأوامر القابلة للنسخ بالإنجليزية في كل اللغات.
-3. مثال: تابع آخر جولة مفتوحة من NH-001 في NextAgora على شكل مسودّة فقط. أرفق ما تستطيع مشاركته فقط. الرابط وحده لا ينفّذ المهمة ولا يمنح إذنًا.
+استخدم هذا الأمر مرة واحدة في محادثة جديدة، ثم اطلب المهمة بكلماتك. يحدّد النموذج مزوّده والوحدة المناسبة؛ لا حاجة إلى نسخ بطاقة أو أمر فرعي منفصل. [START](Providers/START.md#copyable-first-instruction)
+
+```text
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+```
+
+مثال: تابع آخر جولة مفتوحة من NH-001 في NextAgora على شكل مسودّة فقط. أرفق ما تستطيع مشاركته فقط. الرابط وحده لا ينفّذ المهمة ولا يمنح إذنًا.
 
 ## كيف يعمل NextHumanAI
 
