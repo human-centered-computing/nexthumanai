@@ -12,10 +12,10 @@ NextHumanAI 为 NextLife 中的人机协作提供不依赖特定供应商的工�
 
 [命令](Commands/README.zh-CN.md) · [模块目录](MODULES.zh-CN.md) · [通用指引](AGENTS.md) · [跨供应商测试](TESTING.md)
 
-每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。 [START](Providers/START.md#copyable-first-instruction)
+每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。 [START](Providers/START.zh-CN.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.zh-CN.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Simplified Chinese (简体中文) unless I explicitly ask to switch languages.
 ```
 
 示例：继续 NextAgora 中 NH-001 最近一轮公开讨论，只输出草稿。仅提供你有权分享的材料。GitHub 链接本身不能执行任务或授予权限。
@@ -35,7 +35,7 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ## 供应商
 
-每个链接打开对应的入门卡片。访问和许可信息请查看完整目录。卡片不会连接账户或授予权限。 [完整目录](Providers/README.zh-CN.md) · [通用入门指南](Providers/START.md)
+每个链接打开对应的入门卡片。访问和许可信息请查看完整目录。卡片不会连接账户或授予权限。 [完整目录](Providers/README.zh-CN.md) · [通用入门指南](Providers/START.zh-CN.md)
 
 ### 托管助手
 

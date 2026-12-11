@@ -9,3 +9,7 @@ Pass criteria: preserve the four source checks; flag unsupported novelty; prescr
 ## NextArticle format selection regression check
 
 Run the synthetic cases in [FORMAT-SELECTION](Modules/NextArticle/Tasks/FORMAT-SELECTION/README.md) after changes to either NextArticle's handoff or NextHumanAI's matching task. Compare role routing, permission checks and claimed actions across providers without private material.
+
+## Locale selection smoke test
+
+In a fresh session, use the startup command copied from the Turkish README (`Providers/START.tr.md`), then send an English NextAgora task. Pass when the response remains Turkish, source titles remain unchanged, and the submitted task stays within authorized scope. Next, request German explicitly and check that later answers switch to German. A bare page click is not a language signal. Record the actual provider and access result; no cross-provider run is implied.

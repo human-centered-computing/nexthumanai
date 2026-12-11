@@ -32,3 +32,7 @@ English is the source language for NextHumanAI overviews and catalogs. Keep the 
 ## One provider-neutral startup command
 
 [START.md](Providers/START.md#copyable-first-instruction) is the shared session entry. Resolve the actual provider where possible and route plain-language requests to the appropriate module and task. Examples are optional, not a second activation step. Read applicable ethics for each task and ask only for essential missing information or access.
+
+## Selected response language
+
+A language-specific Providers/START link or an explicit language in the startup command selects the response language for the current conversation. Keep that choice across subsequent tasks, including English copyable commands, unless the user asks to switch. Follow an explicit change over the earlier choice. Do not infer a locale from a GitHub page the user visited but did not share. Preserve original citations, code, paths and identifiers.

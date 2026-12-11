@@ -17,14 +17,14 @@
 
 每项任务前都必须检查：阅读 NextEthics、AI 辅助规则和相关模块或角色的伦理页面。记录实际读过的规则与版本。如规则缺失、无法阅读或冲突，应报告问题并暂停受影响的工作，直到解决。使用通用入门指南选择模块并处理缺少访问权限的情况。
 
-- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [AI 辅助规则](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [通用入门指南](START.md)
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [AI 辅助规则](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [通用入门指南](START.zh-CN.md)
 
 ## 开始 NextHumanAI 任务
 
-每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。 [START](START.md#copyable-first-instruction)
+每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。 [START](START.zh-CN.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.zh-CN.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Simplified Chinese (简体中文) unless I explicitly ask to switch languages.
 ```
 
 [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)

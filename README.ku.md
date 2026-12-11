@@ -12,10 +12,10 @@ NextHumanAI rêwerzên karê hevkariya mirov û AI di NextLife de dide; ew bi da
 
 [Ferman](Commands/README.ku.md) · [Kataloga modulan](MODULES.ku.md) · [Rêwerzên hevpar](AGENTS.md) · [Testa dabînkeran](TESTING.md)
 
-Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye. [START](Providers/START.md#copyable-first-instruction)
+Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi gotinên xwe rave bike. Model dabînkerê xwe û modulê peyda dike; pêdivî bi karta cuda an fermana binî tune ye. [START](Providers/START.ku.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ku.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Kurmanji (Kurmancî) unless I explicitly ask to switch languages.
 ```
 
 Mînak: Di NextAgora de gera vekirî ya dawî ya NH-001 tenê wek pêşnûme bidomîne. Tenê agahiyên destûrdar bide. Girêdana GitHub bi tena xwe kar nade meşandin û destûrê nade.
@@ -35,7 +35,7 @@ Ji bo 55 modulên NextLife kartên karê hene. Rê û fermanên kopîkirinê în
 
 ## Dabînker
 
-Her girêdan karta destpêkê ya dabînker vekirî dike. Agahiyên gihîştinê û lîsansê di lîsteyê de ne. Kart ne hesabê girê dide ne jî destûrê dide. [Lîsteya tevahî](Providers/README.ku.md) · [Rêbera destpêka hevpar](Providers/START.md)
+Her girêdan karta destpêkê ya dabînker vekirî dike. Agahiyên gihîştinê û lîsansê di lîsteyê de ne. Kart ne hesabê girê dide ne jî destûrê dide. [Lîsteya tevahî](Providers/README.ku.md) · [Rêbera destpêka hevpar](Providers/START.ku.md)
 
 ### Alîkarên serhêl
 

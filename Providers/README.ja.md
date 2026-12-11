@@ -17,14 +17,14 @@
 
 各作業の前に NextEthics、AI 支援のルール、該当するモジュールや役割の倫理ページを読んでください。実際に確認したルールと版を記録します。規則が不足している、読めない、または矛盾している場合は報告し、解決まで該当作業を停止します。モジュール選択やアクセスできない場合は共通ガイドに従ってください。
 
-- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [AI 支援のルール](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [共通の開始ガイド](START.md)
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · [AI 支援のルール](https://github.com/human-centered-computing/nextethics/blob/main/AI-ASSISTANCE.md) · [共通の開始ガイド](START.ja.md)
 
 ## NextHumanAI の作業を始める
 
-新しい会話でこの開始コマンドを一度だけ使い、その後は自分の言葉で依頼してください。モデルが提供元とモジュールを見つけるので、別のカードやサブコマンドは不要です。 [START](START.md#copyable-first-instruction)
+新しい会話でこの開始コマンドを一度だけ使い、その後は自分の言葉で依頼してください。モデルが提供元とモジュールを見つけるので、別のカードやサブコマンドは不要です。 [START](START.ja.md)
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ja.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Japanese (日本語) unless I explicitly ask to switch languages.
 ```
 
 [NextAgora](https://github.com/human-centered-computing/nextagora/blob/main/NextHumanAI/NextAgora/README.md)
