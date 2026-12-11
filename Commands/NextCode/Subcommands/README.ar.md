@@ -2,9 +2,9 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[الأمر الرئيسي](../README.ar.md) · [بطاقات المزوّدين](../../../Providers/README.md) · [بطاقات المهام](../../../Modules/NextCode/Tasks/README.md)
+[الأمر الرئيسي](../README.ar.md) · [بطاقات المزوّدين](../../../Providers/README.ar.md) · [بطاقات المهام](../../../Modules/NextCode/Tasks/README.md)
 
-اختر أمرًا فرعيًا، وأضف مهمتك أو مصدرًا مصرحًا به عند الحاجة، ثم ألصقه مباشرة بعد الأمر الرئيسي.
+هذه أمثلة اختيارية للوحدة. بعد البدء، يمكنك طلب العمل نفسه بكلماتك.
 
 ## المهمة الأساسية
 
