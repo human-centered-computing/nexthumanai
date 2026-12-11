@@ -12,6 +12,24 @@
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-[الأوامر الفرعية →](Subcommands/README.ar.md)
+## الأوامر الفرعية
+
+### المهمة الأساسية
+
+```text
+Work as NextHumanAI using the NextID module. Explain this sign-in flow and flag configuration discrepancies from the authorized documentation; do not modify identities.
+```
+
+### التحقق قبل البدء
+
+```text
+Work as NextHumanAI using the NextID module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+```
+
+### مراجعة نتيجة موجودة
+
+```text
+Work as NextHumanAI using the NextID module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
+```
 
 تبقى الأوامر القابلة للنسخ بالإنجليزية في جميع اللغات. لا تضف إلا مدخلات مصرحًا بمشاركتها. يجب أن تتمكن الجلسة من قراءة البطاقة؛ غياب القواعد الأخلاقية أو الوصول أو الموافقة يوقف العمل المعني. الرابط لا ينفّذ المهمة ولا يمنح الإذن.
