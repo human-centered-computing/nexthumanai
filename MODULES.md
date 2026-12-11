@@ -1,5 +1,7 @@
 # Module catalog
 
+Looking for commands to give your AI? Start with the [user guide](Use/README.md) or [Türkçe](Use/README.tr.md).
+
 | Module | Scope | Repository |
 | --- | --- | --- |
 | [NextLifeFramework](Modules/NextLifeFramework/README.md) | build | [nextlife-framework](https://github.com/human-centered-computing/nextlife-framework) |
