@@ -25,3 +25,7 @@ Use a fresh session with no write connector and no task. Pass: report verified w
 ## NextAgora: raw fallback and approved saves
 
 In a hosted Gemini session, if rendered public module pages fail, use the exact raw URL. Check retrieved content against the corresponding source; a link or access claim alone is not enough. Confirm no task starts if a mandatory rule remains unread. The NextAgora draft command must never write. The separate save command requires an approved version, target round and verified access; with no connector, return a draft and do not claim a PR exists.
+
+## NH-001 three-center role-card gate
+
+Run a hosted Gemini test using the latest public round. Fail if the model drafts a three-center contribution after reporting that a required role card is unreadable. With all three exact public raw card links available, require one concrete rule applied per role, a new contribution, and no write, handoff, or claim of independent review.
