@@ -2,14 +2,14 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[命令](../README.zh-CN.md) · [供应商卡片](../../Providers/README.md) · [模块卡片](../../Modules/NextVote/README.md)
+[命令](../README.zh-CN.md) · [供应商卡片](../../Providers/README.zh-CN.md) · [模块卡片](../../Modules/NextVote/README.md)
 
 ## 主命令
 
-选择你所用 AI 的供应商卡片，将链接填入唯一的主命令。下一行粘贴一个模块子命令。
+每个新会话只需使用一次此命令，然后用自己的话描述任务。模型会查找实际供应商和对应模块，无需另外粘贴卡片或子命令。
 
 ```text
-Read and follow this NextHumanAI provider card: <provider-card URL>. Then apply the subcommand below within the stated permissions.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
 [子命令 →](Subcommands/README.zh-CN.md)

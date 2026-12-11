@@ -2,9 +2,9 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[主命令](../README.zh-CN.md) · [供应商卡片](../../../Providers/README.md) · [任务卡片](../../../Modules/NextWater/Tasks/README.md)
+[主命令](../README.zh-CN.md) · [供应商卡片](../../../Providers/README.zh-CN.md) · [任务卡片](../../../Modules/NextWater/Tasks/README.md)
 
-选择一个子命令，必要时补充任务或获准使用的来源，然后粘贴到主命令的下一行。
+以下是此模块的可选示例。启动后也可以用自己的话提出同样的任务。
 
 ## 常用任务
 
