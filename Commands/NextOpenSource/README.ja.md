@@ -12,6 +12,24 @@
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing.
 ```
 
-[サブコマンド →](Subcommands/README.ja.md)
+## サブコマンド
+
+### 標準タスク
+
+```text
+Work as NextHumanAI using the NextOpenSource module. Compare the license, maintenance and limitations of two upstream options for this use case.
+```
+
+### 開始前の確認
+
+```text
+Work as NextHumanAI using the NextOpenSource module. For my task, identify the necessary source version, ethics rules and permissions. Flag anything missing or inaccessible. Do not perform the action yet.
+```
+
+### 既存の結果を確認
+
+```text
+Work as NextHumanAI using the NextOpenSource module. Review the result I provide. State what evidence supports it, what remains uncertain and who decides if a human decision is needed. Do not claim an action was completed unless verified.
+```
 
 コピーするコマンドはどの言語ページでも英語です。共有を許可された情報だけを渡してください。新しいセッションでカードを読める必要があります。倫理規則、アクセス権、承認が不足していれば該当作業を停止します。リンクだけでは実行も権限付与もされません。
