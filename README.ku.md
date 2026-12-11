@@ -18,6 +18,10 @@ Vê fermana yekane carekê di danişîneke nû de bi kar bîne. Paşê erkê bi 
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ku.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Kurmanji (Kurmancî) unless I explicitly ask to switch languages.
 ```
 
+### Hilbijartina modulê piştî destpêkê
+
+Model rewşa rêza kar, katalog, xwendin û nivîsandinê nîşan dide. Heke erk tune be, berê dipirse ka kîjan modula NextLife tê xwestin. Piştî hilbijartinê rûpelên etîk, erk û fermanên modulê vedike û vebijarkên piştrastkirî nîşan dide. Kopîkirina fermanê ne pêwîst e.
+
 Mînak: Di NextAgora de gera vekirî ya dawî ya NH-001 tenê wek pêşnûme bidomîne. Tenê agahiyên destûrdar bide. Girêdana GitHub bi tena xwe kar nade meşandin û destûrê nade.
 
 ## NextHumanAI çawa dixebite?

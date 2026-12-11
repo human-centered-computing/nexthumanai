@@ -18,6 +18,10 @@ Nutze diesen einen Befehl einmal in einer neuen KI-Unterhaltung. Beschreibe dana
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.de.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in German (Deutsch) unless I explicitly ask to switch languages.
 ```
 
+### Modulauswahl nach dem Start
+
+Das Modell meldet geprüfte Ablaufpunkte, Katalog, Lesezugriff und Schreibstatus. Fehlt ein konkreter Auftrag, fragt es zuerst nach dem gewünschten NextLife-Modul. Danach öffnet es dessen Ethik-, Aufgaben- und Befehlsseiten und zeigt geprüfte Optionen. Ein Unterbefehl muss nicht kopiert werden.
+
 Beispiel: Setze die letzte offene Runde von NH-001 in NextAgora als Entwurf fort. Übermittle nur freigegebene Inhalte. Ein GitHub-Link allein führt nichts aus und erteilt keine Berechtigung.
 
 ## So arbeitet NextHumanAI

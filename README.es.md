@@ -18,6 +18,10 @@ Usa este único comando una vez en una conversación nueva. Después pide la tar
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.es.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Spanish (Español) unless I explicitly ask to switch languages.
 ```
 
+### Elegir un módulo después de iniciar
+
+El modelo informa qué pasos y archivos pudo verificar y si se conoce el permiso de escritura. Si no se indicó una tarea, pregunta primero qué módulo de NextLife se quiere usar. Cuando se elige, abre sus reglas éticas, fichas y comandos, y muestra opciones verificadas. No hace falta copiar un subcomando.
+
 Ejemplo: continúa la última ronda abierta de NH-001 en NextAgora, solo como borrador. Adjunta únicamente material que puedas compartir. Un enlace de GitHub no ejecuta nada ni concede permisos.
 
 ## Cómo funciona NextHumanAI

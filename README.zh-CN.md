@@ -18,6 +18,10 @@ NextHumanAI 为 NextLife 中的人机协作提供不依赖特定供应商的工�
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.zh-CN.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Simplified Chinese (简体中文) unless I explicitly ask to switch languages.
 ```
 
+### 启动后选择模块
+
+模型报告实际验证的流程步骤、目录、可读取文件和写入状态。如果没有明确任务，先询问要使用哪个 NextLife 模块。用户选择后，打开该模块的伦理规则、任务和命令页面，并显示已核验选项。无需复制子命令。
+
 示例：继续 NextAgora 中 NH-001 最近一轮公开讨论，只输出草稿。仅提供你有权分享的材料。GitHub 链接本身不能执行任务或授予权限。
 
 ## NextHumanAI 的工作方式

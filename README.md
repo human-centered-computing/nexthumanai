@@ -18,6 +18,10 @@ Use this same command once in a new AI conversation. Then ask for tasks in your 
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in English unless I explicitly ask to switch languages.
 ```
 
+### Choose a module after startup
+
+The model reports the workflow steps and catalog it could verify, what it can read, and whether writing is available or still unverified. If no module or task was specified, it asks **“Which NextLife module would you like to work in?”** After you choose, it opens that module’s ethics, task and command pages and shows verified options. Choose an option or describe your task normally; no need to copy a subcommand.
+
 Example: Continue the last open NH-001 round in NextAgora as a draft only. Provide only inputs you are authorized to share. A GitHub link alone does not run the task or grant permissions.
 
 ## How NextHumanAI works

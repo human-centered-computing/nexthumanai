@@ -18,6 +18,10 @@ NextHumanAI は、NextLife で人と AI が協働するための、提供元に�
 Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ja.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Japanese (日本語) unless I explicitly ask to switch languages.
 ```
 
+### 開始後にモジュールを選択
+
+モデルは確認したフロー、一覧、閲覧できるファイルと書き込み状態を伝えます。依頼が明確でなければ、先に使いたい NextLife モジュールを尋ねます。選択後に倫理、タスク、コマンドの各ページを読み、確認済みの選択肢を示します。サブコマンドのコピーは不要です。
+
 例：NextAgora の NH-001 の直近の公開ラウンドを、下書きとしてのみ続けます。共有が許可された資料だけを渡してください。GitHub のリンクだけでは実行も権限付与もされません。
 
 ## NextHumanAI の作業の流れ
