@@ -2,9 +2,9 @@
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-[Hauptbefehl](../README.de.md) · [Anbieterkarten](../../../Providers/README.md) · [Aufgabenkarten](../../../Modules/NextArticle/Tasks/README.md)
+[Hauptbefehl](../README.de.md) · [Anbieterkarten](../../../Providers/README.de.md) · [Aufgabenkarten](../../../Modules/NextArticle/Tasks/README.md)
 
-Wähle einen Unterbefehl, ergänze bei Bedarf die Aufgabe oder eine erlaubte Quelle und füge ihn direkt unter dem Hauptbefehl ein.
+Dies sind optionale Beispiele für das Modul. Nach dem Start kannst du dieselbe Aufgabe in eigenen Worten formulieren.
 
 ## Standardaufgabe
 
