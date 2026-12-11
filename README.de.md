@@ -20,6 +20,8 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ### Modulauswahl nach dem Start
 
+Wenn kein Modul und keine Aufgabe genannt wurden, liste zuerst die im lokalisierten Commands-Katalog bestätigten Modulnamen direkt in der Antwort auf. Frage danach: **Mit welchem Modul möchtest du beginnen?** Ein Link allein ist keine Liste. Kennzeichne eine unvollständige Liste; wenn du keinen Namen bestätigen kannst, melde das Zugriffsproblem.
+
 Das Modell meldet geprüfte Ablaufpunkte, Katalog, Lesezugriff und Schreibstatus. Fehlt ein konkreter Auftrag, fragt es zuerst nach dem gewünschten NextLife-Modul. Danach öffnet es dessen Ethik-, Aufgaben- und Befehlsseiten und zeigt geprüfte Optionen. Ein Unterbefehl muss nicht kopiert werden.
 
 Beispiel: Setze die letzte offene Runde von NH-001 in NextAgora als Entwurf fort. Übermittle nur freigegebene Inhalte. Ein GitHub-Link allein führt nichts aus und erteilt keine Berechtigung.

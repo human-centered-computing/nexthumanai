@@ -20,6 +20,8 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 
 ### Hilbijartina modulê piştî destpêkê
 
+Ger modul an erk nehatibe diyarkirin, pêşî navên modulên ku ji kataloga Commands a bi zimanê hilbijartî piştrast kirine di bersivê de rêz bike. Paşê bipirse: **Tu dixwazî bi kîjan modulê dest pê bikî?** Girêdan bi tenê ne lîste ye. Heke lîste ne temam be, vê yekê bibêje; heke tu navî piştrast nebû, pirsgirêka gihîştinê ragihîne.
+
 Model rewşa rêza kar, katalog, xwendin û nivîsandinê nîşan dide. Heke erk tune be, berê dipirse ka kîjan modula NextLife tê xwestin. Piştî hilbijartinê rûpelên etîk, erk û fermanên modulê vedike û vebijarkên piştrastkirî nîşan dide. Kopîkirina fermanê ne pêwîst e.
 
 Mînak: Di NextAgora de gera vekirî ya dawî ya NH-001 tenê wek pêşnûme bidomîne. Tenê agahiyên destûrdar bide. Girêdana GitHub bi tena xwe kar nade meşandin û destûrê nade.

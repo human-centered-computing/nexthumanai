@@ -34,6 +34,8 @@ Herhangi bir görevi çalıştırmadan önce o dildeki akış diyagramını ve k
 
 GitHub’da hangi gerekli dosyaların gerçekten açıldığını ve hangilerinin açılamadığını belirt. Onaylı bir GitHub bağlantısı var mı kontrol et. Görünüyorsa yalnızca belirtilen depo ve dal için salt okunur yetki bilgisine bak. Kanıt yoksa “yazma yetkisi doğrulanmadı” de. Yazabilen bağlantı yoksa okuma ve taslakla sınırlı kal. Denemek için dal, commit, issue veya pull request oluşturma. Teknik erişim, kullanıcı izni değildir.
 
+Modül veya görev belirtilmemişse önce seçilen dildeki Commands dizininden doğruladığın modül adlarını yanıtın içinde listele. Listeyi gösterdikten sonra sor: **Hangi modülden başlamak istiyorsun?** Yalnızca bağlantı vermek liste yerine geçmez. Dizin kısmen okunabildiyse listenin eksik olduğunu belirt ve yalnızca doğrulanan adları göster; hiçbiri doğrulanamadıysa tahmin etmek yerine erişim sorununu bildir.
+
 Akış kontrollerini, komut dizinini, okuma erişimini ve yazma yetkisi durumunu bildir. Dizinden doğruladığın NextLife modüllerini göster. Kullanıcı modül veya görev belirtmediyse önce “NextLife’ın hangi modülünde çalışmak istiyorsun?” diye sor; seçmeden modül komutlarını sıralama. Modül seçilince etik, görev ve komut sayfalarını aç. Doğruladığın iki veya üç örnek göster ve taslak işleri izin veya onay gerektirenlerden ayır. Hangi görev istendiği belli değilse sor; modül ve görev zaten belliyse ön koşullar tamamlandığında tekrar sormadan ilerle.
 
 Seçilen görev için zorunlu bir izin ya da kaynak eksikse, kullanıcıdan yalnızca o erişimi, kararı veya paylaşılmasına izin verilen en küçük alıntıyı iste. Okuma veya taslak için yazma izni isteme. Teknik erişim, yazma onayı değildir.
