@@ -23,6 +23,7 @@ Read and follow the NextHumanAI startup guide: https://github.com/human-centered
 - [NextCode](NextCode/README.ja.md)
 - [NextCollect](NextCollect/README.ja.md)
 - [NextConfig](NextConfig/README.ja.md)
+- [NextSetup](NextSetup/README.ja.md)
 - [NextContribution](NextContribution/README.ja.md)
 - [NextCouncil](NextCouncil/README.ja.md)
 - [NextData](NextData/README.ja.md)

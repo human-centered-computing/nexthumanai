@@ -1,0 +1,18 @@
+# Install NextLife from an official GitHub release
+
+## 1. Inspect without changing the computer
+
+Read the actual provider card, applicable NextEthics rules, the exact NextSetup release notes, and its official instructions. Resolve the operator's target computer and OS/architecture, selected profile, intended local address and Docker prerequisites. Assess port/name conflicts without stopping anything. For an institution, verify that the exact installer release supports starting that profile and that its authorized package is available. Use public [NextCatalog](https://github.com/human-centered-computing/NextCatalog) for names and profile selection only. Check [NextConfig](https://github.com/human-centered-computing/NextConfig) authorization only if the released installer requires it; do not extract or copy private settings into chat. Private, missing, invalid or unverified manifests block the affected installation. A NextDesign image or portal-only test does not constitute a complete institution package.
+
+## 2. Tell the operator what will change
+
+Specify install mode, exact GitHub release/tag or commit, target machine, profile, local address, expected services and data locations. Describe Docker installation if needed, downloads and resource use, existing-container conflicts, how to open the local wizard and how to verify success. Name any requested local trust or name-resolution change and explain why and how to undo it. Use the documented Docker container names; where the release supports the standard, use `hc-<module-name>` (for example `hc-nextsetup`). Never rename existing containers just to conform.
+
+- **Self-service:** Give ordered steps and expected output, with a check after each step. Highlight any blocking prerequisite and safe recovery action. Do not execute them. Never tell a user to paste an unaudited shell script or use an old fixed port when the selected release provides its own private link.
+- **AI-assisted automatic setup:** Obtain or verify explicit approval for the exact local install plan and its writes. Use only the release's documented entry point once its provenance and checksum/digest are verified. Launch on the intended host through a supported local tool, then proceed with already-approved routine steps. Use browser actions only through the supported local wizard. Do not mount or expose the Docker socket, widen permissions, bypass local pairing or approval controls, or expose services beyond the approved interface. Pause if a release requires an interactive step that the provider cannot perform safely.
+
+On a new destructive step or scope change, stop and ask before deleting/stopping existing resources, overwriting data, changing hosts/DNS/TLS trust, opening network exposure, or touching a live environment. The operator enters passwords, secrets and any authorization codes in the appropriate local interface; never collect them in chat or publish a private wizard link. Report plain-text export risk if the released wizard offers it; do not make such a download on the user's behalf without specific permission.
+
+## 3. Verify and report
+
+From the actual released installer, verify started services and the selected local URL; verify health, login and any handoff advertised as part of the agreed release. Report partial success separately (wizard opened, catalogue listed, or core started). Never infer that other modules, production or institutional data work from a port check. Redact usernames, logs, tokens and private paths. Report the exact source revision, profile, observed checks, what was skipped or blocked and one concrete next step.

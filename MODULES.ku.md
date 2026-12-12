@@ -20,6 +20,7 @@ Modulek hilbijêre da ku rêwerzên kar, depoya wê an rûpela fermanên wê bi 
 | [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | Lêkolîn | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [Ferman](Commands/NextHumanCenteredTransformationArchitect/README.ku.md) |
 | [NextID](Modules/NextID/README.md) | Nasname | [nextid](https://github.com/human-centered-computing/nextid) | [Ferman](Commands/NextID/README.ku.md) |
 | [NextConfig](Modules/NextConfig/README.md) | Nasname | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [Ferman](Commands/NextConfig/README.ku.md) |
+| [NextSetup](Modules/NextSetup/README.md) | Sazkirin | [NextSetup](https://github.com/human-centered-computing/NextSetup) | [Ferman](Commands/NextSetup/README.ku.md) |
 | [NextPerson](Modules/NextPerson/README.md) | Nasname | [nextperson](https://github.com/human-centered-computing/nextperson) | [Ferman](Commands/NextPerson/README.ku.md) |
 | [NextRole](Modules/NextRole/README.md) | Nasname | [nextrole](https://github.com/human-centered-computing/nextrole) | [Ferman](Commands/NextRole/README.ku.md) |
 | [NextOrg](Modules/NextOrg/README.md) | Nasname | [nextorg](https://github.com/human-centered-computing/nextorg) | [Ferman](Commands/NextOrg/README.ku.md) |

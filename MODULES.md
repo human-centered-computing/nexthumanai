@@ -20,6 +20,7 @@ Choose a module to open its working instructions, repository, or language-specif
 | [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | Research | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [Commands](Commands/NextHumanCenteredTransformationArchitect/README.md) |
 | [NextID](Modules/NextID/README.md) | Identity | [nextid](https://github.com/human-centered-computing/nextid) | [Commands](Commands/NextID/README.md) |
 | [NextConfig](Modules/NextConfig/README.md) | Identity | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [Commands](Commands/NextConfig/README.md) |
+| [NextSetup](Modules/NextSetup/README.md) | Installation | [NextSetup](https://github.com/human-centered-computing/NextSetup) | [Commands](Commands/NextSetup/README.md) |
 | [NextPerson](Modules/NextPerson/README.md) | Identity | [nextperson](https://github.com/human-centered-computing/nextperson) | [Commands](Commands/NextPerson/README.md) |
 | [NextRole](Modules/NextRole/README.md) | Identity | [nextrole](https://github.com/human-centered-computing/nextrole) | [Commands](Commands/NextRole/README.md) |
 | [NextOrg](Modules/NextOrg/README.md) | Identity | [nextorg](https://github.com/human-centered-computing/nextorg) | [Commands](Commands/NextOrg/README.md) |

@@ -20,6 +20,7 @@
 | [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | 研究 | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [命令](Commands/NextHumanCenteredTransformationArchitect/README.zh-CN.md) |
 | [NextID](Modules/NextID/README.md) | 身份 | [nextid](https://github.com/human-centered-computing/nextid) | [命令](Commands/NextID/README.zh-CN.md) |
 | [NextConfig](Modules/NextConfig/README.md) | 身份 | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [命令](Commands/NextConfig/README.zh-CN.md) |
+| [NextSetup](Modules/NextSetup/README.md) | 安装 | [NextSetup](https://github.com/human-centered-computing/NextSetup) | [命令](Commands/NextSetup/README.zh-CN.md) |
 | [NextPerson](Modules/NextPerson/README.md) | 身份 | [nextperson](https://github.com/human-centered-computing/nextperson) | [命令](Commands/NextPerson/README.zh-CN.md) |
 | [NextRole](Modules/NextRole/README.md) | 身份 | [nextrole](https://github.com/human-centered-computing/nextrole) | [命令](Commands/NextRole/README.zh-CN.md) |
 | [NextOrg](Modules/NextOrg/README.md) | 身份 | [nextorg](https://github.com/human-centered-computing/nextorg) | [命令](Commands/NextOrg/README.zh-CN.md) |

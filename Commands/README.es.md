@@ -23,6 +23,7 @@ Los comandos que se copian están en inglés en todos los idiomas. Añade solo i
 - [NextCode](NextCode/README.es.md)
 - [NextCollect](NextCollect/README.es.md)
 - [NextConfig](NextConfig/README.es.md)
+- [NextSetup](NextSetup/README.es.md)
 - [NextContribution](NextContribution/README.es.md)
 - [NextCouncil](NextCouncil/README.es.md)
 - [NextData](NextData/README.es.md)
