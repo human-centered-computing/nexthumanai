@@ -6,6 +6,8 @@
 
 ابدأ بدليل البدء المشترك. الأمثلة لا تمنح صلاحيات.
 
+اختر أولاً: **التثبيت على حاسوبي** أو **التثبيت على خادم بعيد**. إذا لم يتم التحقق من إصدار للخادم البعيد، فراجع المتطلبات فقط؛ أمر التثبيت المحلي ليس للتثبيت عن بعد.
+
 ## التثبيت الذاتي
 
 اعرض الخطوات للمستخدم دون تنفيذها.
@@ -19,5 +21,5 @@ Work as NextHumanAI using the NextSetup module. Guide me through self-service in
 نفّذ الخطوات المحلية الروتينية فقط باستخدام إصدار متحقق منه وأداة محلية مدعومة وبعد الموافقة على الخطة المحددة. توقف إذا كانت الحزمة أو الصلاحية غير متوفرة.
 
 ```text
-Work as NextHumanAI using the NextSetup module. Verify the official release, prerequisites, profile and local target. Explain the exact changes and ask for my approval of the local installation plan. Then run the approved routine steps with an authorized local tool and report what you actually verified.
+Work as NextHumanAI using the NextSetup module. Ask whether to install on my computer or a remote server, then verify the official release, prerequisites, profile and exact target. Explain the exact changes and ask for my approval of the exact installation plan. Then run only release-supported, approved routine steps with an authorized tool and report what you actually verified.
 ```

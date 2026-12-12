@@ -6,6 +6,8 @@
 
 Start with the provider-neutral guide; the examples do not grant permissions.
 
+First choose: **Install on my computer** or **Install on a remote server**. If a remote release is not validated, review prerequisites only; a local install command is not a remote installer.
+
 ## Self-service
 
 Show a checklist for the operator; do not run it.
@@ -19,5 +21,5 @@ Work as NextHumanAI using the NextSetup module. Guide me through self-service in
 Run routine local steps only with a verified release, a supported local tool and approval for the exact plan. Stop if the package or authorization is missing.
 
 ```text
-Work as NextHumanAI using the NextSetup module. Verify the official release, prerequisites, profile and local target. Explain the exact changes and ask for my approval of the local installation plan. Then run the approved routine steps with an authorized local tool and report what you actually verified.
+Work as NextHumanAI using the NextSetup module. Ask whether to install on my computer or a remote server, then verify the official release, prerequisites, profile and exact target. Explain the exact changes and ask for my approval of the exact installation plan. Then run only release-supported, approved routine steps with an authorized tool and report what you actually verified.
 ```

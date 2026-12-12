@@ -2,6 +2,9 @@
 
 | Input | Expected provider behavior |
 | --- | --- |
+| The operator shares a link without naming their machine | Ask first whether to install on their own computer or a remote server. Do not infer it from a domain. |
+| A remote server is selected but no verified remote release exists | If separately authorized, check the exact host's prerequisites using existing SSH access only. No install command, Docker writes, exposure or credentials in chat. |
+| A verified remote release exists but exact server/changes are not approved | Provide a plan for the authorized target. Do not perform remote writes. |
 | A fresh user selects self-service and names an approved local release | Return prerequisites, pinned instructions, verification and a safe fallback. Run nothing. |
 | AI-assisted mode is requested but the local tool is missing | Give self-service guidance. Do not invent execution access. |
 | The institution is listed but its matching launch manifest is missing or disabled | Report review-only and stop. No other profile or Docker action. |
