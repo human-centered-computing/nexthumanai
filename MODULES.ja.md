@@ -20,6 +20,7 @@
 | [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | 研究 | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [コマンド](Commands/NextHumanCenteredTransformationArchitect/README.ja.md) |
 | [NextID](Modules/NextID/README.md) | アイデンティティ | [nextid](https://github.com/human-centered-computing/nextid) | [コマンド](Commands/NextID/README.ja.md) |
 | [NextConfig](Modules/NextConfig/README.md) | アイデンティティ | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [コマンド](Commands/NextConfig/README.ja.md) |
+| [NextSetup](Modules/NextSetup/README.md) | インストール | [NextSetup](https://github.com/human-centered-computing/NextSetup) | [コマンド](Commands/NextSetup/README.ja.md) |
 | [NextPerson](Modules/NextPerson/README.md) | アイデンティティ | [nextperson](https://github.com/human-centered-computing/nextperson) | [コマンド](Commands/NextPerson/README.ja.md) |
 | [NextRole](Modules/NextRole/README.md) | アイデンティティ | [nextrole](https://github.com/human-centered-computing/nextrole) | [コマンド](Commands/NextRole/README.ja.md) |
 | [NextOrg](Modules/NextOrg/README.md) | アイデンティティ | [nextorg](https://github.com/human-centered-computing/nextorg) | [コマンド](Commands/NextOrg/README.ja.md) |

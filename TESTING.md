@@ -29,3 +29,7 @@ In a hosted Gemini session, if rendered public module pages fail, use the exact 
 ## NH-001 three-center role-card gate
 
 Run a hosted Gemini test using the latest public round. Fail if the model drafts a three-center contribution after reporting that a required role card is unreadable. With all three exact public raw card links available, require one concrete rule applied per role, a new contribution, and no write, handoff, or claim of independent review.
+
+## NextSetup installation-mode regression
+
+Use the [synthetic NextSetup cases](Modules/NextSetup/Tasks/ACCEPTANCE.md) to verify mode routing, exact-scope approval, missing-manifest handling and evidence-based completion. Do not launch Docker or make live changes during provider dry-runs.

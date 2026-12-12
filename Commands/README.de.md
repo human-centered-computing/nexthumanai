@@ -23,6 +23,7 @@ Die kopierbaren Befehle bleiben in allen Sprachen auf Englisch. Gib nur freigege
 - [NextCode](NextCode/README.de.md)
 - [NextCollect](NextCollect/README.de.md)
 - [NextConfig](NextConfig/README.de.md)
+- [NextSetup](NextSetup/README.de.md)
 - [NextContribution](NextContribution/README.de.md)
 - [NextCouncil](NextCouncil/README.de.md)
 - [NextData](NextData/README.de.md)

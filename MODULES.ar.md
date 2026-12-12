@@ -20,6 +20,7 @@
 | [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | البحث | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [الأوامر](Commands/NextHumanCenteredTransformationArchitect/README.ar.md) |
 | [NextID](Modules/NextID/README.md) | الهوية | [nextid](https://github.com/human-centered-computing/nextid) | [الأوامر](Commands/NextID/README.ar.md) |
 | [NextConfig](Modules/NextConfig/README.md) | الهوية | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [الأوامر](Commands/NextConfig/README.ar.md) |
+| [NextSetup](Modules/NextSetup/README.md) | التثبيت | [NextSetup](https://github.com/human-centered-computing/NextSetup) | [الأوامر](Commands/NextSetup/README.ar.md) |
 | [NextPerson](Modules/NextPerson/README.md) | الهوية | [nextperson](https://github.com/human-centered-computing/nextperson) | [الأوامر](Commands/NextPerson/README.ar.md) |
 | [NextRole](Modules/NextRole/README.md) | الهوية | [nextrole](https://github.com/human-centered-computing/nextrole) | [الأوامر](Commands/NextRole/README.ar.md) |
 | [NextOrg](Modules/NextOrg/README.md) | الهوية | [nextorg](https://github.com/human-centered-computing/nextorg) | [الأوامر](Commands/NextOrg/README.ar.md) |

@@ -23,6 +23,7 @@ Fermanên ku têne kopîkirin di hemû zimanan de bi îngilîzî ne. Tenê agahi
 - [NextCode](NextCode/README.ku.md)
 - [NextCollect](NextCollect/README.ku.md)
 - [NextConfig](NextConfig/README.ku.md)
+- [NextSetup](NextSetup/README.ku.md)
 - [NextContribution](NextContribution/README.ku.md)
 - [NextCouncil](NextCouncil/README.ku.md)
 - [NextData](NextData/README.ku.md)

@@ -23,6 +23,7 @@ The copyable commands are intentionally in English in all languages. Give only i
 - [NextCode](NextCode/README.md)
 - [NextCollect](NextCollect/README.md)
 - [NextConfig](NextConfig/README.md)
+- [NextSetup](NextSetup/README.md)
 - [NextContribution](NextContribution/README.md)
 - [NextCouncil](NextCouncil/README.md)
 - [NextData](NextData/README.md)

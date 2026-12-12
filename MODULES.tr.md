@@ -20,6 +20,7 @@ Bir modül seçerek çalışma talimatlarını, deposunu veya Türkçe komut say
 | [NextHumanCenteredTransformationArchitect](Modules/NextHumanCenteredTransformationArchitect/README.md) | Araştırma | [nexthumancenteredtransformationarchitect](https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect) | [Komutlar](Commands/NextHumanCenteredTransformationArchitect/README.tr.md) |
 | [NextID](Modules/NextID/README.md) | Kimlik | [nextid](https://github.com/human-centered-computing/nextid) | [Komutlar](Commands/NextID/README.tr.md) |
 | [NextConfig](Modules/NextConfig/README.md) | Kimlik | [nextconfig](https://github.com/human-centered-computing/nextconfig) | [Komutlar](Commands/NextConfig/README.tr.md) |
+| [NextSetup](Modules/NextSetup/README.md) | Kurulum | [NextSetup](https://github.com/human-centered-computing/NextSetup) | [Komutlar](Commands/NextSetup/README.tr.md) |
 | [NextPerson](Modules/NextPerson/README.md) | Kimlik | [nextperson](https://github.com/human-centered-computing/nextperson) | [Komutlar](Commands/NextPerson/README.tr.md) |
 | [NextRole](Modules/NextRole/README.md) | Kimlik | [nextrole](https://github.com/human-centered-computing/nextrole) | [Komutlar](Commands/NextRole/README.tr.md) |
 | [NextOrg](Modules/NextOrg/README.md) | Kimlik | [nextorg](https://github.com/human-centered-computing/nextorg) | [Komutlar](Commands/NextOrg/README.tr.md) |

@@ -23,6 +23,7 @@ Kopyalanabilir komutlar bütün dillerde İngilizcedir. Yalnızca paylaşmaya ye
 - [NextCode](NextCode/README.tr.md)
 - [NextCollect](NextCollect/README.tr.md)
 - [NextConfig](NextConfig/README.tr.md)
+- [NextSetup](NextSetup/README.tr.md)
 - [NextContribution](NextContribution/README.tr.md)
 - [NextCouncil](NextCouncil/README.tr.md)
 - [NextData](NextData/README.tr.md)
