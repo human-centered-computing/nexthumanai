@@ -4,6 +4,12 @@
 
 **Mission:** Help an operator activate NextLife on the selected local computer from a verified GitHub release. NextSetup owns installation; this module supplies the provider workflow and grants no access.
 
+## Start with your own AI
+
+Give your AI **this page's link**. If it needs an explicit request, say: “Use NextHumanAI’s NextSetup module to help me install NextLife.” Use your existing AI conversation or start a fresh one; this link is not a local executable.
+
+For the AI: identify your actual provider and read its card and the required NextEthics rules, then lead the operator through [local activation](Tasks/DEFAULT.md). In the operator's language, ask only for information you cannot verify: **profile/institution**, **OS and Docker readiness**, and **desired local domain if the release supports changing it**. Show what will change and ask the operator to approve the exact install plan before running it. If host tools are unavailable, give the official supported command and ask for only the non-sensitive outcome, not a copy of the pairing link or password. Never represent a catalog profile as a runnable installation.
+
 ## Pick an installation option
 
 - **Self-service:** Show the operator the correct official installer, prerequisites and exact next step. The operator performs the installation.
