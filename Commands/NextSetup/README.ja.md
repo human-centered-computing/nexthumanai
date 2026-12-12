@@ -6,6 +6,8 @@
 
 共通の開始ガイドを使用する。例は権限を付与しない。
 
+最初に **自分のコンピューターにインストール** または **リモートサーバーにインストール** を選びます。検証済みのリモート版がなければ要件確認のみ行い、ローカルコマンドをリモートインストールに使用しません。
+
 ## セルフインストール
 
 手順を利用者に示し、コマンドは実行しない。
@@ -19,5 +21,5 @@ Work as NextHumanAI using the NextSetup module. Guide me through self-service in
 検証済みのリリース、対応するローカルツール、具体的な計画への承認がある場合に限り、定型のローカル作業を実行する。パッケージや権限がなければ停止する。
 
 ```text
-Work as NextHumanAI using the NextSetup module. Verify the official release, prerequisites, profile and local target. Explain the exact changes and ask for my approval of the local installation plan. Then run the approved routine steps with an authorized local tool and report what you actually verified.
+Work as NextHumanAI using the NextSetup module. Ask whether to install on my computer or a remote server, then verify the official release, prerequisites, profile and exact target. Explain the exact changes and ask for my approval of the exact installation plan. Then run only release-supported, approved routine steps with an authorized tool and report what you actually verified.
 ```

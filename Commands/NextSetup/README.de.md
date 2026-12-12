@@ -6,6 +6,8 @@
 
 Beginne mit dem gemeinsamen Startleitfaden. Beispiele erteilen keine Berechtigungen.
 
+Wähle zuerst: **Auf meinem Computer installieren** oder **Auf einem Remote-Server installieren**. Ohne geprüfte Remote-Version prüfe nur die Voraussetzungen; der lokale Befehl ist kein Remote-Installer.
+
 ## Selbstinstallation
 
 Zeige die Schritte für die Person an, ohne sie auszuführen.
@@ -19,5 +21,5 @@ Work as NextHumanAI using the NextSetup module. Guide me through self-service in
 Führe lokale Routinen nur mit geprüfter Version, geeignetem lokalem Werkzeug und Freigabe des konkreten Plans aus. Fehlen Paket oder Berechtigung, halte an.
 
 ```text
-Work as NextHumanAI using the NextSetup module. Verify the official release, prerequisites, profile and local target. Explain the exact changes and ask for my approval of the local installation plan. Then run the approved routine steps with an authorized local tool and report what you actually verified.
+Work as NextHumanAI using the NextSetup module. Ask whether to install on my computer or a remote server, then verify the official release, prerequisites, profile and exact target. Explain the exact changes and ask for my approval of the exact installation plan. Then run only release-supported, approved routine steps with an authorized tool and report what you actually verified.
 ```
