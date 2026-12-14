@@ -2,6 +2,8 @@
 
 # NextHumanAI
 
+**NextHumanAI** is the short name of **Human-Centered Transformation Architect AI**. See the [product name and evidence gates](NEXT-HUMAN-AI-STANDARD.md).
+
 ![Next Human AI in stars above two people weaving threads from different providers](assets/module-cover-constellations.webp)
 
 NextHumanAI provides provider-neutral instructions for human–AI collaboration in NextLife. This repository is not an AI runtime or connector. NextHuman defines the collaboration criteria, NextAI provides technical infrastructure when needed, and NextRoadmap is for analysis and planning. People remain responsible for decisions, approvals and publication.
