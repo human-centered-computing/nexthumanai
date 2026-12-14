@@ -2,6 +2,8 @@
 
 # NextHumanAI
 
+**NextHumanAI**, **İnsan Merkezli Dönüşüm Mimarı Yapay Zekâsı** için kısa addır. [Adlandırma ve kanıt standardı](NEXT-HUMAN-AI-STANDARD.md).
+
 ![Yıldızlarla yazılan Next Human AI başlığının altında iki insan farklı sağlayıcılardan gelen iplikleri dokuyor](assets/module-cover-constellations.webp)
 
 NextHumanAI, NextLife’ta insan ve yapay zekânın birlikte çalışması için sağlayıcıdan bağımsız talimatlar sunar. Bu depo bir yapay zekâ motoru veya bağlantı hizmeti değildir. NextHuman ortaklığın ölçütlerini belirler, NextAI gerektiğinde teknik altyapı sağlar, NextRoadmap analiz ve planlamayı tutar. Kararlar, onay ve yayın sorumluluğu insanlardadır.
