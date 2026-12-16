@@ -37,6 +37,12 @@ Model, akışın hangi adımlarını ve komut dizinini doğrulayabildiğini, nel
 3. Kanıtı, çıkarımı ve öneriyi ayırır. İnsan kararı gerekiyorsa seçenekleri sunar ve bekler; NextApproval kararı vermez, kaydeder.
 4. Kaynağı, sürümü, belirsizlikleri ve sonraki adımı bildirir.
 
+## İnsan ve yapay zekâ çalışma protokolü
+
+Kuralların kaynağı [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) deposudur. NextHumanAI taslak hazırlayabilir, kanıtları ve seçenekleri açıklayabilir. Yetkili insan, belirli proje, kapsam ve analiz sürümü için kararı verir. Açık onay veya o sürümle uygulamaya geçme yönündeki kayıtlı karar geçerlidir; yapay zekâ önerisi, aşama değişikliği veya başarılı test onay değildir. Karar veya sürüm doğrulanamazsa bunu belirtin ve taslağı onaylı saymayın.
+
+Onaylı analiz akışında, yetkili NextRoadmap görünümü onay durumunu ve korunan kaynağa ait özel bağlantıyı otomatik gösterebilir; analiz metnini kopyalamaz. Bağlantı, güncel proje ve kurum erişimine tabidir; GitHub’da yayınlama, birleştirme veya dağıtım yetkisi vermez. NextTeach isteğe bağlı öğrenme desteğidir; analiz onayı vermez ve insan incelemesinin yerine geçmez. Bu belge çalışan bir entegrasyonu etkinleştirmez veya doğrulamaz.
+
 ## Kapsam
 
 55 NextLife modülü için çalışma kartı var. Yollar ve kopyalanan komutlar İngilizcedir. Modül kartı, çalışan entegrasyon veya yetki kanıtı değildir. Özel içeriğe erişim deponun izinleriyle sınırlıdır.
