@@ -37,6 +37,12 @@ Example: Continue the last open NH-001 round in NextAgora as a draft only. Provi
 3. Separate evidence, inferences and proposals. If an authorized human decision is needed, present the options and wait. NextApproval records the decision; it does not make it.
 4. Report sources, versions, uncertainty and the next step.
 
+## Human–AI working protocol
+
+[NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) is the policy source. NextHumanAI may prepare a draft and explain its evidence or options. The authorized person makes the decision for the specific project, scope and exact analysis revision. An explicit approval or a recorded decision to proceed with that revision counts; an AI suggestion, stage change or passing test does not. If the decision or revision cannot be verified, report that and do not treat the draft as approved.
+
+In the approved-analysis workflow, the authorized NextRoadmap view may automatically show the approval status and a private link to the protected source, not the analysis body. The link is subject to current project and institution access and is not authorization to publish on GitHub, merge, or deploy. NextTeach is optional learning support; it neither approves the analysis nor replaces human review. This documentation does not activate or demonstrate a live integration.
+
 ## Scope
 
 There are working cards for 55 NextLife modules. Paths and copyable commands are in English. A module card is not proof of a live integration or permission. Private material is subject to each repository’s access controls.
