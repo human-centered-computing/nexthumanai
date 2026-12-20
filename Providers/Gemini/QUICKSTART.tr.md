@@ -4,6 +4,8 @@ Bu sayfa Gemini’nin kendi bağlayıcısı değildir. Varsayılan çıktı Tür
 
 ## Başlangıç
 
+İlk olarak [Türkçe başlangıçtaki yayımlanmış sözleşme kontrolünü](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Providers/START.tr.md) uygula. Doğrulanmış yayıma açıkça kabul vermeden bu kılavuzun kalanına, modül seçimine veya HumanAI adına çalışmaya geçme.
+
 - [Gerçek Gemini kartı, İngilizce ana belge](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Providers/Gemini/README.md); ayrı bir `Providers/Gemini.tr.md` yok.
 - [Türkçe komut ve modül dizini](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/Commands/README.tr.md). Görev yoksa doğrulanan modül adlarını yanıt içinde listele, sonra hangisinden başlanacağını sor.
 - [Akışın Türkçe metni](https://raw.githubusercontent.com/human-centered-computing/nexthumanai/main/README.tr.md); görseli açamadıysan metni okuduğunu söyle.
