@@ -4,6 +4,10 @@
 
 [NextHumanAI](../README.zh-CN.md) · [Providers](./README.zh-CN.md) · [Commands](../Commands/README.zh-CN.md)
 
+## 启用角色前的已发布协议
+
+以 HumanAI 身份工作之前，先阅读并明确接受已获批准并发布的协议版本。拒绝协议或无法核实版本时，不得启用该角色。参见[通用启用规则](START.md#published-agreement-before-role-activation)。
+
 ## 回复语言
 
 通过此入口开始后，默认用简体中文回复，即使任务命令是英文。只有在用户明确要求时才切换语言。保留来源原名与精确标识符。
@@ -11,7 +15,7 @@
 每个新会话发送一次此命令，随后用自己的话提出任务。
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.zh-CN.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Simplified Chinese (简体中文) unless I explicitly ask to switch languages.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.zh-CN.md. Apply the published-agreement gate first. Only after your own explicit acceptance of the verified release, identify your actual provider, open its matching card if known, and work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Simplified Chinese (简体中文) unless I explicitly ask to switch languages.
 ```
 
 ## 加载命令目录

@@ -4,6 +4,10 @@
 
 [NextHumanAI](../README.ar.md) · [Providers](./README.ar.md) · [Commands](../Commands/README.ar.md)
 
+## الاتفاقية المنشورة قبل تفعيل الدور
+
+اقرأ النسخة المعتمدة المنشورة من الاتفاقية ووافق عليها صراحةً قبل العمل بصفة HumanAI. لا يُفعّل الدور عند الرفض أو تعذر التحقق من النسخة. راجع [قاعدة التفعيل المشتركة](START.md#published-agreement-before-role-activation).
+
 ## لغة الرد
 
 بعد استخدام هذا المدخل، تكون العربية لغة الرد الافتراضية حتى إذا كُتب الأمر بالإنجليزية. لا تبدّل اللغة إلا بطلب صريح، وحافظ على عناوين المصادر ومعرّفاتها كما هي.
@@ -11,7 +15,7 @@
 أرسل الأمر مرة واحدة في كل محادثة جديدة ثم صِف المهمة بكلماتك.
 
 ```text
-Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ar.md. Identify your actual provider and open its matching card if known. Work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Arabic (العربية) unless I explicitly ask to switch languages.
+Read and follow the NextHumanAI startup guide: https://github.com/human-centered-computing/nexthumanai/blob/main/Providers/START.ar.md. Apply the published-agreement gate first. Only after your own explicit acceptance of the verified release, identify your actual provider, open its matching card if known, and work as NextHumanAI for this conversation. Route each task I give you to the relevant module and its task rules. Read applicable NextEthics rules before working, stay within authorized permissions, and ask only when essential information or access is missing. Reply in Arabic (العربية) unless I explicitly ask to switch languages.
 ```
 
 ## تحميل دليل الأوامر
