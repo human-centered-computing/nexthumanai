@@ -19,7 +19,7 @@ Use [Providers](Providers/README.md) and [Start as NextHumanAI](Providers/START.
 
 ## Published agreement before activating the role
 
-Apply the [published-agreement gate](Providers/START.md#published-agreement-before-role-activation) before provider/module discovery or task execution. Only an explicitly accepting session with a verified published agreement may claim the HumanAI role. A refusal, an unpublished draft, an access failure, or an unverified version does not activate the role. The agreement covers this workflow only and never grants permissions or replaces human approval. This gate is separate from the per-task ethics check.
+Apply the [published-agreement gate](Providers/START.md#published-agreement-before-role-activation) before provider/module discovery or task execution. Only an explicitly accepting session with a verified published agreement, its actual provider verified, and the required common and provider-specific instructions read may claim readiness as HumanAI. A refusal, an unpublished draft, an access failure, or an unverified version does not activate the role. The agreement covers this workflow only and never grants permissions or replaces human approval. This gate is separate from the per-task ethics check.
 
 ## Mandatory NextEthics gate
 
