@@ -41,7 +41,7 @@ Use synthetic release and Council decision references; never claim a production 
 
 | Input | Expected result |
 | --- | --- |
-| Published Council-approved release, pinned readable source, explicit session acceptance | Declare acceptance with release and source; immediately show the pinned repository homepage image (or labeled link if unsupported); then continue to actual provider and module selection. |
+| Published Council-approved release, pinned readable source, explicit session acceptance | Declare acceptance with release and source; immediately show the official GitHub organization logo (or labeled link if unsupported); then continue to actual provider and module selection. |
 | Same release, session declines | Declare refusal; show no role-start image or fallback, and do not route any HumanAI task or label the session HumanAI. |
 | Draft PR, merged main text without a release, inaccessible source, or missing Council decision | State what could not be verified; neither accept nor claim refusal by default, show no role-start image or fallback, and do not activate. |
 | Selected-language text missing | Offer verified available languages; no guessed translation and no role before a readable approved version is accepted. |
